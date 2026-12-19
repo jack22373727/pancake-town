@@ -3,12 +3,23 @@
 Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds what it found and what it changed.
 
 ## What works
-- (not enough data yet)
+- Middle + ending hold viewers: ep01 average view duration 0:35 on a 38 s Short (~91%, with rewatches).
+- The Shorts feed is pushing the channel (96% of ep01 views). Cliffhanger endings get "PART 2" comments.
 
 ## What doesn't
-- (not enough data yet)
+- **The first second loses most people**: ep01 "stayed to watch" 44.1% vs 55.9% swiped away. Only the hook
+  needs fixing. In ep01 the narration didn't start until ~0.8 s (final time) and the first frame was a
+  wide shot plus an incoming pancake. FIX for every episode: (1) the narrator speaks from frame 0, with no
+  silence and no SFX-only intro; (2) frame 0 is already a close-up of a character mid-reaction or the
+  craziest visual of the story, NOT a wide establishing shot; (3) the first line is the full wild premise in
+  under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-19 (owner's YouTube Studio screenshots for ep01, ~3 h after posting)
+- 1,009 views, 429 engaged views, +1 subscriber, 4.6 h watch time, avg view duration 0:35 (Short is 0:38).
+- Stayed to watch 44.1% / swiped away 55.9%. Traffic: Shorts feed 96.1%, search 2.3%.
+- Takeaway: once people stay, they watch to the end. Every gain now comes from the first second (see above).
+  The Windsor connector does not report "stayed to watch", so the owner may paste it from YouTube Studio.
 ### 2026-12-18 evening (ep02 run)
 - Per-video analytics still empty (YouTube lag). Only comment: "PART 2 SOON!!!!" (3 likes) on ep01, so ep02
   continues the cliffhanger right away and resolves the giant's fork in the first seconds of the hook.

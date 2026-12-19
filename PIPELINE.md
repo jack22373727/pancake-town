@@ -13,7 +13,9 @@ and 7:00 PM; the 3:30/7 PM scheduled tasks are paused until then.) The owner gav
 - Format reference (the owner's example, a popular Roblox "In this town" storytime): one bizarre rule of a town
   ("In this town, everyone gets a superpower on their 13th birthday… except me"), a relatable hero, escalating
   problem, a twist, a punchy ending (a cliffhanger only sometimes).
-- **Hook in the first second**: the first spoken line states the wild premise immediately ("In this town, ...")
+- **Hook in the first second** (ep01 lost 56% of viewers in the first second; see LEARNINGS.md): narration
+  starts at frame 0, frame 0 is a close-up/crazy visual (never a wide establishing shot), first caption visible
+  at frame 0. the first spoken line states the wild premise immediately ("In this town, ...")
   over an action shot that is already moving at frame 0 (no establishing pause, no title card). Second line raises
   stakes or makes it personal ("...and today it happened to ME").
 - **No pauses, ever.** Narration runs continuously from 0.1 s to the end card. Use `voice/timeline.json` from
