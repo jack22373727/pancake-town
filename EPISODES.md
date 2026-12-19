@@ -1,4 +1,10 @@
-# Pancake Town — episodes
+# Episodes (upload log + premises used)
+
+Slots: 11:00, 15:30, 19:00 America/Chicago daily. ep01-ep02 = Milo/Pancake Town; ep03+ = new standalone stories.
+
+| ep | publish (Central) | premise | YouTube id |
+|---|---|---|---|
+| ep01 | 2026-12-19 (posted right away) | it rains pancakes; town is a giant's breakfast | UwlOn5MELX4 |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)

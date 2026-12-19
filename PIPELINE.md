@@ -1,30 +1,52 @@
-# Pancake Town — daily Short pipeline
+# "In This Town" — daily Shorts pipeline
 
-One new episode of the Milo / Pancake Town story is made and posted **every day at 1:00 PM US Central**
-to the owner's YouTube channel as a **public Short**, **not made for kids**, no owner review.
-The owner gave standing permission for this (2026-12-18). Read `EPISODES.md` first: it is the story so far
-and the upload log.
+**3 Shorts a day** are posted to the owner's YouTube channel as **public Shorts**, **not made for kids**, no owner
+review, at **11:00 AM, 3:30 PM and 7:00 PM US Central** (America/Chicago). The owner gave standing permission
+(2026-12-18/19). Read `EPISODES.md` first: it is the upload log and lists every premise already used.
 
-## The show
-- Vertical 9:16, 1080x1920, smooth bright "Roblox-style" 3D (Three.js, rounded-box avatars, canvas faces).
-- Hero: **Milo**, spiky-haired boy, blue star shirt. Town: pastel square, bunting, fountain, Pancake Mountain.
-- Each episode: hook in the first second (something hits the camera / a shocking line), fast bouncy cuts every
-  1-2 s, a clear mystery, a twist, and a **cliffhanger** ending card ("TO BE CONTINUED... / PART N+1?").
-- Captions: bold yellow `#FFE419` Luckiest Guy, thick black outline, ONE word at a time, bouncy pop.
-  Milo's lines are white (`milo:1`). SFX words (SPLAT!, SPLOOSH!) as captions too.
-- Voice: everyone (narrator AND Milo) is ElevenLabs **"Adam - Dominant, Firm"**, voice_id `pNInz6obpgDQGcFmaJgB`,
-  model `eleven_v4`, recorded as ONE take with v4 audio tags in a hyped "Roblox rant" style, then the whole
-  video (picture + sound) is sped up **1.3x**. No synthesized music — background music is `music/song_raw.wav`
-  (the owner's chosen song, kept at the owner's request), mixed soft and ducked under the voice.
-- Length: scene timeline 40-50 s (→ 31-38 s after the 1.3x speed-up).
-- Every episode must be a genuinely NEW story beat (new location / problem / reveal). Never re-upload or
-  lightly re-skin a previous episode: YouTube refuses monetization for repetitive/mass-produced content.
+## The show (owner's direction, 2026-12-19)
+- **Anthology, NOT a Milo/pancake series.** ep01 (pancakes) and ep02 (Milo Part 2, the giant's fork) are the
+  only Milo episodes. From ep03 on, EVERY Short is a brand-new standalone story: new "In this town..." premise,
+  new main character(s), new sets. Never reuse a premise listed in EPISODES.md.
+- Format reference (the owner's example, a popular Roblox "In this town" storytime): one bizarre rule of a town
+  ("In this town, everyone gets a superpower on their 13th birthday… except me"), a relatable hero, escalating
+  problem, a twist, a punchy ending (a cliffhanger only sometimes).
+- **Hook in the first second**: the first spoken line states the wild premise immediately ("In this town, ...")
+  over an action shot that is already moving at frame 0 (no establishing pause, no title card). Second line raises
+  stakes or makes it personal ("...and today it happened to ME").
+- **No pauses, ever.** Narration runs continuously from 0.1 s to the end card. Use `voice/timeline.json` from
+  cut_lines.py for gapless say() times. Script length ~110-140 words so the voice fills ~45 s of scene time
+  (gapless ep01 voice was 62 words = 24 s scene time). DUR = last line end + ~1.5 s end card/button.
+- **Cuts about once per second** (reference: ~55 cuts per minute), each shot a different angle: close-ups of
+  faces, over-the-shoulder, low angles, quick push-ins, whip pans. Camera always moving a little.
+- **Much better animation than ep01**: walk/run cycles with arm + leg swing, head turns, idle breathing, hand
+  gestures on talking, squash/stretch reactions, characters actually doing what the line says. Several characters
+  per story (family, classmates, teacher, neighbors) in varied Roblox-style outfits (hoodies, hair accessories,
+  hats). Varied sets: suburban street with road and sidewalks, houses, school classroom with desks, bus stop, store.
+- **Shallow depth of field** like the reference: use `engine/dof.js` (`makeDOF`, call `dof.render(focusDist,
+  strength)` instead of renderer.render; strength ~0.6-0.8 on close-ups, 0 on wide shots). It needs
+  `logarithmicDepthBuffer: false` on the renderer (keep the camera near plane ≥0.3).
+- Vertical 9:16 1080x1920, bright smooth Roblox-style 3D (Three.js, rounded-box avatars, canvas-texture faces).
+- Captions: bold yellow `#FFE419` Luckiest Guy, thick black outline, ONE word at a time, bouncy pop (main
+  character's lines white). SFX words as captions occasionally.
+- Voice: everyone is ElevenLabs **"Adam - Dominant, Firm"**, voice_id `pNInz6obpgDQGcFmaJgB`, model `eleven_v4`,
+  ONE take, hyped fast "Roblox rant/storytime" delivery with v4 tags ([excited], [shouting], [dramatically],
+  [sarcastic], [whispering]); do NOT use [pause] tags. Clips are 1.3x, and the finished video is sped up 1.3x again.
+- Music: `music/song_raw.wav` (owner's choice, keep), soft and ducked under the voice (copy the block in
+  `episodes/ep01/audio.py`). Rich SFX for actions (whooshes on cuts, pops, thuds, boings).
+- Never re-upload or re-skin an earlier Short: YouTube refuses monetization for repetitive content.
+
+## Episode folders
+`episodes/epNN/` = scene.js, audio.py, voice/. Start a new one by copying the newest episode folder for its
+helpers (avatar builder, faces, captions, camera shot list, end card), then replace the story, sets and
+animation. Keep `window.EVENTS/SHOTS/VO/DUR/READY` and a deterministic `renderAt(t)`.
 
 ## Daily steps (repo root)
 1. `npm ci` (three + font). Playwright/Chromium are preinstalled: `export NODE_PATH="$(npm root -g)"`.
-2. **Episode number & story.** Next number = last in `EPISODES.md` + 1 (`epNN`, two digits). Continue from the
-   last cliffhanger. Write ~15-22 short punchy lines (ids `n1a..` narrator, `m1..` Milo).
-3. **Scene.** `cp -r episodes/<prev> episodes/epNN` then rewrite `episodes/epNN/scene.js`: reuse the town,
+2. **Episode number & story.** Next number = last in `EPISODES.md` + 1 (`epNN`, two digits). ep02 continues ep01's
+   cliffhanger; every later episode is a NEW standalone story (see above). Write ~20-30 short punchy lines,
+   110-140 words (ids `n1..` narrator, `c1..` character).
+3. **Scene.** `cp -r episodes/<newest> episodes/epNN` then rewrite `episodes/epNN/scene.js`: reuse the town,
    avatar, face, pancake, caption and camera helpers; write new sets/shots/animation for the new story.
    `renderAt(t)` must be deterministic. Set `DUR`. Keep `window.EVENTS/SHOTS/VO/DUR/READY`.
    Check with stills: `node engine/render.mjs epNN stills 0.5,3,8,...` → look at `work/epNN/still_*.jpg`
@@ -34,14 +56,15 @@ and the upload log.
    whole script with tags, e.g. ep01:
    `[excited] [shouting] In this town, it rains PANCAKES. [pause] Every. Single. MORNING! [pause] [dramatically]
    And nobody... [pause] has EVER left. [pause] [angry] [shouting] TODAY... I'm finding out WHY! ...`
-   Poll `creative_get_flow_run_status` until complete. Download with curl from **`fallback_download_url`**
+   (no [pause] tags; continuous delivery). Poll `creative_get_flow_run_status` until complete. Download with curl from **`fallback_download_url`**
    (storage.googleapis.com; elevenlabsusercontent.com and api.elevenlabs.io are blocked here) to
    `episodes/epNN/voice/take.mp3`. Write the status result's word timings (media[].words, tags removed) to
    `voice/words_raw.txt` as `word start end|word start end|...`. Do NOT re-run a generation to retry (it costs
    credits); the free plan has a per-minute limit — wait a minute and poll/try once more.
 5. **Cut lines:** write `voice/lines.json` (`[{"id":"n1a","words":[0,2]},...]`, word indices inclusive), run
    `python3 tools/cut_lines.py episodes/epNN/voice`, paste the printed VOW into scene.js, and place each
-   `say(id, t0, dur, 'CAPTION WORDS', opts)` so the caption word count equals the spoken word count.
+   `say(id, t0, dur, 'CAPTION WORDS', opts)` at its `timeline.json` time (gapless) with caption word count =
+   spoken word count. Then build the shot list around those times (a cut roughly every second).
 6. **SFX/mix:** edit `episodes/epNN/audio.py` SFX section for the new events (keep the song + ducking block,
    adjust the song fade-out to the end card time).
 7. **Build:** `bash tools/make_video.sh epNN 4` (~15-20 min) → `videos/epNN.mp4`. Check duration and a contact
@@ -49,11 +72,13 @@ and the upload log.
 8. **Commit & push** episode folder + `videos/epNN.mp4` to `main` (public raw URL is the upload source):
    `https://raw.githubusercontent.com/jack22373727/pancake-town/main/videos/epNN.mp4` (check it returns 200).
 9. **Upload** (Windsor.ai connector, connector `youtube`, account `226073`): `youtube_upload_video` with
-   `privacy_status: "private"` + `publish_at` = the next 1:00 PM America/Chicago (ISO with offset, e.g.
-   `2026-12-20T13:00:00-06:00`) that has no episode yet in EPISODES.md — YouTube flips it to public then.
+   `privacy_status: "private"` + `publish_at` = the earliest slot of 11:00, 15:30 or 19:00 America/Chicago that
+   is at least 45 min in the future and not already taken in EPISODES.md (ISO with offset, e.g.
+   `2026-12-20T15:30:00-06:00`; Central is -06:00 in winter, -05:00 in summer). YouTube flips it public then.
+   Record the slot in EPISODES.md immediately after the upload succeeds.
    `made_for_kids: false`, `category_id: "1"`. Title ≤100 chars, curiosity hook + emoji + `#shorts`
    (e.g. "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳 #shorts"). Description: 1-2 hook lines,
-   "Part N of Pancake Town", follow CTA, hashtags `#shorts #roblox #animation #storytime #cartoon`, and
+   follow CTA ("Follow for a new story every day"), hashtags `#shorts #roblox #animation #storytime #cartoon`, and
    `Music: "Fallen Down" – Toby Fox`. Tags list similar.
 10. Append the episode to `EPISODES.md` (date, publish time, title, video id/URL, one-paragraph story recap,
     the cliffhanger) and push. Clean `work/`.

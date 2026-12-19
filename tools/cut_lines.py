@@ -5,7 +5,7 @@ Needs in that folder:
   take.mp3        the single voice take (all lines, in order)
   words_raw.txt   "word start end|word start end|..."  (seconds, from the ElevenLabs words field; audio tags removed)
   lines.json      [{"id": "n1a", "words": [first_index, last_index]}, ...]  (0-based, inclusive, in take order)
-Writes: <id>.wav per line, vow.json (per-line caption word starts + end, seconds after the clip's nominal
+Writes: <id>.wav per line, timeline.json (gapless say() start times), vow.json (per-line caption word starts + end, seconds after the clip's nominal
 start, already /1.3), lead.json (how far each clip really starts before its nominal start, /1.3).
 In scene.js paste VOW = vow.json and call say(id, t0, dur, 'TEXT', ...) with one caption word per spoken word.
 ElevenLabs word starts often run ~0.1-0.25 s late, so each cut walks back to real silence (no clipped first syllable).
@@ -40,4 +40,11 @@ for k, L in enumerate(lines):
     lead[L['id']] = round(max(0.0, nom - start) / SP, 3)
     print(f"{L['id']:5s} {' '.join(words[j][0] for j in range(i0, i1 + 1))!r:45s} {start:6.2f}-{end:6.2f}  lead {lead[L['id']]}")
 json.dump(vow, open(f'{D}/vow.json', 'w')); json.dump(lead, open(f'{D}/lead.json', 'w'))
+# Back-to-back timeline with NO dead air: each line's audio starts GAP s after the previous one ends.
+GAP = 0.03; t = 0.12; tl = {}
+for L in lines:
+    w2 = wave.open(f"{D}/{L['id']}.wav"); ln = w2.getnframes() / w2.getframerate()
+    tl[L['id']] = round(t + lead[L['id']], 3); t = t + ln + GAP
+json.dump(tl, open(f'{D}/timeline.json', 'w'))
+print('timeline.json (say() start times, zero pauses):', json.dumps(tl), f' total {t:.2f}s scene time = {t/1.3:.2f}s final')
 print('VOW =', json.dumps(vow))
