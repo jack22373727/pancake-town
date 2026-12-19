@@ -39,3 +39,4 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ### 2026-12-19 (setup session)
 - ep01 after ~1.5 h: 115 views, 4 likes, 1 comment ("PART 2 SOON!!!!", 2 likes). Viewers want the continuation,
   so ep02 (Milo Part 2) is wanted. Retention/engaged-view data not in yet (YouTube lag 1-2 days).
+- 2026-12-19 (owner, later): ep02 climbed to ~100 views, stayed-to-watch up to 38% (from 35.5% at 35 views). Early tiny-sample numbers swing; judge a video at 500+ views. Still below ep01's 44.1% → standalone-opening rule stands.
