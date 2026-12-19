@@ -18,8 +18,18 @@ and 7:00 PM; the 3:30/7 PM scheduled tasks are paused until then.) The owner gav
   at frame 0. the first spoken line states the wild premise immediately ("In this town, ...")
   over an action shot that is already moving at frame 0 (no establishing pause, no title card). Second line raises
   stakes or makes it personal ("...and today it happened to ME").
+- **Virality levers (owner wants to go viral, 2026-12-19):**
+  - *Stayed to watch ≥70%* is the gate to the big push: the first second is everything (see hook rules).
+  - *Loop it*: aim for ~25-30 s final length, and make the last line + last shot flow straight back into the
+    first line/shot (e.g. end mid-sentence that the opening line completes, or end on the same image the video
+    opens on). Rewatches push average view percentage over 100%, which YouTube rewards heavily.
+  - *Comment bait*: the last line or end card asks viewers something they want to answer ("Would YOU live
+    here? 👇", "What would you sneeze at?"). Put the same question at the top of the description.
+  - *Double down on winners*: when one Short clearly beats the others (views/engaged views/stayed to watch),
+    make a Part 2 or a close variation of that premise next, and say "Part 2" in the title.
+  - *Titles*: the premise + a personal twist, under ~60 characters, 1 emoji, #shorts.
 - **No pauses, ever.** Narration runs continuously from 0.1 s to the end card. Use `voice/timeline.json` from
-  cut_lines.py for gapless say() times. Script length ~110-140 words so the voice fills ~45 s of scene time
+  cut_lines.py for gapless say() times. Script length ~90-110 words so the voice fills ~35-38 s of scene time (≈25-30 s final)
   (gapless ep01 voice was 62 words = 24 s scene time). DUR = last line end + ~1.5 s end card/button.
 - **Cuts about once per second** (reference: ~55 cuts per minute), each shot a different angle: close-ups of
   faces, over-the-shoulder, low angles, quick push-ins, whip pans. Camera always moving a little.
