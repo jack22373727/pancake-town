@@ -42,6 +42,14 @@ and 7:00 PM; the 3:30/7 PM scheduled tasks are paused until then.) The owner gav
 helpers (avatar builder, faces, captions, camera shot list, end card), then replace the story, sets and
 animation. Keep `window.EVENTS/SHOTS/VO/DUR/READY` and a deterministic `renderAt(t)`.
 
+## Manual-upload runs (3:30 PM and 7 PM tasks)
+Until the Windsor upgrade the owner uploads the 3:30 PM and 7:00 PM Shorts themselves. Those runs do everything
+EXCEPT the YouTube upload: make the episode, push it, then add it to EPISODES.md marked **MANUAL UPLOAD (owner)**
+with its slot, the download link `https://github.com/jack22373727/pancake-town/raw/main/videos/epNN.mp4`, and the
+ready-to-paste title, description and tags. Do not call youtube_upload_video in these runs, and do not count them
+against the 1-a-day limit. End the run with a short summary containing the download link, title and description so
+the owner's notification has everything. The 1 PM run never picks up MANUAL UPLOAD episodes.
+
 ## Daily steps (repo root)
 0. **Upload limit / queue check.** Windsor's plan allows 1 YouTube upload per day (resets midnight Pacific).
    - If EPISODES.md lists a built episode marked **PENDING UPLOAD** (video already in `videos/`), do NOT make a new
