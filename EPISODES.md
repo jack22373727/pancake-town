@@ -6,10 +6,16 @@ Slot: 13:00 America/Chicago, one Short a day (free Windsor plan = 1 upload/day; 
 |---|---|---|---|
 | ep01 | 2026-12-19 (posted right away) | it rains pancakes; town is a giant's breakfast | UwlOn5MELX4 |
 
-## NEXT UP (owner's pick)
+## NEXT UP (owner's pick) — plan for 2026-12-19
 - **ep03 = "In this town, if you sneeze, you TELEPORT."** The owner asked for this as the first new story after
-  Part 2. The next run that makes a new episode uses this premise (new hero, new sets; open on a sneeze close-up
-  with the line at frame 0, then the teleport). Remove this note once ep03 is built.
+  Part 2. New hero, new sets; open on a sneeze close-up with the line at frame 0, then the teleport.
+- **The 7:17 AM run on 2026-12-19 (1 PM task) makes ep03 as a MANUAL UPLOAD (owner) for 3:30 PM Central on
+  2026-12-19.** Today's automatic upload is used by ep02. Do NOT mark ep03 PENDING UPLOAD and do NOT upload it.
+  Log it with the download link and a ready-to-paste title/description/tags, and end the run with that
+  summary for the owner (post at 3:30 PM Central, not made for kids).
+- **The 3:30 PM task's run on 2026-12-19 must stop without making a video**, because ep03 fills that slot. It
+  should just end saying so. The 7 PM task runs as normal.
+- From 2026-12-20, everything runs as normal. Remove this section once 2026-12-19 is over.
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
