@@ -18,4 +18,10 @@ Slots: 11:00, 15:30, 19:00 America/Chicago daily. ep01-ep02 = Milo/Pancake Town;
 - Cliffhanger: the giant's fork is coming down at Milo and the town. "TO BE CONTINUED... PART 2?"
 
 ## Problems
-(none)
+- 2026-12-18 evening run (ep02, Milo Part 2): video built and pushed (`videos/ep02.mp4`, 34.3 s,
+  raw URL returns 200), but the YouTube upload was REFUSED by Windsor.ai: "daily YouTube upload limit for this
+  team: 1 upload a day. 0 uploads remain today. Resets at midnight Pacific." ep02 is NOT on YouTube yet and no
+  slot is taken. Next run after the reset: upload the existing `videos/ep02.mp4` (do not re-render) with
+  title "The Giant's Fork Froze ONE INCH Above Him… (Part 2) 😱 #shorts" for the next free slot.
+  The free Windsor plan (1 upload/day) cannot support 3 Shorts a day; the owner needs a paid Windsor plan
+  or to cut the schedule to one slot.
