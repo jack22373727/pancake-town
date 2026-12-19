@@ -6,6 +6,7 @@ Slot: 13:00 America/Chicago, one Short a day (free Windsor plan = 1 upload/day; 
 |---|---|---|---|
 | ep01 | 2026-12-19 (posted right away) | it rains pancakes; town is a giant's breakfast | UwlOn5MELX4 |
 | ep02 | 2026-12-19 13:00 (auto, uploaded 2026-12-19 00:15 Pacific) | Milo Part 2: the giant's fork, syrup, Waffle Town | 7WBFI7xjeR8 |
+| ep03 | 2026-12-19 15:30 (MANUAL UPLOAD by owner) | if you sneeze you teleport; Sneezy Zoe wins Field Day; coach ends up on the moon | (owner uploads) |
 
 ## NEXT UP (owner's pick) — plan for 2026-12-19
 - **ep03 = "In this town, if you sneeze, you TELEPORT."** The owner asked for this as the first new story after
@@ -16,6 +17,7 @@ Slot: 13:00 America/Chicago, one Short a day (free Windsor plan = 1 upload/day; 
   summary for the owner (post at 3:30 PM Central, not made for kids).
 - **The 3:30 PM task's run on 2026-12-19 must stop without making a video**, because ep03 fills that slot. It
   should just end saying so. The 7 PM task runs as normal.
+- DONE: ep03 was made by the 1 PM task's run (7:20 AM Central) and logged below as MANUAL UPLOAD (owner).
 - From 2026-12-20, everything runs as normal. Remove this section once 2026-12-19 is over.
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
@@ -32,5 +34,26 @@ Slot: 13:00 America/Chicago, one Short a day (free Windsor plan = 1 upload/day; 
 ## ep02 — "The Giant's Fork Froze ONE INCH Above Him… (Part 2) 😱"
 - Scheduled: 2026-12-19 13:00 Central (uploaded by the setup session after the Windsor daily reset)
 - YouTube: https://www.youtube.com/watch?v=7WBFI7xjeR8 (id 7WBFI7xjeR8)
+
+## ep03 — "If You Sneeze, You TELEPORT… And I'm Allergic to EVERYTHING 🤧" — MANUAL UPLOAD (owner)
+- Slot: **2026-12-19 15:30 Central** (owner uploads it by hand; not made for kids; public Short)
+- Download: https://github.com/jack22373727/pancake-town/raw/main/videos/ep03.mp4 (30.6 s, 1080x1920)
+- Title: `If You Sneeze, You TELEPORT… And I'm Allergic to EVERYTHING 🤧 #shorts`
+- Description:
+  ```
+  In this town, if you sneeze, you TELEPORT. Sneezy Zoe is allergic to everything… and today is the Field Day race. 🤧🏃‍♀️
+  Follow for a new story every day!
+  #shorts #roblox #animation #storytime #cartoon
+  Music: "Fallen Down" – Toby Fox
+  ```
+- Tags: shorts, roblox, animation, storytime, cartoon, roblox story, in this town, sneeze, teleport, funny animation
+- Story: In this town, if you sneeze, you teleport, and Zoe is allergic to everything. A cat: ACHOO, into the
+  mayor's pool. Pepper at the hot dog cart: ACHOO, onto the roof of the school bus; the kids at the bus stop call
+  her Sneezy Zoe. Field Day race, golden sneaker for the winner, and the coach puts flowers on the starting line.
+  Ready, set, ACHOO: wrong way, into the lake; everyone laughs. Then she notices she always lands where her nose
+  points. She aims her nose at the finish line, sniffs a lily: ACHOO, FIRST PLACE, golden sneaker. Ending: the
+  coach sneezes while looking at the moon. He's still up there. (End card: "BLESS YOU!")
+- No cliffhanger (punchy ending). New sets: suburban street with sidewalks, hot dog cart, bus stop, school bus,
+  mayor's pool + mansion, school field with track, lake with duck, the moon.
 
 ## Problems

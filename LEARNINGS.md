@@ -15,6 +15,12 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-19 7:20 AM Central (ep03 run)
+- Windsor per-video analytics still empty for the last 28 days (YouTube lag); no retention data yet (no video 48 h old).
+  Only comment is still "PART 2 SOON!!!!" (3 likes) on ep01, already answered by ep02.
+- Applied the first-second fix: ep03 opens on an extreme close-up of Zoe mid-sneeze-wind-up with the caption "IN"
+  at frame 0 and narration from 0.1 s; the full premise is spoken by 2.3 s final time. ~1 cut per 0.65 s final.
+- ep03 is shorter (30.6 s final) because the hyped voice read 122 words fast; next time aim ~140 words if we want ~35 s.
 ### 2026-12-19 (owner's YouTube Studio screenshots for ep01, ~3 h after posting)
 - 1,009 views, 429 engaged views, +1 subscriber, 4.6 h watch time, avg view duration 0:35 (Short is 0:38).
 - Stayed to watch 44.1% / swiped away 55.9%. Traffic: Shorts feed 96.1%, search 2.3%.
