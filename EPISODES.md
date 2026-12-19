@@ -1,6 +1,6 @@
 # Episodes (upload log + premises used)
 
-Slots: 11:00, 15:30, 19:00 America/Chicago daily. ep01-ep02 = Milo/Pancake Town; ep03+ = new standalone stories.
+Slot: 13:00 America/Chicago, one Short a day (free Windsor plan = 1 upload/day; 3 a day after the owner upgrades). ep01-ep02 = Milo/Pancake Town; ep03+ = new standalone stories.
 
 | ep | publish (Central) | premise | YouTube id |
 |---|---|---|---|
@@ -20,8 +20,8 @@ Slots: 11:00, 15:30, 19:00 America/Chicago daily. ep01-ep02 = Milo/Pancake Town;
 ## Problems
 - 2026-12-18 evening run (ep02, Milo Part 2): video built and pushed (`videos/ep02.mp4`, 34.3 s,
   raw URL returns 200), but the YouTube upload was REFUSED by Windsor.ai: "daily YouTube upload limit for this
-  team: 1 upload a day. 0 uploads remain today. Resets at midnight Pacific." ep02 is NOT on YouTube yet and no
-  slot is taken. Next run after the reset: upload the existing `videos/ep02.mp4` (do not re-render) with
+  team: 1 upload a day. 0 uploads remain today. Resets at midnight Pacific." ep02 is NOT on YouTube yet. The setup session uploads it after the reset (00:15 Pacific)
+  for 2026-12-19 13:00 Central. Next run after the reset: upload the existing `videos/ep02.mp4` (do not re-render) with
   title "The Giant's Fork Froze ONE INCH Above Him… (Part 2) 😱 #shorts" for the next free slot.
   The free Windsor plan (1 upload/day) cannot support 3 Shorts a day; the owner needs a paid Windsor plan
   or to cut the schedule to one slot.
