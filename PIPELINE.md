@@ -25,8 +25,8 @@ and 7:00 PM; the 3:30/7 PM scheduled tasks are paused until then.) The owner gav
     opens on). Rewatches push average view percentage over 100%, which YouTube rewards heavily.
   - *Comment bait*: the last line or end card asks viewers something they want to answer ("Would YOU live
     here? 👇", "What would you sneeze at?"). Put the same question at the top of the description.
-  - *Double down on winners*: when one Short clearly beats the others (views/engaged views/stayed to watch),
-    make a Part 2 or a close variation of that premise next, and say "Part 2" in the title.
+  - *Double down on winners*: when one Short clearly beats the others, make a NEW standalone story in the same
+    vein next (owner: no Part 2s, no sequels).
   - *Titles*: the premise + a personal twist, under ~60 characters, 1 emoji, #shorts.
 - **Monetization goal (owner, 2026-12-19): YouTube Partner Program through Shorts within 30 days (by ~2027-01-18).**
   Targets: 500 subs + 3M Shorts views / 90 days (lower tier), then 1,000 subs + 10M (Shorts ad revenue). Every
@@ -36,11 +36,9 @@ and 7:00 PM; the 3:30/7 PM scheduled tasks are paused until then.) The owner gav
     every time, same caption style) so viewers recognise the channel and subscribe for the series.
     Description line 2: "New town every day — subscribe 🏠".
   - *More subscribers (owner, 2026-12-19: ~2,000 views, 1 sub)*: give viewers a reason to come BACK.
-    1. Series badge: a small "TOWN #N" tag (N = episode number) top-left for the whole video and in the title
-       end, so it feels like a collection worth following.
-    2. Part 2 cliffhangers on winners: when a Short beats ~50% stayed / 1k views in a day, the next one is its
-       Part 2 and that Short's last line is a cliffhanger + "follow so you see Part 2" (ep02 proved sequels work
-       once the feed has found the audience). Always recap the premise in the first line of a Part 2.
+    1. NO series number/badge anywhere (owner, 2026-12-19).
+    2. NO more Part 2s, ever (owner, 2026-12-19): every Short is a brand-new standalone story, even when one wins.
+       Double down on a winner by making a NEW story in the same vein, not a sequel.
     3. Reply to comments every run with the Windsor connector (youtube_reply_to_comment): short, in-character,
        friendly replies to every new viewer comment (not the owner's). Never ask for subs in replies.
     4. Follow line inside the story + "NEW TOWN EVERY DAY — FOLLOW" end card on every Short.

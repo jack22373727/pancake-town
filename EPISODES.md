@@ -36,7 +36,6 @@ found Roblox-storytime viewers; school + crush + "everyone is staring at me" is 
   grows huge, head bursting through the school roof, kids' faces looking up (`shock`), end.
 - **Shrink/grow FX:** scale tweens with a squash pop, "whoop" SFX down-pitch on shrink, up-pitch on grow,
   white flash on the roof burst + debris boxes. Each shrink shows a quick ruler/height compare.
-- **Series badge:** "TOWN #4" top-left all video.
 - **Title:** "If You Lie, You SHRINK… So I Lied to My Crush 😳 #shorts"
 - **Description line 1:** "What would YOU lie about? 👇"  line 2: "New town every day — subscribe 🏠"
   then 3-4 hashtags: #roblox #robloxstory #storytime #shorts
