@@ -19,3 +19,4 @@ Slots: 11:00, 15:30, 19:00 America/Chicago daily. ep01-ep02 = Milo/Pancake Town;
 
 ## Problems
 (none)
+- test run started
