@@ -47,3 +47,4 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   mid-video — a 34 s Part 2 with recap-dependent story sags. Keep final length 25-30 s, escalate every ~5 s
   (new bigger problem each beat), and never spend lines explaining earlier episodes. (3) 0 subs from 281 views
   → the in-story follow CTA rule matters.
+- 2026-12-19 2:05 PM (owner, ep02 at 64 min): 289 views, 113 engaged, 40.4% stayed, avg 0:20, 0 subs. Flat since ~30 min: the feed stopped pushing. A Short that stalls under ~45% stayed in its first hour rarely recovers; put the effort into the next one.
