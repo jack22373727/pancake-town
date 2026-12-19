@@ -33,7 +33,7 @@ and 7:00 PM; the 3:30/7 PM scheduled tasks are paused until then.) The owner gav
   Short is tailored for this:
   - *Subscribers*: a quick spoken + caption CTA folded into the story near the end, never a pause
     ("follow so you don't end up in this town too"), and a recurring narrator identity ("In this town…" opener
-    every time, same yellow caption style) so viewers recognise the channel and subscribe for the series.
+    every time, same caption style) so viewers recognise the channel and subscribe for the series.
     Description line 2: "New town every day — subscribe 🏠".
   - *Pass the human YPP review (no "mass-produced / repetitive" look)*: a genuinely new premise, cast, set,
     colour palette and twist every video; no reused shots, no recycled script structure word-for-word; real
@@ -54,9 +54,18 @@ and 7:00 PM; the 3:30/7 PM scheduled tasks are paused until then.) The owner gav
   hats). Varied sets: suburban street with road and sidewalks, houses, school classroom with desks, bus stop, store.
 - **No background blur / depth of field.** Keep the whole frame sharp (the owner's reference was a long-form
   video shown in a phone frame; Shorts are full-screen and sharp).
-- Vertical 9:16 1080x1920, bright smooth Roblox-style 3D (Three.js, rounded-box avatars, canvas-texture faces).
-- Captions: bold yellow `#FFE419` Luckiest Guy, thick black outline, ONE word at a time, bouncy pop (main
-  character's lines white). SFX words as captions occasionally.
+- **Graphic style = the owner's reference video (owner, 2026-12-19). Build every scene with `engine/kit.js`**
+  (`import * as K from '/engine/kit.js'`; see `episodes/style/scene.js` for a working example):
+  classic R6 Roblox proportions (`K.makeR6`: smaller cylinder head, 2x2 torso, textured shirts — polo, plaid,
+  hoodie, blazer+tie, stripe, tee — jeans/pants, curly/braid/long/bun/cap/buzz hair), thin-line classic Roblox
+  faces (`K.face`: smile, neutral, happy, laugh, sad, worried, cry, shock, angry, smug, sleepy, man, grin),
+  ACES-tone-mapped soft natural lighting (`K.setup`, call `K.aimSun` every frame), realistic suburb (lap-siding
+  houses with shutters, gem planters, shingle roofs, sidewalks, yellow-dashed asphalt, trees, fences, bus stop)
+  and classroom (`K.classroom`: wood or checker floor, whiteboard text, desks with blue chairs). Muted realistic
+  palette — NOT the candy-pastel chibi look of ep01-ep03. Camera mostly at eye level: close-ups and
+  over-the-shoulder, fov 34-46. Extend kit.js (new sets/props/hair) rather than writing one-off styles.
+- Captions (reference style): white lowercase Montserrat ExtraBold with a soft dark shadow, mid-screen, ONE word
+  at a time, tiny pop only (`K.styleCaption(capEl)` once, `K.popCaption(capEl, word, dt)` per frame). End card may stay bold.
 - Voice: everyone is ElevenLabs **"Adam - Dominant, Firm"**, voice_id `pNInz6obpgDQGcFmaJgB`, model `eleven_v4`,
   ONE take, hyped fast "Roblox rant/storytime" delivery with v4 tags ([excited], [shouting], [dramatically],
   [sarcastic], [whispering]); do NOT use [pause] tags. Clips are 1.3x, and the finished video is sped up 1.3x again.
