@@ -40,3 +40,10 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - ep01 after ~1.5 h: 115 views, 4 likes, 1 comment ("PART 2 SOON!!!!", 2 likes). Viewers want the continuation,
   so ep02 (Milo Part 2) is wanted. Retention/engaged-view data not in yet (YouTube lag 1-2 days).
 - 2026-12-19 (owner, later): ep02 climbed to ~100 views, stayed-to-watch up to 38% (from 35.5% at 35 views). Early tiny-sample numbers swing; judge a video at 500+ views. Still below ep01's 44.1% → standalone-opening rule stands.
+- 2026-12-19 1:39 PM (owner screenshots, ep02 at 38 min): 281 views, 107 engaged, 39.4% stayed, avg view
+  duration 0:20 of 0:34 (~58%; ep01 was 0:35 of 0:38 ≈ 92%), 0 subs, 0.7 h watch time. Views jumped ~20-25 min
+  after posting then flattened at ~270 = the feed's test batch ended without a wider push.
+  Lessons: (1) the hook still loses 60% in the first second; (2) unlike ep01, people who stay ALSO drop out
+  mid-video — a 34 s Part 2 with recap-dependent story sags. Keep final length 25-30 s, escalate every ~5 s
+  (new bigger problem each beat), and never spend lines explaining earlier episodes. (3) 0 subs from 281 views
+  → the in-story follow CTA rule matters.
