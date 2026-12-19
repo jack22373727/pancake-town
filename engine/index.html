@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Pancake Town</title>
+<style>
+@font-face{font-family:Lucky;src:url('/node_modules/@fontsource/luckiest-guy/files/luckiest-guy-latin-400-normal.woff2') format('woff2');}
+html,body{margin:0;padding:0;background:#000;overflow:hidden}
+#wrap{position:relative;width:1080px;height:1920px}
+canvas{display:block}
+#cap{position:absolute;left:0;right:0;top:1180px;text-align:center;font-family:Lucky,sans-serif;font-size:170px;line-height:1;color:#FFE419;
+ -webkit-text-stroke:16px #111;paint-order:stroke fill;text-shadow:0 12px 0 rgba(0,0,0,.35);letter-spacing:2px;transform-origin:50% 60%}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body><div id="wrap"><div id="cap"></div><div id="flash"></div></div>
+<script type="module">const ep=new URLSearchParams(location.search).get('ep'); import(`/episodes/${ep}/scene.js`).catch(e=>{console.error(e);window.LOADERR=String(e)});</script></body></html>
