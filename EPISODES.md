@@ -5,6 +5,7 @@ Slot: 13:00 America/Chicago, one Short a day (free Windsor plan = 1 upload/day; 
 | ep | publish (Central) | premise | YouTube id |
 |---|---|---|---|
 | ep01 | 2026-12-19 (posted right away) | it rains pancakes; town is a giant's breakfast | UwlOn5MELX4 |
+| ep02 | 2026-12-19 13:00 (auto, uploaded 2026-12-19 00:15 Pacific) | Milo Part 2: the giant's fork, syrup, Waffle Town | 7WBFI7xjeR8 |
 
 ## NEXT UP (owner's pick) — plan for 2026-12-19
 - **ep03 = "In this town, if you sneeze, you TELEPORT."** The owner asked for this as the first new story after
@@ -28,11 +29,8 @@ Slot: 13:00 America/Chicago, one Short a day (free Windsor plan = 1 upload/day; 
   is eating it. "This town was never a town. It was BREAKFAST." The fork plunges down.
 - Cliffhanger: the giant's fork is coming down at Milo and the town. "TO BE CONTINUED... PART 2?"
 
+## ep02 — "The Giant's Fork Froze ONE INCH Above Him… (Part 2) 😱"
+- Scheduled: 2026-12-19 13:00 Central (uploaded by the setup session after the Windsor daily reset)
+- YouTube: https://www.youtube.com/watch?v=7WBFI7xjeR8 (id 7WBFI7xjeR8)
+
 ## Problems
-- 2026-12-18 evening run (ep02, Milo Part 2): video built and pushed (`videos/ep02.mp4`, 34.3 s,
-  raw URL returns 200), but the YouTube upload was REFUSED by Windsor.ai: "daily YouTube upload limit for this
-  team: 1 upload a day. 0 uploads remain today. Resets at midnight Pacific." ep02 is NOT on YouTube yet. The setup session uploads it after the reset (00:15 Pacific)
-  for 2026-12-19 13:00 Central. Next run after the reset: upload the existing `videos/ep02.mp4` (do not re-render) with
-  title "The Giant's Fork Froze ONE INCH Above Him… (Part 2) 😱 #shorts" for the next free slot.
-  The free Windsor plan (1 upload/day) cannot support 3 Shorts a day; the owner needs a paid Windsor plan
-  or to cut the schedule to one slot.
