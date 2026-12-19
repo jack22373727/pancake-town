@@ -79,18 +79,18 @@ helpers (avatar builder, faces, captions, camera shot list, end card), then repl
 animation. Keep `window.EVENTS/SHOTS/VO/DUR/READY` and a deterministic `renderAt(t)`.
 
 ## Manual-upload runs (3:30 PM task)
-The owner wants **2 Shorts a day**: 1 PM (automatic) + 3:30 PM (the owner uploads it). The 7 PM task is paused.
+The owner wants **2 Shorts a day**: 12 PM noon (automatic; moved from 1 PM on 2026-12-19 by the owner) + 3:30 PM (the owner uploads it). The 7 PM task is paused.
 Until the Windsor upgrade the owner uploads the 3:30 PM Short themselves. Those runs do everything
 EXCEPT the YouTube upload: make the episode, push it, then add it to EPISODES.md marked **MANUAL UPLOAD (owner)**
 with its slot, the download link `https://github.com/jack22373727/pancake-town/raw/main/videos/epNN.mp4`, and the
 ready-to-paste title, description and tags. Do not call youtube_upload_video in these runs, and do not count them
 against the 1-a-day limit. End the run with a short summary containing the download link, title and description so
-the owner's notification has everything. The 1 PM run never picks up MANUAL UPLOAD episodes.
+the owner's notification has everything. The 12 PM run never picks up MANUAL UPLOAD episodes.
 
 ## Daily steps (repo root)
 0. **Upload limit / queue check.** Windsor's plan allows 1 YouTube upload per day (resets midnight Pacific).
    - If EPISODES.md lists a built episode marked **PENDING UPLOAD** (video already in `videos/`), do NOT make a new
-     one: just upload that video (step 9) for the next free 13:00 slot, log it, push, and stop.
+     one: just upload that video (step 9) for the next free 12:00 slot, log it, push, and stop.
    - Otherwise, if an upload already happened since the last midnight Pacific (see EPISODES.md times), still make
      the new episode, push it, skip the upload, and mark it **PENDING UPLOAD** in EPISODES.md with its planned
      title/description/tags, so the next run uploads it.
@@ -140,7 +140,7 @@ the owner's notification has everything. The 1 PM run never picks up MANUAL UPLO
 8. **Commit & push** episode folder + `videos/epNN.mp4` to `main` (public raw URL is the upload source):
    `https://raw.githubusercontent.com/jack22373727/pancake-town/main/videos/epNN.mp4` (check it returns 200).
 9. **Upload** (Windsor.ai connector, connector `youtube`, account `226073`): `youtube_upload_video` with
-   `privacy_status: "private"` + `publish_at` = the earliest 13:00 America/Chicago slot that
+   `privacy_status: "private"` + `publish_at` = the earliest 12:00 America/Chicago slot that
    is at least 45 min in the future and not already taken in EPISODES.md (ISO with offset, e.g.
    `2026-12-20T15:30:00-06:00`; Central is -06:00 in winter, -05:00 in summer). YouTube flips it public then.
    Record the slot in EPISODES.md immediately after the upload succeeds.

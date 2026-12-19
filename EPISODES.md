@@ -1,6 +1,6 @@
 # Episodes (upload log + premises used)
 
-Slot: 13:00 America/Chicago, one Short a day (free Windsor plan = 1 upload/day; 3 a day after the owner upgrades). ep01-ep02 = Milo/Pancake Town; ep03+ = new standalone stories.
+Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free Windsor plan = 1 upload/day; 3 a day after the owner upgrades). ep01-ep02 = Milo/Pancake Town; ep03+ = new standalone stories.
 
 | ep | publish (Central) | premise | YouTube id |
 |---|---|---|---|
