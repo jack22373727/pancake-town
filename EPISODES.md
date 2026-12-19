@@ -8,17 +8,39 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep02 | 2026-12-19 13:00 (auto, uploaded 2026-12-19 00:15 Pacific) | Milo Part 2: the giant's fork, syrup, Waffle Town | 7WBFI7xjeR8 |
 | ep03 | 2026-12-19 15:30 (MANUAL UPLOAD by owner) | if you sneeze you teleport; Sneezy Zoe wins Field Day; coach ends up on the moon | (owner uploads) |
 
-## NEXT UP (owner's pick) — plan for 2026-12-19
-- **ep03 = "In this town, if you sneeze, you TELEPORT."** The owner asked for this as the first new story after
-  Part 2. New hero, new sets; open on a sneeze close-up with the line at frame 0, then the teleport.
-- **The 7:17 AM run on 2026-12-19 (1 PM task) makes ep03 as a MANUAL UPLOAD (owner) for 3:30 PM Central on
-  2026-12-19.** Today's automatic upload is used by ep02. Do NOT mark ep03 PENDING UPLOAD and do NOT upload it.
-  Log it with the download link and a ready-to-paste title/description/tags, and end the run with that
-  summary for the owner (post at 3:30 PM Central, not made for kids).
-- **The 3:30 PM task's run on 2026-12-19 must stop without making a video**, because ep03 fills that slot. It
-  should just end saying so. The 7 PM task runs as normal.
-- DONE: ep03 was made by the 1 PM task's run (7:20 AM Central) and logged below as MANUAL UPLOAD (owner).
-- From 2026-12-20, everything runs as normal. Remove this section once 2026-12-19 is over.
+## NEXT UP (owner wants this one to GO VIRAL) — plan for 2026-12-20, 12:00 PM automatic upload
+This is the first Short in the reference look (engine/kit.js) with the monetization rules. Use this premise and
+script (tweak wording only if timing needs it). It is built on what worked: ep02 hit 58% stayed once the feed
+found Roblox-storytime viewers; school + crush + "everyone is staring at me" is that audience's core.
+- **ep04 = "In this town, every time you LIE… you SHRINK."** Hero: Arlo (black polo w/ star, curly brown hair,
+  light skin) — same look as kit test. School + suburb sets from kit.js.
+- **Frame 0 (hook):** extreme close-up of Arlo's face, `shock`, already ankle-high on top of his desk next to a
+  GIANT eraser and pencil (scale him 0.25), camera low and pushing in; first caption word on screen at frame 0.
+- **Script (~100 words, gapless, hyped Roblox-storytime Adam, v4 tags, no [pause]):**
+  1. [excited] In this town, every time you lie… you SHRINK.
+  2. And I'm the WORST liar in the whole school.
+  3. "Arlo, did you do your homework?" [sarcastic] "Yep!" — two inches gone.
+  4. "Is that your lunch money?" "Totally!" — now I'm the size of a PENCIL.
+  5. Then my crush, Maya, looked at me and asked… [whispering] "do you like me?"
+  6. [shouting] I panicked. I said "NOPE."
+  7. Now I live in her pencil case.
+  8. [dramatically] Then the principal asked the WHOLE school: "Who broke the trophy?"
+  9. Every single kid pointed… at the tiny guy.
+  10. So for the first time EVER, I told the truth…
+  11. [shouting] and I grew so big I went through the ROOF.
+  12. Follow, so you never end up in this town… [excited] because in this town, every time you lie…
+  (line 12 loops into line 1 — the video ends mid-sentence that the opening completes)
+- **Escalation every ~3-5 s:** homework (small shrink) → lunch money (pencil-size, sitting in the pencil tray)
+  → crush (Maya, long hair, blazer; giant face looming over tiny Arlo) → inside the pencil case (zipper
+  closing, dark) → principal in hallway/gym in front of whole school, 9+ kids all pointing down → truth → Arlo
+  grows huge, head bursting through the school roof, kids' faces looking up (`shock`), end.
+- **Shrink/grow FX:** scale tweens with a squash pop, "whoop" SFX down-pitch on shrink, up-pitch on grow,
+  white flash on the roof burst + debris boxes. Each shrink shows a quick ruler/height compare.
+- **Title:** "If You Lie, You SHRINK… So I Lied to My Crush 😳 #shorts"
+- **Description line 1:** "What would YOU lie about? 👇"  line 2: "New town every day — subscribe 🏠"
+  then 3-4 hashtags: #roblox #robloxstory #storytime #shorts
+- **Pinned-comment text for the owner** (Windsor can't pin): "would you survive in this town? 😭"
+- Remove this section once ep04 is uploaded.
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
