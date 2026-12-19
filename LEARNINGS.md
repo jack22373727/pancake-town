@@ -48,3 +48,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   (new bigger problem each beat), and never spend lines explaining earlier episodes. (3) 0 subs from 281 views
   → the in-story follow CTA rule matters.
 - 2026-12-19 2:05 PM (owner, ep02 at 64 min): 289 views, 113 engaged, 40.4% stayed, avg 0:20, 0 subs. Flat since ~30 min: the feed stopped pushing. A Short that stalls under ~45% stayed in its first hour rarely recovers; put the effort into the next one.
+- 2026-12-19 2:18 PM (owner, ep02 at 78 min): SECOND PUSH. Flat at ~290 from ~30-65 min, then a new test batch
+  took it to 430 views, 187 engaged, stayed-to-watch up to 46.5% (the new batch stayed ~60%+), avg 0:21, 1.3 h watch.
+  Correction to the 64-min note: a flat line is NOT the end — YouTube re-tests Shorts in waves (minutes to days
+  apart). Judge a Short after 24-48 h, not in the first hour. The audience it gets on later waves fits better.
