@@ -23,9 +23,8 @@ review, at **11:00 AM, 3:30 PM and 7:00 PM US Central** (America/Chicago). The o
   gestures on talking, squash/stretch reactions, characters actually doing what the line says. Several characters
   per story (family, classmates, teacher, neighbors) in varied Roblox-style outfits (hoodies, hair accessories,
   hats). Varied sets: suburban street with road and sidewalks, houses, school classroom with desks, bus stop, store.
-- **Shallow depth of field** like the reference: use `engine/dof.js` (`makeDOF`, call `dof.render(focusDist,
-  strength)` instead of renderer.render; strength ~0.6-0.8 on close-ups, 0 on wide shots). It needs
-  `logarithmicDepthBuffer: false` on the renderer (keep the camera near plane ≥0.3).
+- **No background blur / depth of field.** Keep the whole frame sharp (the owner's reference was a long-form
+  video shown in a phone frame; Shorts are full-screen and sharp).
 - Vertical 9:16 1080x1920, bright smooth Roblox-style 3D (Three.js, rounded-box avatars, canvas-texture faces).
 - Captions: bold yellow `#FFE419` Luckiest Guy, thick black outline, ONE word at a time, bouncy pop (main
   character's lines white). SFX words as captions occasionally.
