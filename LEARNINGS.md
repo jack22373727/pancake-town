@@ -7,6 +7,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - The Shorts feed is pushing the channel (96% of ep01 views). Cliffhanger endings get "PART 2" comments.
 
 ## What doesn't
+- Sequels opening on context strangers don't have (ep02: 35.5% stayed vs ep01's 44%).
 - **The first second loses most people**: ep01 "stayed to watch" 44.1% vs 55.9% swiped away. Only the hook
   needs fixing. In ep01 the narration didn't start until ~0.8 s (final time) and the first frame was a
   wide shot plus an incoming pancake. FIX for every episode: (1) the narrator speaks from frame 0, with no
@@ -15,6 +16,12 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-19 afternoon (owner, YouTube Studio): ep02 (Part 2) after ~1-2 h: 35 views, **35.5% stayed to watch**
+- Worse than ep01's 44%. Likely cause: a Part 2 shown to strangers who never saw Part 1, and it opens on the back of
+  Milo's head under a fork, with "In this town, we were all breakfast…", which only makes sense if you saw ep01.
+- Rule: never open with something that needs earlier context. Even a sequel's first second must stand alone, and
+  frame 0 should show a FACE (eyes visible, big emotion) plus the full premise. Prefer standalone stories; do a
+  Part 2 only when the first part clearly wins, and recap its premise in the first line.
 ### 2026-12-19 7:20 AM Central (ep03 run)
 - Windsor per-video analytics still empty for the last 28 days (YouTube lag); no retention data yet (no video 48 h old).
   Only comment is still "PART 2 SOON!!!!" (3 likes) on ep01, already answered by ep02.
