@@ -52,3 +52,8 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   took it to 430 views, 187 engaged, stayed-to-watch up to 46.5% (the new batch stayed ~60%+), avg 0:21, 1.3 h watch.
   Correction to the 64-min note: a flat line is NOT the end — YouTube re-tests Shorts in waves (minutes to days
   apart). Judge a Short after 24-48 h, not in the first hour. The audience it gets on later waves fits better.
+- 2026-12-19 3:21 PM (owner, ep02 at ~2.3 h): THIRD WAVE. 782 views, 395 engaged, stayed-to-watch 56.0% (best so
+  far; was 35.5% at 35 views), avg 0:22 of 0:34, 2.9 h watch time, still 0 subs. Each wave's audience stayed
+  longer than the last: the feed is learning who likes this (Roblox storytime viewers). Keep the style/voice
+  consistent so the feed keeps sending the same audience. Subs still zero on ~2,000 channel views → the in-story
+  follow line + "new town every day" end card are a must on every Short.
