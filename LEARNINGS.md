@@ -59,3 +59,4 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   follow line + "new town every day" end card are a must on every Short.
 - 2026-12-19 3:47 PM (owner, ep02 at ~2.8 h): 1,001 views (passed ep01), 513 engaged, 58.2% stayed, avg 0:25 of 0:34 (~73%), 4.5 h watch, 9 likes, 0 subs. Fourth wave; still climbing.
 - 2026-12-19 4:41 PM (owner, ep03 at 71 min, owner's manual upload 15:30): only 11 views — no test batch yet, while ep02 (posted 2.5 h earlier) was mid-push. Checking: restrictions/copyright, made-for-kids, visibility. Revisit tomorrow before drawing conclusions.
+- 2026-12-19 ~5 PM (owner): ep02 flat at ~1.1k views; ep03 still ~11 views. So ep03's slow start is not only 'ep02 hogging the feed'. Re-check both tomorrow.
