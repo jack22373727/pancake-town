@@ -16,20 +16,20 @@ found Roblox-storytime viewers; school + crush + "everyone is staring at me" is 
   light skin) — same look as kit test. School + suburb sets from kit.js.
 - **Frame 0 (hook):** extreme close-up of Arlo's face, `shock`, already ankle-high on top of his desk next to a
   GIANT eraser and pencil (scale him 0.25), camera low and pushing in; first caption word on screen at frame 0.
-- **Script (~100 words, gapless, hyped Roblox-storytime Adam, v4 tags, no [pause]):**
-  1. [excited] In this town, every time you lie… you SHRINK.
-  2. And I'm the WORST liar in the whole school.
-  3. "Arlo, did you do your homework?" [sarcastic] "Yep!" — two inches gone.
-  4. "Is that your lunch money?" "Totally!" — now I'm the size of a PENCIL.
-  5. Then my crush, Maya, looked at me and asked… [whispering] "do you like me?"
-  6. [shouting] I panicked. I said "NOPE."
-  7. Now I live in her pencil case.
-  8. [dramatically] Then the principal asked the WHOLE school: "Who broke the trophy?"
-  9. Every single kid pointed… at the tiny guy.
-  10. So for the first time EVER, I told the truth…
-  11. [shouting] and I grew so big I went through the ROOF.
-  12. Follow, so you never end up in this town… [excited] because in this town, every time you lie…
-  (line 12 loops into line 1 — the video ends mid-sentence that the opening completes)
+- **VOICE IS ALREADY DONE — the owner recorded it themselves ("the viral voice"). Do NOT generate speech with
+  ElevenLabs for ep04** (saves credits). Files in `episodes/ep04/voice/`: `owner_take.mp3` (= `take.mp3`),
+  `words_raw.txt` (word timings from ElevenLabs Scribe), `lines.json` (l01-l12), and the cut clips
+  `l01.wav`…`l12.wav` + `vow.json`, `lead.json`, `timeline.json`, made with `SP=0.85 python3 tools/cut_lines.py
+  episodes/ep04/voice` (the owner's take is already fast, so clips are slowed to 0.85 and the normal 1.3x
+  whole-video speed-up gives ~1.1x final ≈ Adam's old pace). Don't re-run cut_lines with the default SP.
+  Use `timeline.json` for say() start times; scene voice ends ≈ 28.7 s scene time (≈ 22 s final) + end card.
+- **Recorded script (captions must match these words exactly; caps = emphasis):**
+  l01 In this town, every time you lie… you SHRINK, · l02 and I'm the WORST liar in school. ·
+  l03 "Did you do your homework?" "Yep." Two inches gone. · l04 "Is that your lunch money?" "Totally." Now I'm
+  pencil-sized. · l05 Then my crush asked… "Do you like me?" · l06 I panicked. I said "NOPE." · l07 Now I live in
+  her pencil case. · l08 Then the principal asked the WHOLE school: "Who broke the trophy?" · l09 Everyone pointed
+  at me, · l10 so I told the truth · l11 and grew so big I went through the ROOF. · l12 Follow, because in this
+  town, every time you lie… (l12 loops into l01)
 - **Escalation every ~3-5 s:** homework (small shrink) → lunch money (pencil-size, sitting in the pencil tray)
   → crush (Maya, long hair, blazer; giant face looming over tiny Arlo) → inside the pencil case (zipper
   closing, dark) → principal in hallway/gym in front of whole school, 9+ kids all pointing down → truth → Arlo

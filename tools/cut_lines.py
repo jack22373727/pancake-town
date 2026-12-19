@@ -10,8 +10,9 @@ start, already /1.3), lead.json (how far each clip really starts before its nomi
 In scene.js paste VOW = vow.json and call say(id, t0, dur, 'TEXT', ...) with one caption word per spoken word.
 ElevenLabs word starts often run ~0.1-0.25 s late, so each cut walks back to real silence (no clipped first syllable).
 """
-import sys, json, subprocess, wave, numpy as np
-D = sys.argv[1]; SP = 1.3; SR = 44100
+import sys, os, json, subprocess, wave, numpy as np
+# SP = per-clip speed-up (default 1.3). For an already-fast owner-recorded take use e.g. SP=0.85 (env var).
+D = sys.argv[1]; SP = float(os.environ.get('SP', 1.3)); SR = 44100
 subprocess.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-i', f'{D}/take.mp3', '-ac', '1', '-ar', str(SR), f'{D}/take.wav'], check=True)
 w = wave.open(f'{D}/take.wav'); a = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768.0
 words = [x.rsplit(' ', 2) for x in open(f'{D}/words_raw.txt').read().strip().split('|')]
