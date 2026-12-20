@@ -83,3 +83,4 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   4.9 h watch, +1 sub. Lessons: (1) a stuck Short is NOT dead — the feed can start testing 15+ h later; never
   delete/reupload. (2) The manual-upload suspicion was wrong. (3) Standalone premise + sneeze close-up hook +
   ~30 s length = best retention so far. Keep stories ~23-30 s.
+- 2026-12-20 12:26 PM (owner): ep04 at 26 min = 6 views, all channel pages, 0 Shorts feed; ep03 had stopped at ~1.3k. Pattern so far: ep03 + ep04 both got NO feed test in the first hours (ep03's came ~15 h later). Don't judge a Short before ~24 h; compare at 24 h.
