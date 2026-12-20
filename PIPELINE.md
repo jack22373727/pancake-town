@@ -27,6 +27,11 @@ and 7:00 PM; the 3:30/7 PM scheduled tasks are paused until then.) The owner gav
     here? 👇", "What would you sneeze at?"). Put the same question at the top of the description.
   - *Double down on winners*: when one Short clearly beats the others, make a NEW standalone story in the same
     vein next (owner: no Part 2s, no sequels).
+  - *Break the ~1k ceiling (2026-12-20: ep01/02/03 all stalled at ~1.0-1.3k)*: past the first test batches the feed
+    wants more than "stayed to watch". Targets: average % viewed >100% (loops/rewatches; ep03 was ~82%),
+    likes >3% of views (ep02 was ~0.8%), comments and SHARES. So every Short also gets: a share-bait angle
+    ("send this to the friend who…" in the description line 1 or the comment-bait question), a relatable premise
+    kids want to send to friends, an ending that loops seamlessly, and a punchline in the last 2 seconds.
   - *Titles*: the premise + a personal twist, under ~60 characters, 1 emoji, #shorts.
 - **Monetization goal (owner, 2026-12-19): YouTube Partner Program through Shorts within 30 days (by ~2027-01-18).**
   Targets: 500 subs + 3M Shorts views / 90 days (lower tier), then 1,000 subs + 10M (Shorts ad revenue). Every
