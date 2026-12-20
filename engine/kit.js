@@ -55,13 +55,15 @@ export function setup(wrap, o = {}) {
 // call every frame after the camera is placed: keeps the shadow box on what we look at
 export function aimSun(sun, tgt, dir = V(28, 55, 32)) { sun.position.copy(tgt).add(dir); sun.target.position.copy(tgt); sun.target.updateMatrixWorld(); }
 
-// ---------- captions (reference style: white, lowercase, heavy rounded sans, soft shadow, mid-screen) ----------
-export const CAPTION_FONT = "@font-face{font-family:Mont;font-weight:800;src:url('/node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2') format('woff2');}";
+// ---------- captions (owner, 2026-12-19: white text, thick black outline, cartoonish rounded font, smaller) ----------
+// To switch font: drop the .woff2/.ttf in /fonts (or node_modules) and change CAPTION_FONT_URL (+ weight).
+export const CAPTION_FONT_URL = '/node_modules/@fontsource/fredoka/files/fredoka-latin-700-normal.woff2';
+export const CAPTION_FONT = `@font-face{font-family:CapFont;font-weight:700;src:url('${CAPTION_FONT_URL}');}`;
 export async function styleCaption(el) {
   const st = document.createElement('style'); st.textContent = CAPTION_FONT; document.head.appendChild(st);
-  await document.fonts.load('800 100px Mont');
-  Object.assign(el.style, { fontFamily: 'Mont, sans-serif', fontWeight: '800', fontSize: '104px', color: '#ffffff', top: '1010px',
-    webkitTextStroke: '0px', textShadow: '0 4px 10px rgba(0,0,0,.55), 0 0 3px rgba(0,0,0,.6)', letterSpacing: '0px', textTransform: 'lowercase' });
+  await document.fonts.load('700 100px CapFont');
+  Object.assign(el.style, { fontFamily: 'CapFont, sans-serif', fontWeight: '700', fontSize: '118px', color: '#ffffff', top: '1040px',
+    webkitTextStroke: '22px #000', paintOrder: 'stroke fill', textShadow: '0 6px 0 rgba(0,0,0,.85)', letterSpacing: '1px', textTransform: 'lowercase', lineHeight: '1' });
 }
 // per-frame: tiny pop-in only (reference captions barely move)
 export function popCaption(el, word, dt) { el.textContent = word || ''; const s = 0.86 + 0.14 * easeOut(dt / 0.09); el.style.transform = `scale(${s})`; }

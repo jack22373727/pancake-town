@@ -71,8 +71,10 @@ and 7:00 PM; the 3:30/7 PM scheduled tasks are paused until then.) The owner gav
   and classroom (`K.classroom`: wood or checker floor, whiteboard text, desks with blue chairs). Muted realistic
   palette — NOT the candy-pastel chibi look of ep01-ep03. Camera mostly at eye level: close-ups and
   over-the-shoulder, fov 34-46. Extend kit.js (new sets/props/hair) rather than writing one-off styles.
-- Captions (reference style): white lowercase Montserrat ExtraBold with a soft dark shadow, mid-screen, ONE word
-  at a time, tiny pop only (`K.styleCaption(capEl)` once, `K.popCaption(capEl, word, dt)` per frame). End card may stay bold.
+- Captions (owner, 2026-12-19): WHITE text, thick BLACK outline, cartoonish rounded font (Fredoka Bold until the
+  owner sends their font — then set `CAPTION_FONT_URL` in kit.js), lowercase, ~118 px (smaller than ep01-03), mid-
+  screen, ONE word at a time, small pop (`K.styleCaption(capEl)` once, `K.popCaption(capEl, word, dt)` per frame).
+  Never yellow.
 - Voice: everyone is ElevenLabs **"Adam - Dominant, Firm"**, voice_id `pNInz6obpgDQGcFmaJgB`, model `eleven_v4`,
   ONE take, hyped fast "Roblox rant/storytime" delivery with v4 tags ([excited], [shouting], [dramatically],
   [sarcastic], [whispering]); do NOT use [pause] tags. Clips are 1.3x, and the finished video is sped up 1.3x again.
