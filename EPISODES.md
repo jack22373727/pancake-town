@@ -8,7 +8,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep02 | 2026-12-19 13:00 (auto, uploaded 2026-12-19 00:15 Pacific) | Milo Part 2: the giant's fork, syrup, Waffle Town | 7WBFI7xjeR8 |
 | ep03 | 2026-12-19 15:30 (MANUAL UPLOAD by owner) | if you sneeze you teleport; Sneezy Zoe wins Field Day; coach ends up on the moon | 1ET4GkPV4i8 (owner) |
 | ep04 | 2026-12-20 12:00 (auto, uploaded 2026-12-20 05:50 Pacific) | every time you lie you shrink; Arlo lies to his crush, lives in her pencil case, tells the truth and grows through the school roof | oNLdQbZicvI |
-| ep05 | 2026-12-20 15:30 (MANUAL UPLOAD by owner) | every time you get embarrassed you float; Kai: mom's kiss → bus-stop roof, calls teacher mom → ceiling, crush waves on picture day → over the town, dances to come down, lands in the photo | (owner) |
+| ep05 | 2026-12-20 19:00 (MANUAL UPLOAD by owner; owner's voice) | every time you get embarrassed you float; Kai: mom's kiss → bus-stop roof, calls teacher mom → ceiling, crush waves on picture day → over the town, dances to come down, lands in the photo | (owner) |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -62,7 +62,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
   open, school exterior on a suburban street.
 
 ## ep05 — "If You Get Embarrassed, You FLOAT… on Picture Day 😳" — MANUAL UPLOAD (owner)
-- Slot: **2026-12-20 15:30 Central** (owner uploads it by hand; public Short; **not made for kids**; category Film & Animation)
+- Slot: **2026-12-20 19:00 Central** (moved from 15:30) (owner uploads it by hand; public Short; **not made for kids**; category Film & Animation)
 - Download: https://github.com/jack22373727/pancake-town/raw/main/videos/ep05.mp4
 - Title: `If You Get Embarrassed, You FLOAT… on Picture Day 😳 #shorts`
 - Description:

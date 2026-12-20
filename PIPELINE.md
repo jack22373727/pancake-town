@@ -96,9 +96,9 @@ and 7:00 PM; the 3:30/7 PM scheduled tasks are paused until then.) The owner gav
 helpers (avatar builder, faces, captions, camera shot list, end card), then replace the story, sets and
 animation. Keep `window.EVENTS/SHOTS/VO/DUR/READY` and a deterministic `renderAt(t)`.
 
-## Manual-upload runs (3:30 PM task)
-The owner wants **2 Shorts a day**: 12 PM noon (automatic; moved from 1 PM on 2026-12-19 by the owner) + 3:30 PM (the owner uploads it). The 7 PM task is paused.
-Until the Windsor upgrade the owner uploads the 3:30 PM Short themselves. Those runs do everything
+## Manual-upload runs (7 PM owner upload; the build task still runs late morning)
+The owner wants **2 Shorts a day**: 12 PM noon (automatic; moved from 1 PM on 2026-12-19 by the owner) + 7:00 PM (the owner uploads it by hand; moved from 3:30 PM on 2026-12-20 because 7 PM is prime time). The old separate 7 PM task stays paused; the former 3:30 task now builds the 7 PM Short.
+Until the Windsor upgrade the owner uploads the 7 PM Short themselves. Those runs do everything
 EXCEPT the YouTube upload: make the episode, push it, then add it to EPISODES.md marked **MANUAL UPLOAD (owner)**
 with its slot, the download link `https://github.com/jack22373727/pancake-town/raw/main/videos/epNN.mp4`, and the
 ready-to-paste title, description and tags. Do not call youtube_upload_video in these runs, and do not count them
