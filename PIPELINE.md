@@ -66,6 +66,10 @@ and 7:00 PM; the 3:30/7 PM scheduled tasks are paused until then.) The owner gav
   hats). Varied sets: suburban street with road and sidewalks, houses, school classroom with desks, bus stop, store.
 - **No background blur / depth of field.** Keep the whole frame sharp (the owner's reference was a long-form
   video shown in a phone frame; Shorts are full-screen and sharp).
+- **ORIGINAL characters and story details only (owner, 2026-12-20).** The owner's reference video was ONLY to
+  show the graphics/look. Never reuse its characters, names (e.g. "Arlo"), outfits (black polo + curly hair hero),
+  plots, signs or board text. Every Short invents its own cast: new names, new outfit/hair/skin combos,
+  and the main character must look clearly different from the previous episode's.
 - **Graphic style = the owner's reference video (owner, 2026-12-19). Build every scene with `engine/kit.js`**
   (`import * as K from '/engine/kit.js'`; see `episodes/style/scene.js` for a working example):
   classic R6 Roblox proportions (`K.makeR6`: smaller cylinder head, 2x2 torso, textured shirts — polo, plaid,

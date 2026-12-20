@@ -13,11 +13,11 @@ for (let i = 0; i < 6; i++) K.house(town, -32 + i * 16, 17, Math.PI, i + 2);
 for (let i = 0; i < 7; i++) K.tree(town, -48 + i * 16, -10.5, 0.8, i + 3);
 K.fence(town, -48, 48, -11.5);
 K.busStop(town, 30, -9.5);
-const room = K.classroom(scene, 300, 0, { board: 'New Park Ready by Summer', board2: 'fundraiser all week' });
-const arlo = K.makeR6({ shirt: { type: 'polo', color: '#1b1b1d', color2: '#f4f4f4' }, pants: { color: '#1b1b1d' }, shoes: '#ffffff', hair: { type: 'curly', color: '#4a2a18' }, face: 'sad' });
-arlo.position.set(0, 0.25, -6.3); scene.add(arlo);
-const fib = K.makeR6({ skin: K.SKINS.beige, shirt: { type: 'plaid', color: '#4d5a3a', color2: '#c9b98c' }, pants: { color: '#202020' }, hair: { type: 'bun', color: '#c8551f' }, face: 'smug' });
-fib.position.set(-4, 0.25, -7); fib.rotation.y = 0.9; scene.add(fib);
+const room = K.classroom(scene, 300, 0, { board: 'Science Fair Friday', board2: 'bring your volcano!' });
+const kid1 = K.makeR6({ shirt: { type: 'hoodie', color: '#2f7d6d', color2: '#ffffff' }, pants: { color: '#3b4a6b', jeans: true }, shoes: '#ffffff', hair: { type: 'short', color: '#6b4a2a' }, face: 'sad' });
+kid1.position.set(0, 0.25, -6.3); scene.add(arlo);
+const kid2 = K.makeR6({ skin: K.SKINS.beige, shirt: { type: 'plaid', color: '#4d5a3a', color2: '#c9b98c' }, pants: { color: '#202020' }, hair: { type: 'bun', color: '#c8551f' }, face: 'smug' });
+kid2.position.set(-4, 0.25, -7); kid2.rotation.y = 0.9; scene.add(fib);
 const girl = K.makeR6({ skin: K.SKINS.light, shirt: { type: 'blazer', color: '#55603a' }, pants: { color: '#2a2a2a', jeans: false }, hair: { type: 'long', color: '#5a3a22' }, face: 'neutral' });
 girl.position.set(4.5, 0.25, -6.8); girl.rotation.y = -0.7; scene.add(girl);
 const bro = K.makeR6({ skin: K.SKINS.brown, shirt: { type: 'hoodie', color: '#3a6ea5', color2: '#ffffff', text: 'SKATE' }, pants: { color: '#3b4a6b', jeans: true }, hair: { type: 'cap', cap: '#c0392b', color: '#1c1c1c' }, face: 'laugh' });
@@ -37,8 +37,8 @@ const SH = [
 ];
 window.renderAt = (t) => {
   const s = SH[Math.min(SH.length - 1, Math.floor(t))];
-  [arlo, fib, girl, bro, hero, ...kids].forEach((a, i) => K.idle(a, t, i));
-  K.talk(fib, t);
+  [kid1, kid2, girl, bro, hero, ...kids].forEach((a, i) => K.idle(a, t, i));
+  K.talk(kid2, t);
   camera.fov = s.fov; camera.position.copy(s.c); camera.updateProjectionMatrix(); camera.lookAt(s.t);
   K.aimSun(sun, s.t);
   K.popCaption(cap, s.cap, 1);
