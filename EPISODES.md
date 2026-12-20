@@ -6,41 +6,8 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 |---|---|---|---|
 | ep01 | 2026-12-19 (posted right away) | it rains pancakes; town is a giant's breakfast | UwlOn5MELX4 |
 | ep02 | 2026-12-19 13:00 (auto, uploaded 2026-12-19 00:15 Pacific) | Milo Part 2: the giant's fork, syrup, Waffle Town | 7WBFI7xjeR8 |
-| ep03 | 2026-12-19 15:30 (MANUAL UPLOAD by owner) | if you sneeze you teleport; Sneezy Zoe wins Field Day; coach ends up on the moon | (owner uploads) |
-
-## NEXT UP (owner wants this one to GO VIRAL) — plan for 2026-12-20, 12:00 PM automatic upload
-This is the first Short in the reference look (engine/kit.js) with the monetization rules. Use this premise and
-script (tweak wording only if timing needs it). It is built on what worked: ep02 hit 58% stayed once the feed
-found Roblox-storytime viewers; school + crush + "everyone is staring at me" is that audience's core.
-- **ep04 = "In this town, every time you LIE… you SHRINK."** Hero: Arlo (black polo w/ star, curly brown hair,
-  light skin) — same look as kit test. School + suburb sets from kit.js.
-- **Frame 0 (hook):** extreme close-up of Arlo's face, `shock`, already ankle-high on top of his desk next to a
-  GIANT eraser and pencil (scale him 0.25), camera low and pushing in; first caption word on screen at frame 0.
-- **VOICE IS ALREADY DONE — the owner recorded it themselves ("the viral voice"). Do NOT generate speech with
-  ElevenLabs for ep04** (saves credits). Files in `episodes/ep04/voice/`: `owner_take.mp3` (= `take.mp3`),
-  `words_raw.txt` (word timings from ElevenLabs Scribe), `lines.json` (l01-l12), and the cut clips
-  `l01.wav`…`l12.wav` + `vow.json`, `lead.json`, `timeline.json`, made with `SP=0.85 python3 tools/cut_lines.py
-  episodes/ep04/voice` (the owner's take is already fast, so clips are slowed to 0.85 and the normal 1.3x
-  whole-video speed-up gives ~1.1x final ≈ Adam's old pace). Don't re-run cut_lines with the default SP.
-  Use `timeline.json` for say() start times; scene voice ends ≈ 28.7 s scene time (≈ 22 s final) + end card.
-- **Recorded script (captions must match these words exactly; caps = emphasis):**
-  l01 In this town, every time you lie… you SHRINK, · l02 and I'm the WORST liar in school. ·
-  l03 "Did you do your homework?" "Yep." Two inches gone. · l04 "Is that your lunch money?" "Totally." Now I'm
-  pencil-sized. · l05 Then my crush asked… "Do you like me?" · l06 I panicked. I said "NOPE." · l07 Now I live in
-  her pencil case. · l08 Then the principal asked the WHOLE school: "Who broke the trophy?" · l09 Everyone pointed
-  at me, · l10 so I told the truth · l11 and grew so big I went through the ROOF. · l12 Follow, because in this
-  town, every time you lie… (l12 loops into l01)
-- **Escalation every ~3-5 s:** homework (small shrink) → lunch money (pencil-size, sitting in the pencil tray)
-  → crush (Maya, long hair, blazer; giant face looming over tiny Arlo) → inside the pencil case (zipper
-  closing, dark) → principal in hallway/gym in front of whole school, 9+ kids all pointing down → truth → Arlo
-  grows huge, head bursting through the school roof, kids' faces looking up (`shock`), end.
-- **Shrink/grow FX:** scale tweens with a squash pop, "whoop" SFX down-pitch on shrink, up-pitch on grow,
-  white flash on the roof burst + debris boxes. Each shrink shows a quick ruler/height compare.
-- **Title:** "If You Lie, You SHRINK… So I Lied to My Crush 😳 #shorts"
-- **Description line 1:** "What would YOU lie about? 👇"  line 2: "New town every day — subscribe 🏠"
-  then 3-4 hashtags: #roblox #robloxstory #storytime #shorts
-- **Pinned-comment text for the owner** (Windsor can't pin): "would you survive in this town? 😭"
-- Remove this section once ep04 is uploaded.
+| ep03 | 2026-12-19 15:30 (MANUAL UPLOAD by owner) | if you sneeze you teleport; Sneezy Zoe wins Field Day; coach ends up on the moon | 1ET4GkPV4i8 (owner) |
+| ep04 | 2026-12-20 12:00 (auto, uploaded 2026-12-20 05:50 Pacific) | every time you lie you shrink; Arlo lies to his crush, lives in her pencil case, tells the truth and grows through the school roof | oNLdQbZicvI |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -77,5 +44,20 @@ found Roblox-storytime viewers; school + crush + "everyone is staring at me" is 
   coach sneezes while looking at the moon. He's still up there. (End card: "BLESS YOU!")
 - No cliffhanger (punchy ending). New sets: suburban street with sidewalks, hot dog cart, bus stop, school bus,
   mayor's pool + mansion, school field with track, lake with duck, the moon.
+
+## ep04 — "If You Lie, You SHRINK… So I Lied to My Crush 😳"
+- Scheduled: **2026-12-20 12:00 Central** (private → public at publish_at; not made for kids; category 1)
+- YouTube: https://www.youtube.com/watch?v=oNLdQbZicvI (id oNLdQbZicvI) · 23.1 s, 1080x1920
+- First Short in the kit.js reference look; voice = the owner's own take (no ElevenLabs used).
+- Description: "What would YOU lie about? 👇 / New town every day — subscribe 🏠 / #roblox #robloxstory #storytime #shorts / Music credit"
+- Pinned-comment text for the owner (Windsor can't pin): "would you survive in this town? 😭"
+- Story: In this town every lie makes you shrink, and Arlo is the worst liar in school. "Did you do your homework?"
+  "Yep." Two inches gone (ruler). "Is that your lunch money?" "Totally." Pencil-sized, in the pencil tray. His crush
+  Maya leans over his desk: "Do you like me?" He panics: "NOPE." Now he lives in her pencil case (zipper closes,
+  dark). The principal asks the whole school "Who broke the trophy?"; everyone points at tiny Arlo; he tells the
+  truth and grows so big his head bursts through the gym roof. Ends: "Follow, because in this town, every time you
+  lie…" pushing into his shocked face, which loops into the opening line.
+- New sets: classroom (kit.js) with desk props, inside a pencil case, school gym with stage + tiled roof that blows
+  open, school exterior on a suburban street.
 
 ## Problems
