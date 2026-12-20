@@ -8,6 +8,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep02 | 2026-12-19 13:00 (auto, uploaded 2026-12-19 00:15 Pacific) | Milo Part 2: the giant's fork, syrup, Waffle Town | 7WBFI7xjeR8 |
 | ep03 | 2026-12-19 15:30 (MANUAL UPLOAD by owner) | if you sneeze you teleport; Sneezy Zoe wins Field Day; coach ends up on the moon | 1ET4GkPV4i8 (owner) |
 | ep04 | 2026-12-20 12:00 (auto, uploaded 2026-12-20 05:50 Pacific) | every time you lie you shrink; Arlo lies to his crush, lives in her pencil case, tells the truth and grows through the school roof | oNLdQbZicvI |
+| ep05 | 2026-12-20 15:30 (MANUAL UPLOAD by owner) | every time you get embarrassed you float; Kai: mom's kiss → bus-stop roof, calls teacher mom → ceiling, crush waves on picture day → over the town, dances to come down, lands in the photo | (owner) |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -59,5 +60,32 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
   lie…" pushing into his shocked face, which loops into the opening line.
 - New sets: classroom (kit.js) with desk props, inside a pencil case, school gym with stage + tiled roof that blows
   open, school exterior on a suburban street.
+
+## ep05 — "If You Get Embarrassed, You FLOAT… on Picture Day 😳" — MANUAL UPLOAD (owner)
+- Slot: **2026-12-20 15:30 Central** (owner uploads it by hand; public Short; **not made for kids**; category Film & Animation)
+- Download: https://github.com/jack22373727/pancake-town/raw/main/videos/ep05.mp4
+- Title: `If You Get Embarrassed, You FLOAT… on Picture Day 😳 #shorts`
+- Description:
+  ```
+  What's the most embarrassing thing that ever happened to YOU? 👇
+  New town every day — subscribe 🏠
+  In this town, every time you get embarrassed, you FLOAT… and today is picture day. 😳📸
+  #shorts #roblox #robloxstory #animation #storytime #cartoon
+  Music: "Fallen Down" – Toby Fox
+  ```
+- Tags: shorts, roblox, roblox story, in this town, animation, storytime, cartoon, embarrassed, float, picture day, funny animation
+- Pinned-comment idea for the owner: "would you survive picture day in this town? 😭"
+- Voice: ElevenLabs Adam (eleven_v4), one take, flow "Pancake Town ep05 voice".
+- Story: In this town every time you get embarrassed you float, and Kai gets embarrassed by literally everything (hook:
+  close-up of his blushing face while floating over the street; he ends up stuck in a tree). Mom kisses him at the bus
+  stop ("Bye, sweetie!") → he floats onto the bus-stop roof. In class he calls the teacher "MOM" → pinned to the
+  ceiling; the janitor needs a ladder. Picture day: "everybody say CHEESE!", but his crush Lily waves at him → he
+  rockets up past the birds, over the whole town. The only way down is to stop caring, so he dances in front of
+  everyone, floats down and lands right in the photo (camera flash + photo frame). Ends: "Follow, because in this
+  town, every time you get embarrassed…" as Lily waves again and his blushing face starts to float, which loops into
+  the opening line.
+- New sets: suburban street with bus stop + tree, classroom with ceiling + janitor's ladder, school front with
+  PICTURE DAY banner + risers + photographer's tripod camera, sky with birds and clouds, aerial view of the town.
+  New kit.js face: `blush` (>< eyes, big blush).
 
 ## Problems

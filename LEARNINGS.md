@@ -16,6 +16,14 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-20 ~11:40 AM Central (ep05 run, 3:30 PM manual slot)
+- Windsor per-video analytics (last 28 days) still return 0 rows (cache ~4 h old; YouTube Analytics lag). Comments:
+  first real viewer question on ep03 (1ET4GkPV4i8): "What if he point his nose at the ground?" (1 like) — viewers
+  are engaging with the rule's logic. Not replied in this manual run; the noon run (or the owner) can answer in character.
+- Applied: another relatable body-rule premise in the ep03 (sneeze → teleport, best retention) vein: "every time you
+  get embarrassed, you FLOAT". Frame 0 = close-up of the hero's blushing face mid-float, caption at frame 0; ~40 cuts
+  in ~30 s scene time; every ~2-3 s a new, bigger embarrassment (roof → ceiling → over the town); comment-bait
+  question at the top of the description; the last shot pushes into the same blushing face so it loops.
 ### 2026-12-20 7:20 AM Central (ep04 run)
 - Windsor per-video analytics for the last 28 days still return 0 rows (YouTube Analytics lag), so no retention
   curves yet. Comments in the last 7 days are only the channel's own (ep01 "PART 2 SOON!!!!", ep02, and

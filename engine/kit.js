@@ -93,13 +93,17 @@ function faceTex(expr) {
         line([[80, 84], [110, 80]], 5); line([[146, 80], [176, 84]], 5); dots(104, 5, 8);
         line([[88, 126], [82, 160]], 3); line([[168, 126], [174, 160]], 3); line([[122, 112], [118, 140], [132, 142]], 3);
         arc(128, 142, 34, 0.25 * Math.PI, 0.75 * Math.PI, 5); line([[100, 196], [156, 196]], 3); break;
+      case 'blush': // embarrassed: squeezed >< eyes, big blush, wobbly mouth (ep05)
+        line([[78, 90], [106, 104], [78, 118]], 7); line([[178, 90], [150, 104], [178, 118]], 7);
+        g.fillStyle = 'rgba(232,70,95,.75)'; for (const x of [70, 186]) { g.beginPath(); g.ellipse(x, 146, 24, 13, 0, 0, 7); g.fill(); } g.fillStyle = '#1c1c1c';
+        line([[100, 172], [112, 162], [124, 172], [136, 162], [148, 172], [158, 164]], 6); break;
       case 'grin': dots(); g.beginPath(); g.moveTo(92, 148); g.quadraticCurveTo(128, 196, 164, 148); g.closePath(); g.fill(); g.fillStyle = '#fff'; g.fillRect(100, 150, 56, 10); break;
       default: dots(); arc(128, 138, 34, 0.2 * Math.PI, 0.8 * Math.PI);
     }
   });
 }
 export const FACES = {};
-for (const e of ['smile', 'neutral', 'happy', 'laugh', 'sad', 'worried', 'cry', 'shock', 'angry', 'smug', 'sleepy', 'man', 'grin'])
+for (const e of ['smile', 'neutral', 'happy', 'laugh', 'sad', 'worried', 'cry', 'shock', 'angry', 'smug', 'sleepy', 'man', 'grin', 'blush'])
   FACES[e] = new THREE.MeshBasicMaterial({ map: faceTex(e), transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4 });
 export function face(a, e) { a.userData.face.material = FACES[e] || FACES.smile; }
 
@@ -238,7 +242,7 @@ export const HOUSE_STYLES = [
   { wall: '#d9cbb0', trim: '#ffffff', shutter: '#3b3b3b', roof: '#4b4f57', door: '#8a5a2b' },
 ];
 export function house(parent, x, z, yaw = 0, style = 0, o = {}) {
-  const S = HOUSE_STYLES[style % HOUSE_STYLES.length]; const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = yaw; parent.add(g);
+  const S = HOUSE_STYLES[((style % HOUSE_STYLES.length) + HOUSE_STYLES.length) % HOUSE_STYLES.length]; const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = yaw; parent.add(g);
   const W2 = o.w || 12, D = o.d || 9, Hh = o.h || 7;
   const wm = new THREE.MeshStandardMaterial({ map: sidingTex(S.wall), roughness: 0.85 });
   const b = box(W2, Hh, D, wm); b.position.y = Hh / 2 + 0.3; g.add(b);
