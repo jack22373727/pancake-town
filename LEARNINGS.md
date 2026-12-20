@@ -84,3 +84,9 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   delete/reupload. (2) The manual-upload suspicion was wrong. (3) Standalone premise + sneeze close-up hook +
   ~30 s length = best retention so far. Keep stories ~23-30 s.
 - 2026-12-20 12:26 PM (owner): ep04 at 26 min = 6 views, all channel pages, 0 Shorts feed; ep03 had stopped at ~1.3k. Pattern so far: ep03 + ep04 both got NO feed test in the first hours (ep03's came ~15 h later). Don't judge a Short before ~24 h; compare at 24 h.
+
+## 2026-12-20 ep04 at 117 min (owner's voice, 23.1s)
+- 423 views, 167 engaged views, 48.0% stayed to watch, avg view 0:20 / 0:23 (~87%), 0 subs, 0 hype.
+- Feed test came FAST this time: flat ~70 min, then a jump to ~400 in ~25 min, then a pause (wave 1). Faster than ep03 (15h wait).
+- Weak spot = the swipe (52%). Hook frame was not a face close-up. Those who stay watch almost all of it, so the story holds; the first 1-2 s must win the swipe.
+- Next: open on a big face close-up with the reaction already happening + the hook word on screen in frame 1.
