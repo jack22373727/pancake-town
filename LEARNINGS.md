@@ -70,3 +70,8 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - 2026-12-19 ~5 PM (owner): ep02 flat at ~1.1k views; ep03 still ~11 views. So ep03's slow start is not only 'ep02 hogging the feed'. Re-check both tomorrow.
 - 2026-12-19 (owner's decision, overrides any 'make a Part 2' note above): NO more Part 2s and NO series number/badge. Every Short is a new standalone story.
 - 2026-12-19 10:10 PM (owner): ep03 at 6.5 h = 8 views (dropped from 11 — YouTube removed uncounted views). The feed never tested it. Settings were fine (public, not for kids, no claim). Watch whether owner-manual uploads underperform the automatic ones.
+- 2026-12-20 9:08 AM (owner, ep03 at ~17.5 h): EXPLODED OVERNIGHT. Stuck at ~10 views for ~15 h, then the feed
+  tested it early morning: 1,150 views, 613 engaged, **63.9% stayed (best yet)**, avg 0:25 of 0:30.6 (~82%),
+  4.9 h watch, +1 sub. Lessons: (1) a stuck Short is NOT dead — the feed can start testing 15+ h later; never
+  delete/reupload. (2) The manual-upload suspicion was wrong. (3) Standalone premise + sneeze close-up hook +
+  ~30 s length = best retention so far. Keep stories ~23-30 s.
