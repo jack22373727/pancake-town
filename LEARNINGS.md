@@ -16,6 +16,14 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-20 7:20 AM Central (ep04 run)
+- Windsor per-video analytics for the last 28 days still return 0 rows (YouTube Analytics lag), so no retention
+  curves yet. Comments in the last 7 days are only the channel's own (ep01 "PART 2 SOON!!!!", ep02, and
+  1ET4GkPV4i8 = ep03 owner upload); no viewer comments to answer.
+- Applied: ep04 is the first Short in the kit.js reference look, with the owner's own voice take (fast, ~23 s
+  final). Frame 0 = extreme close-up of tiny Arlo's shocked face on his desk, caption "in" at frame 0; ~37 cuts in
+  30 s scene time (~1 cut per 0.62 s final); last shot pushes into his shocked face on "every time you lie…" so it
+  loops into the opening line. Short end card overlaid on the last shot (no black screen) to keep the loop tight.
 ### 2026-12-19 afternoon (owner, YouTube Studio): ep02 (Part 2) after ~1-2 h: 35 views, **35.5% stayed to watch**
 - Worse than ep01's 44%. Likely cause: a Part 2 shown to strangers who never saw Part 1, and it opens on the back of
   Milo's head under a fork, with "In this town, we were all breakfast…", which only makes sense if you saw ep01.
