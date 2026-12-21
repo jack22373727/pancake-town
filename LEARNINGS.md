@@ -117,3 +117,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - Swipe still 54%. Frame 1 WAS a face close-up, but a CALM one (kid brushing teeth, caption "in"). The opening words "In this town" are not a hook by themselves and the scary moment came ~6 s in.
 - Rule change: COLD OPEN. Line 1 (<= 1.5 s) is the climax/scariest or weirdest moment, said as a statement ("My reflection just smiled... BEFORE I did."), over the matching shot; THEN "In this town, ...". The loop still ends back on "In this town".
 - Visual bug seen: in the mirror/over-shoulder shot the top of the head shows as a flat skin-colored disk under a slab of hair. Hair must cover the head top from any angle.
+
+## 2026-12-21 ep06 at 85 min
+- 611 views, 297 engaged, +3 subs (best so far), 53.2% stayed (up from 46.1%), avg 0:20, 16 likes (~2.6%; ~5.4% of engaged), 2 comments.
+- Second wave started ~60 min in after a short flat. Scary = best subs + likes per view on the channel. Keep scary.
