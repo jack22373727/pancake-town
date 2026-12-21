@@ -16,6 +16,13 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-21 ~11:40 AM Central (ep07 run, 7 PM manual slot)
+- Windsor per-video rows (last 28 days): still only ep01 (1,026 views, avg 39.0 s = 90.9%, 8 likes, +1 sub); ep02-ep06 not
+  reported yet (lag). Comments (7 d): only the channel's own pinned questions + the ep03 nose question (already answered).
+- Applied: owner's scary pick with the new COLD OPEN rule (scariest line first: "It's 3 AM, and my MOM is calling me from
+  downstairs... but she's not home"), frame 1 = face close-up in moonlight with the caption already up, ~37 cuts in 31.9 s scene
+  time (24.5 s final), whisper/creak/door-rattle SFX, loop line ends on the frame-1 framing. Owner's take was slower than ep06's,
+  so it was cut at SP=0.95 instead of 0.85 to stay near 24 s.
 ### 2026-12-21 7:20 AM Central (ep06 run)
 - Windsor last-28-days per-video rows: still only ep01 (1,026 views, 438 engaged, avg 39.0 s = 90.9%, 8 likes =
   0.8%, 0 shares, +1 sub). ep02-ep05 not reported yet (lag). No retention curves usable yet.

@@ -10,6 +10,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep04 | 2026-12-20 12:00 (auto, uploaded 2026-12-20 05:50 Pacific) | every time you lie you shrink; Arlo lies to his crush, lives in her pencil case, tells the truth and grows through the school roof | oNLdQbZicvI |
 | ep05 | 2026-12-20 19:00 (MANUAL UPLOAD by owner; owner's voice) | every time you get embarrassed you float; Kai: mom's kiss → bus-stop roof, calls teacher mom → ceiling, crush waves on picture day → over the town, dances to come down, lands in the photo | eyVKHN-MNHU (owner) |
 | ep06 | 2026-12-21 12:00 (auto, uploaded 2026-12-21 07:35 Pacific; owner's voice) | your reflection moves 3 s late; tonight it's EARLY, shh, parents' reflections turn, knock from inside the mirror | n_k2QnWxXuA |
+| ep07 | 2026-12-21 19:00 (MANUAL UPLOAD by owner; owner's voice) | if you hear your name whispered at night, NEVER answer; 3 AM "mom" calls from downstairs but she texts she's at work; it climbs the stairs to his door; then it whispers from UNDER his bed in his own voice | (owner) |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -106,9 +107,35 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
   hallway, parents' bedroom with tall mirror. Technique: each mirror is a reflected copy of the room (group with scale.z = -1)
   seen through a hole in the wall, so reflections can lag, run early, or move on their own. New faces: `creep`, `stare` (scene-local).
 
+## ep07 — "If You Hear Your Name Whispered at Night… NEVER Answer 😨" — MANUAL UPLOAD (owner)
+- Slot: **2026-12-21 19:00 Central** (owner uploads it by hand; public Short; **not made for kids**; category Film & Animation)
+- Download: https://github.com/jack22373727/pancake-town/raw/main/videos/ep07.mp4
+- Voice: the owner's own recording (2 parts sent in the session chat, in episodes/ep07/voice/parts/), joined into take.mp3;
+  word times from ElevenLabs Scribe (flow "Pancake Town ep07 transcribe"); cut with SP=0.95 (owner's take was slower than ep06).
+- Title: `If You Hear Your Name Whispered at Night… NEVER Answer 😨 #shorts`
+- Description:
+  ```
+  Would YOU have answered? 👇 Send this to the friend who always says "what?" when someone calls their name 😨
+  New town every day — subscribe 🏠
+  In this town, if you hear your name whispered at night, NEVER answer… it's 3 AM, and Mom is calling from downstairs. But Mom isn't home.
+  #shorts #roblox #robloxstory #scary #storytime #animation
+  Music: "Fallen Down" – Toby Fox
+  ```
+- Tags: shorts, roblox, roblox story, in this town, scary, scary story, horror, storytime, animation, whisper, 3am, don't answer
+- Pinned-comment question for the owner: "would you have answered? 😨 be honest"
+- Story (scary, cold open): "It's 3 AM, and my MOM is calling me from downstairs… but she's not home." Rule: in this town, if you
+  hear your name whispered at night, NEVER answer. A black figure with pale eyes stands at the bottom of the stairs in the kitchen
+  light: "Noah, sweetie, come downstairs." He almost yells back, but his phone lights up: a text from MOM, "Working late. Home at 6."
+  So who is downstairs? Creak, creak: it climbs the stairs; two feet block the light under his door; "Noah, open the door"; the handle
+  rattles. He doesn't move, doesn't breathe. Silence, it's gone (follow line + card). Then he hears it again, from UNDER his bed, in
+  HIS voice: a grinning copy of Noah peeks out from under the bed, "Noah." Last line "Because in this town, if you hear your name
+  whispered at night," ends on the frame-1 face close-up so it loops.
+- New sets: kid's bedroom at night (star wallpaper, moon window, bed with open space underneath, nightstand with red alarm clock,
+  SPACE poster, desk, door with warm light under it), staircase with runner and a lit kitchen doorway at the bottom. Faces: `fig`
+  (pale eyes only), `gcreep` (white eyes + white grin), `stare`. kit.js: buzz hair now covers the head top (ep06 flat-disk bug).
+
 ## Problems
 
 ## NEXT UP
 - The owner rejected the "thoughts show above your head" idea (2026-12-20): don't use it. They want SCARY or SAD episodes. Remove each entry after use.
 - The owner also rejected the sad dog idea ("too sad"): don't use it.
-- 2026-12-21 19:00 run (ep07), SCARY: "In this town, if you hear your name whispered at night, NEVER answer." Frame 1: face close-up in the dark, eyes open, a whisper of his name. 3 AM, his mom's voice calls him from downstairs, but his phone lights up: a text from mom, "working late, home at 6". He doesn't answer. The voice comes closer, up the stairs, to his door. Then silence. Last beat: the whisper comes from UNDER his bed, in HIS OWN voice. Loop line back to the rule. Creepy, not gory, no blood (advertiser-friendly). Night lighting with a blue moonlight + warm phone glow.
