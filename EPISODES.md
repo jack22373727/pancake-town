@@ -9,7 +9,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep03 | 2026-12-19 15:30 (MANUAL UPLOAD by owner) | if you sneeze you teleport; Sneezy Zoe wins Field Day; coach ends up on the moon | 1ET4GkPV4i8 (owner) |
 | ep04 | 2026-12-20 12:00 (auto, uploaded 2026-12-20 05:50 Pacific) | every time you lie you shrink; Arlo lies to his crush, lives in her pencil case, tells the truth and grows through the school roof | oNLdQbZicvI |
 | ep05 | 2026-12-20 19:00 (MANUAL UPLOAD by owner; owner's voice) | every time you get embarrassed you float; Kai: mom's kiss → bus-stop roof, calls teacher mom → ceiling, crush waves on picture day → over the town, dances to come down, lands in the photo | eyVKHN-MNHU (owner) |
-| ep06 | 2026-12-21 12:00 (auto) — SCRIPT SENT, waiting for owner voice | your reflection moves 3 s late; tonight it's EARLY, shh, parents' reflections turn, knock from inside the mirror | (pending) |
+| ep06 | 2026-12-21 12:00 (auto, uploaded 2026-12-21 07:35 Pacific; owner's voice) | your reflection moves 3 s late; tonight it's EARLY, shh, parents' reflections turn, knock from inside the mirror | n_k2QnWxXuA |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -88,6 +88,23 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 - New sets: suburban street with bus stop + tree, classroom with ceiling + janitor's ladder, school front with
   PICTURE DAY banner + risers + photographer's tripod camera, sky with birds and clouds, aerial view of the town.
   New kit.js face: `blush` (>< eyes, big blush).
+
+## ep06 — "My Reflection Is Always LATE… Tonight It Was EARLY 😨"
+- Scheduled: **2026-12-21 12:00 Central** (private → public at publish_at; not made for kids; category 1)
+- YouTube: https://www.youtube.com/watch?v=n_k2QnWxXuA (id n_k2QnWxXuA) · 24.5 s, 1080x1920
+- Voice: the owner's own recording (2 parts, sent through the owner's other session and pushed to episodes/ep06/voice/parts/), joined into take.mp3; word times from ElevenLabs Scribe; cut with SP=0.85.
+- Description: "Would YOU look in a mirror after this? 👇 Send this to the friend who stares at their reflection too long 🪞 / New town every day — subscribe 🏠 / premise line / hashtags / Music credit"
+- Pinned-comment text for the owner: "would you ever look in a mirror again? 😭🪞"
+- Story (scary): In this town your reflection moves three seconds late, so you always know it's really you. Day beat at a corner-shop
+  window: two kids dance and their reflections dance late; he waves and his reflection waves back late; totally normal. Tonight,
+  brushing his teeth, his reflection smiles BEFORE he does (creepy wide-grin face), he freezes, it doesn't: tilts its head and puts
+  its hand to its lips, "shhh". He runs down the dark hallway to his parents' room: they're asleep, but in their tall mirror their
+  reflections are sitting up, then turn to look at him. He slams the bathroom door; the mirror shows his reflection leaning over
+  the sink, NOT where he is, and knock, knock, from inside the glass. "Follow, and don't stare at yours too long", then it loops
+  back to the rule at the sink (last shot = frame-1 framing).
+- New sets: night bathroom (tiles, sink, toilet, moon window, hinged door), corner-shop storefront on a daytime street, upstairs
+  hallway, parents' bedroom with tall mirror. Technique: each mirror is a reflected copy of the room (group with scale.z = -1)
+  seen through a hole in the wall, so reflections can lag, run early, or move on their own. New faces: `creep`, `stare` (scene-local).
 
 ## Problems
 
