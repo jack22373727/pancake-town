@@ -192,4 +192,4 @@ The owner records the narration for every Short themselves with their own text-t
 - If the owner hasn't sent the files, the run doesn't make a video with another voice; the episode waits for them.
 
 ## Music level (owner, 2026-12-21)
-The owner wants the creepy music LOUDER on scary Shorts. Night/scary scenes: song gain x0.85 (not 0.45-0.5), under-voice duck 0.45 (not 0.35). The voice must still be clearly on top: check that every caption word is easy to hear.
+The owner wants the creepy music LOUDER on scary Shorts. Night/scary scenes: SONG_G 0.95, night gain x0.85, under-voice duck 0.45. Target: music about 10 dB under the voice overall (measure: mix with SONG_G=0 vs normal, RMS of the difference). ep07 at the old settings was 24 dB under = barely audible. The voice must still be clearly on top: check that every caption word is easy to hear.
