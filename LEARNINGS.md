@@ -121,3 +121,6 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ## 2026-12-21 ep06 at 85 min
 - 611 views, 297 engaged, +3 subs (best so far), 53.2% stayed (up from 46.1%), avg 0:20, 16 likes (~2.6%; ~5.4% of engaged), 2 comments.
 - Second wave started ~60 min in after a short flat. Scary = best subs + likes per view on the channel. Keep scary.
+
+## 2026-12-21 ep06 at ~2h45m
+- 985 views, 511 engaged, +5 subs (channel best), 57.2% stayed (46.1 -> 53.2 -> 57.2, rising each wave), avg 0:20, 21 likes, 2 comments. Third wave in progress. Stair-step growth (test, pause, bigger test) = YouTube widening it.
