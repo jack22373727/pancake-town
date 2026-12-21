@@ -270,7 +270,7 @@ shot(8.3, TL.l06, u => [L(fw(S, 0.3, 11.5, -10.5), fw(S, 0.3, 11.0, -9.5), u), (
 // C: sits up, the phone
 shot(TL.l06, TL.l07, u => [L(V(-2.6, 6.4, 1.2), V(-2.8, 6.5, 0.6), u), () => st.hf], 40);
 shot(TL.l07, TL.l08, u => [L(V(0.4, 4.2, -5.0), V(0.2, 4.0, -5.3), u), () => st.pn], 34);
-shot(TL.l08, TL.l09, u => [() => fw(st.hf, -0.55, 2.1, -0.5).lerp(fw(st.hf, -0.45, 1.9, -0.3), u), () => st.ph], 40);
+shot(TL.l08, TL.l09, u => [() => st.ph.clone().add(scene.userData.phN.clone().multiplyScalar(lerp(1.95, 1.75, u))), () => fw(st.ph, 0, -0.62, 0)], 50);
 shot(TL.l09, 13.3, u => [() => st.ph.clone().add(scene.userData.phN.clone().multiplyScalar(lerp(2.3, 2.0, u))), () => fw(st.ph, 0, -0.45, 0)], 30);
 shot(13.3, TL.l10, u => [() => fw(st.hf, 1.4, -0.3, 3.0).lerp(fw(st.hf, 1.2, -0.3, 2.6), u), () => fw(st.hf, 0, -0.3, 0)], 36);
 // D: who is downstairs? creak, creak, up the stairs, at the door
