@@ -94,3 +94,9 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ## 2026-12-20 ep05 at 2h (posted 7 PM by owner, owner's voice, 23.3s)
 - 11 views, 5 engaged, 100% stayed (tiny sample), avg view 0:23 / 0:23 (~100%), 0 subs.
 - Same waiting pattern as ep03 (not yet tested by the feed). The few who saw it watched ALL of it. Judge at 24h.
+
+## 2026-12-20 ep04 at 9h
+- 1,053 views, 468 engaged, +1 sub, 51.5% stayed (up from 48%), avg view 0:27 on a 23.1s video = ~117% viewed. FIRST SHORT OVER 100%: people rewatch it.
+- Waves: ~350 at ~2h, ~750, ~1,000 at ~4.5h, then flat (the usual ~1k first-tier ceiling).
+- What looped: a short (23s), fast owner-voice story whose ending flows back into the premise. Keep every Short 20-24s with a loop ending.
+- Still the leak: 48.5% swipe in the first second. Frame-1 face close-up + hook word is the fix (now in the show rules).
