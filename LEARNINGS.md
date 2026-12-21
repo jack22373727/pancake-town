@@ -131,3 +131,6 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 
 ## 2026-12-21 ep06 at ~2h45m
 - 985 views, 511 engaged, +5 subs (channel best), 57.2% stayed (46.1 -> 53.2 -> 57.2, rising each wave), avg 0:20, 21 likes, 2 comments. Third wave in progress. Stair-step growth (test, pause, bigger test) = YouTube widening it.
+
+## 2026-12-21 ep06 at 4h
+- 1,085 views, 583 engaged, +6 subs, 57.7% stayed, avg 0:20, 24 likes, 2 comments. Growth slowing near ~1.1k after 3 waves (same zone as the others, but best retention/subs/likes). Watch for a later wave.
