@@ -90,3 +90,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - Feed test came FAST this time: flat ~70 min, then a jump to ~400 in ~25 min, then a pause (wave 1). Faster than ep03 (15h wait).
 - Weak spot = the swipe (52%). Hook frame was not a face close-up. Those who stay watch almost all of it, so the story holds; the first 1-2 s must win the swipe.
 - Next: open on a big face close-up with the reaction already happening + the hook word on screen in frame 1.
+
+## 2026-12-20 ep05 at 2h (posted 7 PM by owner, owner's voice, 23.3s)
+- 11 views, 5 engaged, 100% stayed (tiny sample), avg view 0:23 / 0:23 (~100%), 0 subs.
+- Same waiting pattern as ep03 (not yet tested by the feed). The few who saw it watched ALL of it. Judge at 24h.
