@@ -171,3 +171,14 @@ the owner's notification has everything. The 12 PM run never picks up MANUAL UPL
 
 If any step fails (voice, render, upload), do not post a broken video: log what failed in EPISODES.md
 under "Problems", push, and stop.
+
+## 30-DAY SPRINT (owner, 2026-12-21: deadline ~2027-01-18)
+The owner said the channel must be monetized in 30 days. Every run works for that:
+- Math: the full ad-revenue tier needs 1,000 subs + 10M Shorts views in 90 days (about 333k views a day over 30 days). The lower tier is 500 subs + 3M views. Shorts at about 1k views each never get there; it takes 1-3 breakout Shorts (500k-5M). Every Short is a shot at a breakout.
+- Frame 1: big face close-up, reaction already happening, hook word on screen. Swipe-away is the #1 weak stat (ep04 52%).
+- Premise test before building: would a kid send this to a friend ("this is SO you")? Relatable school/home/crush/sibling/parent situations with a power twist. If not, pick another.
+- Loop: the last line flows back into the first line ("...every time you get embarrassed" -> "In this town, every time you get embarrassed..."). The punchline lands in the last 2 s.
+- 18-25 s final length. No dead frames.
+- Pinned comment question on every Short; reply to every viewer comment each run.
+- When any Short beats about 5k views, the next run makes a NEW standalone story with the same kind of power and hook (never a Part 2).
+- Log views/subs toward the goal in LEARNINGS.md every run.
