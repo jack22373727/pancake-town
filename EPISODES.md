@@ -89,3 +89,6 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
   New kit.js face: `blush` (>< eyes, big blush).
 
 ## Problems
+
+## NEXT UP
+- 2026-12-21 12:00 run (ep06): premise chosen with the owner: "In this town, your THOUGHTS show above your head" (white thought-bubble text everyone can read). Original kid with an original look (not orange hoodie / not curly black hair). Beats: frame 1 = face close-up with a bubble already popping up ("i didn't do the homework") right in front of the teacher; crush walks by → bubble "she's so pretty" in giant letters, the whole hallway sees; he tries to think about NOTHING → bubble "don't think about her don't think about her"; the big test → his bubble shows the answers and the whole class copies; ending twist: he finally looks at the crush's head and her bubble says his name; loop line back to "In this town, your thoughts show above your head". Owner records the voice (script first, as PIPELINE.md says). The 7 PM run picks its own premise. Remove this entry after use.
