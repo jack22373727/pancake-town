@@ -164,7 +164,7 @@ function addHair(hp, o, headY) {
       for (const sx of [-1, 1]) { const sd = rbox(0.24, 1.6, 0.9, strand, 0.1); sd.position.set(sx * 0.68, headY - 0.18, -0.12); hp.add(sd); } break; }
     case 'bun': { const c = rbox(1.32, 0.34, 1.32, strand, 0.15); c.position.set(0, top - 0.08, 0); hp.add(c); const b = mesh(new THREE.SphereGeometry(0.36, 14, 10), strand); b.position.set(0, top + 0.18, -0.2); hp.add(b); break; }
     case 'cap': { const cm = mat(o.cap || '#c0392b'); const c = rbox(1.34, 0.4, 1.34, cm, 0.16); c.position.set(0, top - 0.02, 0); hp.add(c); const br = rbox(1.2, 0.08, 0.7, cm, 0.04); br.position.set(0, top - 0.18, 0.86); hp.add(br); const h2 = rbox(1.3, 0.5, 0.4, strand, 0.08); h2.position.set(0, top - 0.5, -0.48); hp.add(h2); break; }
-    case 'buzz': { const c = rbox(1.29, 0.16, 1.29, curl, 0.12); c.position.set(0, top - 0.03, 0); hp.add(c); break; }
+    case 'buzz': { const c = rbox(1.29, 0.26, 1.29, curl, 0.12); c.position.set(0, top + 0.0, 0); hp.add(c); break; } // top must clear the head cap (HY+0.7) or a flat skin disk shows (ep06)
     case 'short': default: { const c = rbox(1.34, 0.36, 1.34, strand, 0.16); c.position.set(0, top - 0.06, -0.01); hp.add(c); const fr = rbox(1.3, 0.26, 0.3, strand, 0.1); fr.position.set(0.1, top - 0.3, 0.56); fr.rotation.z = 0.1; hp.add(fr); const bk = rbox(1.32, 0.6, 0.3, strand, 0.1); bk.position.set(0, headY + 0.1, -0.56); hp.add(bk); }
   }
 }
