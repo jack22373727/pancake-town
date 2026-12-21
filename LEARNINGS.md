@@ -16,6 +16,12 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-21 7:20 AM Central (ep06 run)
+- Windsor last-28-days per-video rows: still only ep01 (1,026 views, 438 engaged, avg 39.0 s = 90.9%, 8 likes =
+  0.8%, 0 shares, +1 sub). ep02-ep05 not reported yet (lag). No retention curves usable yet.
+- Comments (7 d): only the channel's own pinned questions + @ChickenPl4yBlox on ep03 (already has a reply). Nothing new to answer.
+- Sprint pace: ~1 sub/day vs 500 needed in ~28 days; still need a breakout. Applied: owner's scary pick (reflection
+  moves 3 s late, then EARLY), 103-word script for ~20-24 s final, face close-up at frame 1, loop line back to the rule.
 ### 2026-12-20 ~11:40 AM Central (ep05 run, 3:30 PM manual slot)
 - Windsor per-video analytics (last 28 days) still return 0 rows (cache ~4 h old; YouTube Analytics lag). Comments:
   first real viewer question on ep03 (1ET4GkPV4i8): "What if he point his nose at the ground?" (1 like) — viewers
