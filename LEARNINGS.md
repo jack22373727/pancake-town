@@ -111,3 +111,9 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - 1,064 views, 474 engaged, +1 sub, 4.0h watch time, 51.5% stayed, avg 0:27 (~117%). Flat since ~4h.
 - Fifth Short in a row capped at ~1-1.3k. Rewatches (117%) were NOT enough on their own: the gate is stayed-to-watch. Best so far 63.9% (ep03) -> 1.3k. Working target: 70%+ stayed to get pushed past the first pool.
 - So the #1 job of every Short is the first second: no intro, no establishing shot; frame 1 = the weirdest/scariest image of the story with a face and the hook word.
+
+## 2026-12-21 ep06 at 1h (auto 12 PM, owner's voice, 24.5s, scary mirror)
+- 314 views, 136 engaged, +1 sub, 46.1% stayed, avg 0:21 / 0:24.5 (~86%). Feed tested it right away.
+- Swipe still 54%. Frame 1 WAS a face close-up, but a CALM one (kid brushing teeth, caption "in"). The opening words "In this town" are not a hook by themselves and the scary moment came ~6 s in.
+- Rule change: COLD OPEN. Line 1 (<= 1.5 s) is the climax/scariest or weirdest moment, said as a statement ("My reflection just smiled... BEFORE I did."), over the matching shot; THEN "In this town, ...". The loop still ends back on "In this town".
+- Visual bug seen: in the mirror/over-shoulder shot the top of the head shows as a flat skin-colored disk under a slab of hair. Hair must cover the head top from any angle.

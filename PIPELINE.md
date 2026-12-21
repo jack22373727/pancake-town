@@ -175,7 +175,8 @@ under "Problems", push, and stop.
 ## 30-DAY SPRINT (owner, 2026-12-21: deadline ~2027-01-18)
 The owner said the channel must be monetized in 30 days. Every run works for that:
 - Math: the full ad-revenue tier needs 1,000 subs + 10M Shorts views in 90 days (about 333k views a day over 30 days). The lower tier is 500 subs + 3M views. Shorts at about 1k views each never get there; it takes 1-3 breakout Shorts (500k-5M). Every Short is a shot at a breakout.
-- Frame 1: big face close-up, reaction already happening, hook word on screen. Swipe-away is the #1 weak stat (ep04 52%).
+- Frame 1: big face close-up, reaction already happening, hook word on screen. Swipe-away is the #1 weak stat (ep04 52%, ep06 54%).
+- COLD OPEN (from 2026-12-21): the script's first line (<= 1.5 s) is the story's scariest/weirdest/most shocking moment told as a statement ("My reflection just smiled... BEFORE I did."), shown on screen at that moment. Only after it: "In this town, ...". Never open on a calm shot or on the words "In this town".
 - Premise test before building: would a kid send this to a friend ("this is SO you")? Relatable school/home/crush/sibling/parent situations with a power twist. If not, pick another.
 - Loop: the last line flows back into the first line ("...every time you get embarrassed" -> "In this town, every time you get embarrassed..."). The punchline lands in the last 2 s.
 - 18-25 s final length. No dead frames.
