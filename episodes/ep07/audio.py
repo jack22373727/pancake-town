@@ -137,12 +137,12 @@ vrms=np.sqrt((vo[vo!=0]**2).mean())
 sduck=np.ones(N)
 for idx in np.where(np.abs(vo)>0)[0][::441]: pass
 act=np.convolve((np.abs(vo)>0.003).astype(float),np.ones(int(0.25*SR)),'same')>0
-sduck=np.where(act,0.35,1.0); sduck=np.convolve(sduck,np.ones(4410)/4410,'same')
+sduck=np.where(act,0.45,1.0); sduck=np.convolve(sduck,np.ones(4410)/4410,'same')
 songfade=np.ones(N); a2,b2=int((DUR-0.7)*SR),int(DUR*SR); songfade[a2:b2]=np.linspace(1,0,b2-a2); songfade[b2:]=0
 songfade[:int(0.3*SR)]=np.linspace(0,1,int(0.3*SR))
 SONG_G=float(__import__('os').environ.get('SONG_G','0.38'))
 VOS=sorted(v['t'] for v in ev['vo']); D0,D1=VOS[1],VOS[5]
-nightg=np.full(N,0.5)
+nightg=np.full(N,0.85)  # owner 2026-12-21: creepy music louder
 mix=trk*vrms*SONG_G*sduck*songfade*nightg+sfx*np.clip(duck+0.3,0,1)+vo
 fade=np.ones(N); fade[-int(0.25*SR):]=np.linspace(1,0,int(0.25*SR)); mix*=fade
 mix=np.tanh(mix*1.15)*0.92
