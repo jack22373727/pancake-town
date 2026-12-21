@@ -106,3 +106,8 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - Waves: ~350 at ~2h, ~750, ~1,000 at ~4.5h, then flat (the usual ~1k first-tier ceiling).
 - What looped: a short (23s), fast owner-voice story whose ending flows back into the premise. Keep every Short 20-24s with a loop ending.
 - Still the leak: 48.5% swipe in the first second. Frame-1 face close-up + hook word is the fix (now in the show rules).
+
+## 2026-12-21 ep04 at 21h (final-ish)
+- 1,064 views, 474 engaged, +1 sub, 4.0h watch time, 51.5% stayed, avg 0:27 (~117%). Flat since ~4h.
+- Fifth Short in a row capped at ~1-1.3k. Rewatches (117%) were NOT enough on their own: the gate is stayed-to-watch. Best so far 63.9% (ep03) -> 1.3k. Working target: 70%+ stayed to get pushed past the first pool.
+- So the #1 job of every Short is the first second: no intro, no establishing shot; frame 1 = the weirdest/scariest image of the story with a face and the hook word.
