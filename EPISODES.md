@@ -135,6 +135,21 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
   SPACE poster, desk, door with warm light under it), staircase with runner and a lit kitchen doorway at the bottom. Faces: `fig`
   (pale eyes only), `gcreep` (white eyes + white grin), `stare`. kit.js: buzz hair now covers the head top (ep06 flat-disk bug).
 
+## ep08 — "There's One EXTRA Kid in My Class… Don't Let Him Know 😨"
+- Scheduled: **2026-12-22 12:00 Central** (private → public at publish_at; not made for kids; category 1)
+- YouTube: not uploaded yet (rendering)
+- Voice: the owner's own recording (2 parts, in episodes/ep08/voice/parts/), joined into take.mp3; word times from ElevenLabs
+  Scribe (flow "Pancake Town ep08 transcribe"); cut with SP=0.9.
+- Pinned-comment text for the owner: "how many kids are in YOUR class? count again 😨"
+- Story (scary, cold open): "The kid behind me is NOT real." In this town every class has one extra kid, and if you spot him, NEVER
+  let him know. Twenty desks, twenty-one kids: a pale grinning boy in an old blazer sits behind Theo on a chair with no desk. In the
+  class photo everyone looks at the camera, but he is looking at Theo. "Don't turn around." He turns: empty chair. The teacher calls
+  "Theo?" and a voice says "HERE": the extra kid is in Theo's seat. Now nobody can see Theo, except the girl in front of him. She is
+  shaking, and she whispers... (last shot = frame-1 framing with the girl in front and Theo behind her, so it loops into line 1).
+- New sets: stormy-day classroom with 20 desks, chalkboard, rain windows and an old wooden chair; class photo (a separate 3D scene
+  rendered once to a texture). New faces (scene-local): terror, side, tremble, creep. engine/render.mjs now takes a PORT env var so
+  stills can run in parallel. The frame is shifted up 130 px so faces sit above the captions.
+
 ## Problems
 
 ## NEXT UP

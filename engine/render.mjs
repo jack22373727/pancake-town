@@ -7,7 +7,7 @@ import http from 'http'; import fs from 'fs'; import path from 'path';
 const root = path.resolve('.');
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg' };
 const srv = http.createServer((q, r) => { const f = path.join(root, decodeURIComponent(q.url.split('?')[0])); fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'Content-Type': types[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); });
-await new Promise(r => srv.listen(8765, r));
+await new Promise(r => srv.listen(+process.env.PORT || 8765, r));
 const [ep, mode, a] = process.argv.slice(2);
 if (!ep || !mode) { console.log('usage: node engine/render.mjs epNN stills|full ...'); process.exit(1); }
 const W = `work/${ep}`; fs.mkdirSync(`${W}/frames`, { recursive: true });
@@ -16,7 +16,7 @@ async function page() {
   const p = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
   p.on('console', m => { if (m.type() === 'error') console.log('ERR', m.text()); });
   p.on('pageerror', e => console.log('PAGEERR', e.message));
-  await p.goto(`http://localhost:8765/engine/index.html?ep=${ep}`);
+  await p.goto(`http://localhost:${process.env.PORT || 8765}/engine/index.html?ep=${ep}`);
   await p.waitForFunction(() => window.READY || window.LOADERR, null, { timeout: 120000 });
   const le = await p.evaluate(() => window.LOADERR); if (le) { console.log('SCENE LOAD ERROR', le); process.exit(2); }
   return p;
