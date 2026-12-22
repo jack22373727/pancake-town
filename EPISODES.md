@@ -12,7 +12,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep06 | 2026-12-21 12:00 (auto, uploaded 2026-12-21 07:35 Pacific; owner's voice) | your reflection moves 3 s late; tonight it's EARLY, shh, parents' reflections turn, knock from inside the mirror | n_k2QnWxXuA |
 | ep07 | 2026-12-21 19:00 (MANUAL UPLOAD by owner; owner's voice) | if you hear your name whispered at night, NEVER answer; 3 AM "mom" calls from downstairs but she texts she's at work; it climbs the stairs to his door; then it whispers from UNDER his bed in his own voice | u3xWezBSJqY (owner) |
 | ep08 | 2026-12-22 12:00 (auto, uploaded 2026-12-22 06:52 Pacific; owner's voice) | every class has one extra kid, never let him know you spotted him; Theo turns around, the kid answers to his name and takes his seat, now Theo is the extra kid | trKTdNOeINw |
-| ep09 | 2026-12-22 19:00 (MANUAL UPLOAD by owner) - SCRIPT SENT, WAITING FOR OWNER'S VOICE, not built yet | everything a little kid draws comes alive at midnight; Eli erases the scribble man his sister drew, but it draws itself back, behind him | - |
+| ep09 | 2026-12-22 19:00 (MANUAL UPLOAD by owner; owner's voice) | everything a little kid draws comes alive at midnight; Eli erases the scribble man his sister drew, but it draws itself back, behind him | - |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -150,6 +150,31 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 - New sets: stormy-day classroom with 20 desks, chalkboard, rain windows and an old wooden chair; class photo (a separate 3D scene
   rendered once to a texture). New faces (scene-local): terror, side, tremble, creep. engine/render.mjs now takes a PORT env var so
   stills can run in parallel. The frame is shifted up 130 px so faces sit above the captions.
+
+## ep09 — "My Sister Drew a Man With No Eyes… Then I Heard Scratching 😨" — MANUAL UPLOAD (owner)
+- Slot: **2026-12-22 19:00 Central** (owner uploads it by hand; public Short; **not made for kids**; category Film & Animation)
+- Download: https://github.com/jack22373727/pancake-town/raw/main/videos/ep09.mp4 (~22 s, 1080x1920)
+- Voice: the owner's own recording (2 parts, in episodes/ep09/voice/parts/), joined into take.mp3; word times from ElevenLabs
+  Scribe (flow "Pancake Town ep09 transcribe"); cut with SP=0.95.
+- Title: `My Sister Drew a Man With No Eyes… Then I Heard Scratching 😨 #shorts`
+- Description:
+  ```
+  Would YOU have looked at the drawing? 👇 Send this to someone with a little sister ✏️
+  New town every day — subscribe 🏠
+  In this town, everything a little kid draws comes alive at midnight. I erased him. He drew himself back.
+  #shorts #horror #scarystory #scary #storytime #animation
+  Music: "Fallen Down" – Toby Fox
+  ```
+- Tags: shorts, horror, scary story, scary, storytime, animation, in this town, creepy drawing, short horror story, scary animation
+- Pinned-comment question for the owner: "would you have looked at the drawing? 😨✏️"
+- First Short in the aim-older packaging test (no "roblox" anywhere): compare its Device and Age cards with ep05's.
+- Story (scary, cold open): "The man behind me? My little sister DREW him." In this town everything a little kid draws comes alive at
+  midnight. Last week Junie drew a puppy and they got a puppy. Tonight she drew a man: long arms, huge smile, no eyes. Her brother
+  Eli erases his arms, his legs and his smile, and each part vanishes from the real one. Then he hears a pencil scratching, but
+  Junie is asleep: the man is drawing himself back. The paper shows Eli's room, his bed, Eli, "and it shows," (cut to the frame-1
+  framing) which loops into "The man behind me?".
+- New sets/props: shared kids' bedroom at night with a drawing desk, the pencil-scribble man (tube scribbles in 3 variants that swap
+  for a "boiling line" look), crayon puppy, drawings as canvas textures that draw/erase in steps, eraser and pencil hands.
 
 ## Problems
 
