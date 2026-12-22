@@ -18,6 +18,15 @@ Follow, before she draws YOU. Then I hear scratching. A pencil. But my sister's 
 - Scratching: Junie asleep; a pencil moving by itself; a scribbled hand holding it, drawing his own smile back.
 - The paper: room, bed, Eli, then push in. Last shot = frame-1 framing. No end card.
 
-## Draft metadata
-- Title: My Little Sister DREW Him… Now He's Behind Me 😨 #shorts
-- Pinned comment: what would YOUR little sibling draw? 😨✏️
+## Draft metadata (aim-older packaging test: no "roblox" anywhere)
+- Title: My Sister Drew a Man With No Eyes… Then I Heard Scratching 😨 #shorts
+- Description:
+  ```
+  Would YOU have looked at the drawing? 👇 Send this to someone with a little sister ✏️
+  New town every day — subscribe 🏠
+  In this town, everything a little kid draws comes alive at midnight. I erased him. He drew himself back.
+  #shorts #horror #scarystory #scary #storytime #animation
+  Music: "Fallen Down" – Toby Fox
+  ```
+- Tags: shorts, horror, scary story, scary, storytime, animation, in this town, creepy drawing, short horror story, scary animation
+- Pinned comment: would you have looked at the drawing? 😨✏️
