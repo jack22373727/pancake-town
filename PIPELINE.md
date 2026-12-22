@@ -198,3 +198,6 @@ The owner wants the creepy music LOUDER on scary Shorts. Night/scary scenes: SON
 - Frame 1 SHOWS the creepy thing on screen (the grinning copy, the early reflection, the figure), not just a scared face.
 - Final length 18-20 s (ep07 was 24.5 s). Cut setup lines; every line must be needed.
 - Seamless loop: the last frame and last words match frame 1 and line 1 so the restart isn't noticed.
+
+## Packaging test: aim older (owner's channel, from 2026-12-22)
+ep05's Audience tab showed ~59% of watch time on TV + tablet and no age/geography data (likely young/signed-out viewers). Until further notice: NO "roblox" in titles, hashtags or tags. Hashtags: #shorts #horror #scarystory #scary #storytime #animation. Titles read like a mainstream scary story. Keep "not made for kids". Each run compares the Device and Age cards of the newest Shorts in LEARNINGS.md.

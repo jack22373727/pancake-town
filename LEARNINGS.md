@@ -167,3 +167,10 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ## 2026-12-22 ep05 at 45h
 - Woke up ~33-35h after posting: 14 -> 1,229 views in about an hour, then flat. 657 engaged, +1 sub, 70.0% stayed (channel best), avg 0:21 / 0:23.3.
 - Even 70% stayed stopped at ~1.2k. Strongest sign yet that the ~1k cap is a channel-level first pool, not video quality.
+
+## 2026-12-22 ep05 Reach + Audience tabs (first look at where views come from)
+- Shorts feed 95.7%, search 3.2%, channel pages 0.7%. The feed IS distributing; no traffic problem.
+- Watch time by device: TV 38.9%, mobile 37.1%, TABLET 19.8%, computer 4.1%. ~59% TV+tablet is unusual for Shorts and points to a young audience (kids on family TVs/tablets).
+- Age, gender and geography: "nothing to show". Unique viewers: 5 for 1,229 views. YouTube shows demographics only for signed-in adult accounts, so most viewers are likely signed-out or kids' accounts. 100% of watch time from non-subscribers.
+- Fits the other signs: very few comments (kids' accounts often can't comment), few subs per view. A young audience is also worth less for ads and may hold the Shorts in a small pool.
+- Test from now: aim the packaging older: drop #roblox / "roblox" from titles, hashtags and tags; use #horror #scarystory #scary #storytime #animation; titles read like a mainstream scary story, not a Roblox kids' video. Compare the Device and Age cards on the next Shorts.
