@@ -10,7 +10,8 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep04 | 2026-12-20 12:00 (auto, uploaded 2026-12-20 05:50 Pacific) | every time you lie you shrink; Arlo lies to his crush, lives in her pencil case, tells the truth and grows through the school roof | oNLdQbZicvI |
 | ep05 | 2026-12-20 19:00 (MANUAL UPLOAD by owner; owner's voice) | every time you get embarrassed you float; Kai: mom's kiss → bus-stop roof, calls teacher mom → ceiling, crush waves on picture day → over the town, dances to come down, lands in the photo | eyVKHN-MNHU (owner) |
 | ep06 | 2026-12-21 12:00 (auto, uploaded 2026-12-21 07:35 Pacific; owner's voice) | your reflection moves 3 s late; tonight it's EARLY, shh, parents' reflections turn, knock from inside the mirror | n_k2QnWxXuA |
-| ep07 | 2026-12-21 19:00 (MANUAL UPLOAD by owner; owner's voice) | if you hear your name whispered at night, NEVER answer; 3 AM "mom" calls from downstairs but she texts she's at work; it climbs the stairs to his door; then it whispers from UNDER his bed in his own voice | (owner) |
+| ep07 | 2026-12-21 19:00 (MANUAL UPLOAD by owner; owner's voice) | if you hear your name whispered at night, NEVER answer; 3 AM "mom" calls from downstairs but she texts she's at work; it climbs the stairs to his door; then it whispers from UNDER his bed in his own voice | u3xWezBSJqY (owner) |
+| ep08 | 2026-12-22 12:00 (planned; WAITING FOR OWNER'S VOICE, not built yet) | every class has one extra kid, never let him know you spotted him; Theo turns around, the kid answers to his name and takes his seat, now Theo is the extra kid | - |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)

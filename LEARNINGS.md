@@ -16,6 +16,15 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-22 7:30 AM Central (ep08 run, noon auto slot)
+- Windsor, last 28 days: ep01 1,207 views, 528 engaged, 88.7% viewed, 10 likes, +1 sub; ep02 1,083 views, 576 engaged, 76.6%
+  viewed, 8 likes, 0 subs; ep03 only 15 views so far in Windsor (lag; the owner's Studio showed ~1.3k). ep04-ep07 not reported yet. 0 shares anywhere.
+- First retention curves. ep02's steepest slide is at 12-20% of the video (about 4-7 s: 1.22 -> 0.97), and it drops again in the
+  last 3% (0.56 -> 0.47). ep01 slides steadily through the first 35% (1.58 -> 0.94), then holds at ~0.66 to the end.
+  ep03 has no curve yet. So: the first 7 s need the most new events, and the ending should have no separate end card.
+- Comments (7 d): no new viewer comments; the ep03 nose question was already answered.
+- Applied to ep08: cold open with the creepy kid ON SCREEN in frame 1, rule done early, shorter script, no end card, and a last line
+  that runs straight into the first. School setting for a "count your class" share angle.
 ### 2026-12-21 ~11:40 AM Central (ep07 run, 7 PM manual slot)
 - Windsor per-video rows (last 28 days): still only ep01 (1,026 views, avg 39.0 s = 90.9%, 8 likes, +1 sub); ep02-ep06 not
   reported yet (lag). Comments (7 d): only the channel's own pinned questions + the ep03 nose question (already answered).
