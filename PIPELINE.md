@@ -193,3 +193,8 @@ The owner records the narration for every Short themselves with their own text-t
 
 ## Music level (owner, 2026-12-21)
 The owner wants the creepy music LOUDER on scary Shorts. Night/scary scenes: SONG_G 0.95, night gain x0.85, under-voice duck 0.45. Target: music about 10 dB under the voice overall (measure: mix with SONG_G=0 vs normal, RMS of the difference). ep07 at the old settings was 24 dB under = barely audible. The voice must still be clearly on top: check that every caption word is easy to hear.
+
+## Push stayed-to-watch past 70% (2026-12-21, from ep07 at 66%)
+- Frame 1 SHOWS the creepy thing on screen (the grinning copy, the early reflection, the figure), not just a scared face.
+- Final length 18-20 s (ep07 was 24.5 s). Cut setup lines; every line must be needed.
+- Seamless loop: the last frame and last words match frame 1 and line 1 so the restart isn't noticed.
