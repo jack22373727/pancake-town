@@ -134,3 +134,8 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 
 ## 2026-12-21 ep06 at 4h
 - 1,085 views, 583 engaged, +6 subs, 57.7% stayed, avg 0:20, 24 likes, 2 comments. Growth slowing near ~1.1k after 3 waves (same zone as the others, but best retention/subs/likes). Watch for a later wave.
+
+## 2026-12-21 ep07 at 80 min (owner upload 7 PM, FIRST COLD OPEN, louder music, 24.5s)
+- 460 views, 214 engaged, 60.4% stayed (vs 46.1% for ep06 at 1h, 48% for ep04 at 2h), avg 0:21 (~86%), 11 likes (~2.4%), 1 comment, 0 subs yet.
+- Cold open works: the best early stayed-to-watch on the channel. Keep the cold open on every Short.
+- A hand upload got fed right away, so hand uploads are NOT the cause of slow starts (ep03/ep05 delays were luck/timing).
