@@ -139,3 +139,6 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - 460 views, 214 engaged, 60.4% stayed (vs 46.1% for ep06 at 1h, 48% for ep04 at 2h), avg 0:21 (~86%), 11 likes (~2.4%), 1 comment, 0 subs yet.
 - Cold open works: the best early stayed-to-watch on the channel. Keep the cold open on every Short.
 - A hand upload got fed right away, so hand uploads are NOT the cause of slow starts (ep03/ep05 delays were luck/timing).
+
+## 2026-12-21 ep07 at ~2h
+- 721 views, 353 engaged, +1 sub, 65.1% stayed (NEW CHANNEL BEST; 60.4 -> 63.2 -> 65.1), avg 0:21, 15 likes, 1 comment. Cold open + louder creepy music + scary.
