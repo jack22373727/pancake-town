@@ -16,6 +16,11 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-22 ~11:45 AM Central (ep09 run, 7 PM manual slot)
+- Windsor: same numbers as the 7:30 AM run (cached, ~4 h old). Still no rows for ep04-ep08 and no retention curves for ep03/ep04.
+  Comments (7 d): nothing new from viewers.
+- Applied: cold open with the monster on screen in frame 1, no end card, last words complete the first line. Sibling angle for
+  shares, and a monster that isn't a copy or voice of the hero (ep06-ep08 all leaned on that).
 ### 2026-12-22 7:30 AM Central (ep08 run, noon auto slot)
 - Windsor, last 28 days: ep01 1,207 views, 528 engaged, 88.7% viewed, 10 likes, +1 sub; ep02 1,083 views, 576 engaged, 76.6%
   viewed, 8 likes, 0 subs; ep03 only 15 views so far in Windsor (lag; the owner's Studio showed ~1.3k). ep04-ep07 not reported yet. 0 shares anywhere.

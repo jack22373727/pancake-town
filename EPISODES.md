@@ -12,6 +12,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep06 | 2026-12-21 12:00 (auto, uploaded 2026-12-21 07:35 Pacific; owner's voice) | your reflection moves 3 s late; tonight it's EARLY, shh, parents' reflections turn, knock from inside the mirror | n_k2QnWxXuA |
 | ep07 | 2026-12-21 19:00 (MANUAL UPLOAD by owner; owner's voice) | if you hear your name whispered at night, NEVER answer; 3 AM "mom" calls from downstairs but she texts she's at work; it climbs the stairs to his door; then it whispers from UNDER his bed in his own voice | u3xWezBSJqY (owner) |
 | ep08 | 2026-12-22 12:00 (auto, uploaded 2026-12-22 06:52 Pacific; owner's voice) | every class has one extra kid, never let him know you spotted him; Theo turns around, the kid answers to his name and takes his seat, now Theo is the extra kid | trKTdNOeINw |
+| ep09 | 2026-12-22 19:00 (MANUAL UPLOAD by owner) - SCRIPT SENT, WAITING FOR OWNER'S VOICE, not built yet | everything a little kid draws comes alive at midnight; Eli erases the scribble man his sister drew, but it draws itself back, behind him | - |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
