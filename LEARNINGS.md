@@ -163,3 +163,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ## 2026-12-22 ep08 at ~4.5h (auto 12 PM, extra kid in class, 20.6s, creepy kid on screen in frame 1)
 - 1,143 views, 540 engaged, 0 subs, 55.7% stayed, avg 0:18 / 0:20.6 (~87%), 19 likes. Flat since ~1.5h at ~1.1k.
 - 8th Short in a row stopping at ~1.0-1.3k whatever the stayed-to-watch (46-68%). The cap looks like a fixed first test pool for this channel; retention alone is not opening the next one. Next: check the Reach tab (traffic sources, shown-in-feed) and Audience tab for clues.
+
+## 2026-12-22 ep05 at 45h
+- Woke up ~33-35h after posting: 14 -> 1,229 views in about an hour, then flat. 657 engaged, +1 sub, 70.0% stayed (channel best), avg 0:21 / 0:23.3.
+- Even 70% stayed stopped at ~1.2k. Strongest sign yet that the ~1k cap is a channel-level first pool, not video quality.
