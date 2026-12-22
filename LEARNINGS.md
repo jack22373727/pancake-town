@@ -142,3 +142,6 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 
 ## 2026-12-21 ep07 at ~2h
 - 721 views, 353 engaged, +1 sub, 65.1% stayed (NEW CHANNEL BEST; 60.4 -> 63.2 -> 65.1), avg 0:21, 15 likes, 1 comment. Cold open + louder creepy music + scary.
+
+## 2026-12-22 ep07 overnight (~5h)
+- 1,086 views, 535 engaged, +3 subs, 68.4% stayed (still rising), avg 0:22, 22 likes, 1 comment. Flat at ~1.1k again despite 68% stayed: the first-pool ceiling holds even near 70%. Watch for a later wave.
