@@ -159,3 +159,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 
 ## 2026-12-22 ep07 overnight (~5h)
 - 1,086 views, 535 engaged, +3 subs, 68.4% stayed (still rising), avg 0:22, 22 likes, 1 comment. Flat at ~1.1k again despite 68% stayed: the first-pool ceiling holds even near 70%. Watch for a later wave.
+
+## 2026-12-22 ep08 at ~4.5h (auto 12 PM, extra kid in class, 20.6s, creepy kid on screen in frame 1)
+- 1,143 views, 540 engaged, 0 subs, 55.7% stayed, avg 0:18 / 0:20.6 (~87%), 19 likes. Flat since ~1.5h at ~1.1k.
+- 8th Short in a row stopping at ~1.0-1.3k whatever the stayed-to-watch (46-68%). The cap looks like a fixed first test pool for this channel; retention alone is not opening the next one. Next: check the Reach tab (traffic sources, shown-in-feed) and Audience tab for clues.
