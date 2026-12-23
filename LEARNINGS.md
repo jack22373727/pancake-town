@@ -209,3 +209,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - Device: mobile 40.0%, TV 35.1% (co-view rate 1.51), tablet 21.0%, computer 3.7%.
 - Reading: 65% are 25-44 adults, but on TVs/tablets with ~1.5 people per TV view. Most likely PARENT accounts with kids watching (kids use mom/dad's account). Explains huge views-vs-tiny comments/subs: the account holder is not the real viewer. 18-24 (heaviest Shorts users, best commenters) is only 7%.
 - Target: teens and 18-24 on phones. Keep the aim-older packaging, and make stories and characters teen/young-adult (high school, phones, sleepovers, babysitting, driving, first apartment). Avoid little-kid premises (toys, little siblings, drawings).
+
+## 2026-12-23 ep10 seatbelt (12 PM auto, #cartoonanimation-only title test, first Short with all 7 first-2-seconds rules) at ~2h15m
+- 1,255 views, 558 engaged, +1 sub, 59.7% stayed / 40.3% swiped (WORSE than ep09 37%), avg 0:18 / 20.6s (~87%), 12 likes, 1 comment. Flat at ~1.2k after ~1.5h.
+- Opening checked: grinning passenger + scared face + "DON'T LOOK BACK" on frame 1, voice at once ("my backseat isn't empty"), cut at ~1s. So the opening rules did not cut swipe-away in this one sample. Possible cause: #cartoonanimation (with no #shorts) may pull an animation/kid audience that swipes scary content. One sample, do not conclude yet.
