@@ -221,5 +221,5 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ## 2026-12-23 Reference: big Roblox-story Shorts channel (2.5M subs, 385 videos, newest Shorts 642k-964k views), from the owner's screenshot
 - Same caption style as ours (one white word). Same Roblox niche, so the Roblox look itself is NOT what holds us back.
 - Difference is production fidelity and spectacle: real in-game Roblox footage with detailed avatars (layered hair, outfits, accessories), creatures (wolves etc.), cinematic environments and VFX (storm at sea, rain, ice, glow), rich blue/purple color grading, dramatic angles. Ours: simple hand-built boxes, flat suburb lighting.
-- Big head start too (since 2017, 2.5M subs = bigger first test pools).
+- Owner's correction: the creator's first video was in July 2026 (the channel account is older), and they use Claude too. So 0 -> 2.5M subs in about 6 months is possible in this niche with AI-made Shorts; the gap is quality/spectacle, not age.
 - Use as inspiration for quality only; never copy its characters, stories or look-for-look.
