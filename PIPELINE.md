@@ -228,3 +228,6 @@ Two Shorts studied frame by frame ("Hold Your Breath": 103K likes, 1,170 comment
 - MONSTER: a big stylised creature (black glossy body, white glowing eyes, wide grin, many legs) revealed late, close to camera.
 - AUDIO: storytelling narrator + character lines; auto-dubbed into other languages.
 - Ending loops / twist that makes people comment ("WHAT DID THAT OLD LADY EVEN DO????" was the top comment).
+
+## LENGTH (owner, 2026-12-23): 60 SECONDS OR UNDER
+The owner chose longer stories than our old ~20 s, but NOT the reference channel's 2:30. Every Short is at most 60 s final (after the 1.3x speed-up): aim for 45-60 s. That is ~120-160 spoken words, ~700-900 characters = usually 2 recording parts of <=500 characters. Use the extra time for a fuller arc (setup with the visible world rule, a mystery, a turn, a reveal, a twist that loops), not for slower pacing: still a cut every ~1.5-3 s and no pauses. (Staying under 60 s also avoids YouTube blocking longer Shorts that get a music copyright claim.)
