@@ -174,3 +174,8 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - Age, gender and geography: "nothing to show". Unique viewers: 5 for 1,229 views. YouTube shows demographics only for signed-in adult accounts, so most viewers are likely signed-out or kids' accounts. 100% of watch time from non-subscribers.
 - Fits the other signs: very few comments (kids' accounts often can't comment), few subs per view. A young audience is also worth less for ads and may hold the Shorts in a small pool.
 - Test from now: aim the packaging older: drop #roblox / "roblox" from titles, hashtags and tags; use #horror #scarystory #scary #storytime #animation; titles read like a mainstream scary story, not a Roblox kids' video. Compare the Device and Age cards on the next Shorts.
+
+## 2026-12-22 ep09 (owner upload 7 PM) — ACCIDENTALLY POSTED CUT OFF AT ~10 s
+- The owner's phone download stopped partway, so the posted Short is only ~10 s of the 22 s video (ends mid-story). Early: 326 views, 133 engaged, 57.5% stayed, avg 0:13 on ~10 s (~130% viewed = rewatches), 7 likes, 4 COMMENTS (channel best), +1 sub.
+- Accidental test: a very short cliffhanger loops more and gets more comments (likely "where's the rest?"). Leave it up (deleting/re-posting can look like duplicate content).
+- Owner tip: before uploading, check the clip length in Photos matches the length in the run's message.
