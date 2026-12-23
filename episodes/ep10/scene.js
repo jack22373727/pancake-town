@@ -196,7 +196,7 @@ function pose(t) {
   else { kr = 1; ph = t < TL.l28 ? 'b' : t < W_('l28', 2) ? 'c' : 'd'; setFace(tess, t < TL.l24 ? 'tremble' : 'terror'); u.body.position.x = sh; iconOn = t < CLK3 + 0.1 && ((t - TL.l23) % 0.3) < 0.24; if (t >= TL.l24 && t < TL.l25) setFace(tess, 'tremble'); u.arms[1].rotation.x = -0.6; }
   // rear belt + Tess's arm reaching back
   const e = beltRear(kr); bkR.visible = tgR.visible = true;
-  if (t >= TL.l12 && t < TL.l15 + 0.22) { u.arms[0].visible = false; tArm.visible = true; const from = V(0.5, 4.3, -0.5); let to; if (t < TL.l13) { const k = ease((t - TL.l12) / (TL.l13 - TL.l12)); to = V(-0.3, 3.6, -1.9).lerp(V(-2.6, 3.5, -3.9), k).add(V(0.1 * Math.sin(t * 13), 0.18 * Math.sin(t * 11), 0)); } else to = e.clone().add(V(0.12, 0.28, 0.25)); tArm.userData.set(from, to); if (t >= TL.l13) beltR.visible = true; }
+  if (t >= TL.l12 && t < TL.l15) { u.arms[0].visible = false; tArm.visible = true; const from = V(0.5, 4.3, -0.5); let to; if (t < TL.l13) { const k = ease((t - TL.l12) / (TL.l13 - TL.l12)); to = V(-0.3, 3.6, -1.9).lerp(V(-2.6, 3.5, -3.9), k).add(V(0.1 * Math.sin(t * 13), 0.18 * Math.sin(t * 11), 0)); } else to = e.clone().add(V(0.12, 0.28, 0.25)); tArm.userData.set(from, to); if (t >= TL.l13) beltR.visible = true; }
   if (t >= TL.l06 && t < TL.l07) { const k = easeOut((t - TL.l06) / 0.22); tgR.position.y += 0.7 * (1 - k); }
   pArm.scale.set(1, 1, 1);
   // Tess's belt + the pale hand
