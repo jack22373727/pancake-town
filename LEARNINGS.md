@@ -213,3 +213,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ## 2026-12-23 ep10 seatbelt (12 PM auto, #cartoonanimation-only title test, first Short with all 7 first-2-seconds rules) at ~2h15m
 - 1,255 views, 558 engaged, +1 sub, 59.7% stayed / 40.3% swiped (WORSE than ep09 37%), avg 0:18 / 20.6s (~87%), 12 likes, 1 comment. Flat at ~1.2k after ~1.5h.
 - Opening checked: grinning passenger + scared face + "DON'T LOOK BACK" on frame 1, voice at once ("my backseat isn't empty"), cut at ~1s. So the opening rules did not cut swipe-away in this one sample. Possible cause: #cartoonanimation (with no #shorts) may pull an animation/kid audience that swipes scary content. One sample, do not conclude yet.
+
+## 2026-12-23 Comparison: the owner's OTHER channel (540 subs), 8-second Short titled "#cartoonanimation"
+- At 3h: 1.6k views (YouTube: "206 more than usual", so that channel's normal is ~1.4k), 694 engaged, 78.0% stayed / 22.0% swiped, avg 0:12 on 8 s (~150% = rewatches), 0 subs.
+- Lessons: (1) a 540-sub channel also lands at ~1.4-1.6k, so the ~1k first pool is normal for small channels, not a penalty on ours. (2) An 8 s loop easily gets 78% stayed and 150% viewed; our ep09 cut to ~10 s also had our best rewatch/comments. Worth testing a 10-12 s Short.
