@@ -16,6 +16,13 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-23 7:25 AM Central (ep10 run, noon auto slot)
+- Windsor, last 28 days: ep01 1,213 views (89% viewed, 10 likes, +1 sub); ep02 1,289 (77%, 9, 0); ep03 1,320 (82%, 19, +2);
+  ep04 1,062 (114%, 10, +1); ep05 only 12 so far (lag); ep06-ep09 not reported yet. 0 shares in these rows.
+- New retention curves. ep04 is the best: still 1.06 at 80% of the video, relative retention 0.88, but it falls 0.97 -> 0.52 at
+  the 95-96% mark, where its end card / follow line sits. ep03 loses most between 15% and 35% (1.23 -> 0.80), then holds.
+- Applied to ep10: no end card, follow line in the middle, story beats packed into the first third, 7 "first 2 seconds" rules,
+  and an adult night-drive premise (19-year-old, late shift, texts) for the aim-older test.
 ### 2026-12-22 ~11:45 AM Central (ep09 run, 7 PM manual slot)
 - Windsor: same numbers as the 7:30 AM run (cached, ~4 h old). Still no rows for ep04-ep08 and no retention curves for ep03/ep04.
   Comments (7 d): nothing new from viewers.
