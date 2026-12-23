@@ -201,3 +201,6 @@ The owner wants the creepy music LOUDER on scary Shorts. Night/scary scenes: SON
 
 ## Packaging test: aim older (owner's channel, from 2026-12-22)
 ep05's Audience tab showed ~59% of watch time on TV + tablet and no age/geography data (likely young/signed-out viewers). Until further notice: NO "roblox" in titles, hashtags or tags. Hashtags: #shorts #horror #scarystory #scary #storytime #animation. Titles read like a mainstream scary story. Keep "not made for kids". Each run compares the Device and Age cards of the newest Shorts in LEARNINGS.md.
+
+## Stories aim older too (owner channel, from 2026-12-23)
+Channel age data: 65% of signed-in views are 25-44 on TV/tablet (parents' accounts, kids watching); 18-24 only 7%. Main characters are teens or young adults; premises are teen/young-adult situations (high school, phones and texts, sleepovers, babysitting, late-night drives, first apartment, part-time job). No little-kid premises (toys, little siblings, kid drawings). Still scary, cold open, white Fredoka captions, not made for kids.
