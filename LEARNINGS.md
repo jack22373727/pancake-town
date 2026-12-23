@@ -16,6 +16,10 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-23 ep10: #cartoonanimation TITLE TEST (owner, one Short only)
+- ep10 (KHMBI5mhYP8, live 12 PM Central) has #cartoonanimation as the only hashtag in its title, no #shorts. Compare its views,
+  stayed-to-watch and Device/Age cards with ep07-ep09. It is also the first Short with all 7 "first 2 seconds" rules and a young-adult
+  story, so a change can't be put down to the hashtag alone. Normal titles again after this one.
 ### 2026-12-23 7:25 AM Central (ep10 run, noon auto slot)
 - Windsor, last 28 days: ep01 1,213 views (89% viewed, 10 likes, +1 sub); ep02 1,289 (77%, 9, 0); ep03 1,320 (82%, 19, +2);
   ep04 1,062 (114%, 10, +1); ep05 only 12 so far (lag); ep06-ep09 not reported yet. 0 shares in these rows.

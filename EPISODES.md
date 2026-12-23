@@ -12,7 +12,8 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep06 | 2026-12-21 12:00 (auto, uploaded 2026-12-21 07:35 Pacific; owner's voice) | your reflection moves 3 s late; tonight it's EARLY, shh, parents' reflections turn, knock from inside the mirror | n_k2QnWxXuA |
 | ep07 | 2026-12-21 19:00 (MANUAL UPLOAD by owner; owner's voice) | if you hear your name whispered at night, NEVER answer; 3 AM "mom" calls from downstairs but she texts she's at work; it climbs the stairs to his door; then it whispers from UNDER his bed in his own voice | u3xWezBSJqY (owner) |
 | ep08 | 2026-12-22 12:00 (auto, uploaded 2026-12-22 06:52 Pacific; owner's voice) | every class has one extra kid, never let him know you spotted him; Theo turns around, the kid answers to his name and takes his seat, now Theo is the extra kid | trKTdNOeINw |
-| ep09 | 2026-12-22 19:00 (MANUAL UPLOAD by owner; owner's voice) | everything a little kid draws comes alive at midnight; Eli erases the scribble man his sister drew, but it draws itself back, behind him | - |
+| ep09 | 2026-12-22 19:00 (MANUAL UPLOAD by owner; owner's voice) | everything a little kid draws comes alive at midnight; Eli erases the scribble man his sister drew, but it draws itself back, behind him | UuRGm0XxRPA (owner) |
+| ep10 | 2026-12-23 12:00 (auto, uploaded 2026-12-23 07:59 Pacific; owner's voice) | if the seatbelt light turns on for an empty seat, buckle it and never look back; Tess buckles one passenger, but two got in her car, and the other one buckles HER | KHMBI5mhYP8 |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -176,11 +177,24 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 - New sets/props: shared kids' bedroom at night with a drawing desk, the pencil-scribble man (tube scribbles in 3 variants that swap
   for a "boiling line" look), crayon puppy, drawings as canvas textures that draw/erase in steps, eraser and pencil hands.
 
+## ep10 — "My Seatbelt Light Came On… For an EMPTY Seat 😨"
+- Scheduled: **2026-12-23 12:00 Central** (private → public at publish_at; not made for kids; category 1)
+- YouTube: https://www.youtube.com/watch?v=KHMBI5mhYP8 (id KHMBI5mhYP8) · 20.6 s, 1080x1920
+- Title test (owner, one time only): the only hashtag in the title is #cartoonanimation. Description and tags as usual.
+- Voice: the owner's own recording (2 parts, in episodes/ep10/voice/parts/), joined into take.mp3; word times from ElevenLabs
+  Scribe (flow "Pancake Town ep10 transcribe"); cut with SP=1.05.
+- Pinned-comment text for the owner: "would you have looked back? 😨🚗"
+- Story (scary, cold open): "My back seat isn't EMPTY." In this town, if the seatbelt light turns on for an empty seat, you buckle it
+  and never look back. Tess (19) drives home at 1 AM after closing the pizza place. Ding: back seat. She reaches behind her, pulls the
+  belt across, and it stops on something cold. Click, light's off. Her boss texts: he checked the cameras, TWO people got in her car.
+  She only buckled one. Ding: a pale hand slides over her shoulder and buckles HER. She pulls over and texts him back... (loops into
+  line 1, which is also the text on the phone).
+- New sets/props: full car (interior, dashboard, working rear-view mirror), scrolling night street, NIGHT SLICE pizza place,
+  security-camera footage, phone chat, seatbelts that move. New faces (scene-local): pale (the passengers), side, down, phew.
+
 ## Problems
 
 ## NEXT UP
 
-### One-time title test (owner, 2026-12-23) — for the 12 PM Short on 2026-12-23 ONLY
-The owner wants to test the hashtag #cartoonanimation. In this Short's TITLE, the only hashtag is #cartoonanimation (no #shorts or any other hashtag in the title). Description and tags stay as usual (no "roblox"). Log it in LEARNINGS.md as the #cartoonanimation title test so its stats can be compared. After this one Short, go back to the normal titles, and delete this note.
 - The owner rejected the "thoughts show above your head" idea (2026-12-20): don't use it. They want SCARY or SAD episodes. Remove each entry after use.
 - The owner also rejected the sad dog idea ("too sad"): don't use it.
