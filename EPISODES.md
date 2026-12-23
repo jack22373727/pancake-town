@@ -206,6 +206,7 @@ Look (do all of it; keep it in this episode's scene.js/audio.py and an optional 
 - Post filter at encode (this episode only): slight desaturation (about 0.7), vignette, light film grain, slightly crushed blacks. E.g. ffmpeg eq=saturation=0.7:contrast=1.08,vignette=PI/4.5,noise=alls=8:allf=t.
 - Frame 1 must still be readable at phone size: face and threat lit, not murky. Check at phone size.
 Log it in LEARNINGS.md as the DARK STYLE TEST with a contact sheet description, so its swipe-away, stayed %, Device and Age cards can be compared with ep09/ep10. Delete this note after use.
+Added after studying a 2.5M-sub Roblox-story Shorts channel the owner sent (inspiration for production quality only; never copy its characters or stories): make it look RICH and CINEMATIC, not dim and empty. Add atmosphere/VFX: rain or snow particles, fog layers, glowing eyes/lamps (bloom-like glow, e.g. additive sprites), a strong color grade (deep blue/purple night with one warm or red accent). Give the main characters more detailed avatars than usual (hair with layers, a jacket/hoodie, an accessory) and the creature a striking silhouette. Dramatic low/high camera angles.
 
 - The owner rejected the "thoughts show above your head" idea (2026-12-20): don't use it. They want SCARY or SAD episodes. Remove each entry after use.
 - The owner also rejected the sad dog idea ("too sad"): don't use it.

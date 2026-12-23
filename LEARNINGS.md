@@ -217,3 +217,9 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ## 2026-12-23 Comparison: the owner's OTHER channel (540 subs), 8-second Short titled "#cartoonanimation"
 - At 3h: 1.6k views (YouTube: "206 more than usual", so that channel's normal is ~1.4k), 694 engaged, 78.0% stayed / 22.0% swiped, avg 0:12 on 8 s (~150% = rewatches), 0 subs.
 - Lessons: (1) a 540-sub channel also lands at ~1.4-1.6k, so the ~1k first pool is normal for small channels, not a penalty on ours. (2) An 8 s loop easily gets 78% stayed and 150% viewed; our ep09 cut to ~10 s also had our best rewatch/comments. Worth testing a 10-12 s Short.
+
+## 2026-12-23 Reference: big Roblox-story Shorts channel (2.5M subs, 385 videos, newest Shorts 642k-964k views), from the owner's screenshot
+- Same caption style as ours (one white word). Same Roblox niche, so the Roblox look itself is NOT what holds us back.
+- Difference is production fidelity and spectacle: real in-game Roblox footage with detailed avatars (layered hair, outfits, accessories), creatures (wolves etc.), cinematic environments and VFX (storm at sea, rain, ice, glow), rich blue/purple color grading, dramatic angles. Ours: simple hand-built boxes, flat suburb lighting.
+- Big head start too (since 2017, 2.5M subs = bigger first test pools).
+- Use as inspiration for quality only; never copy its characters, stories or look-for-look.
