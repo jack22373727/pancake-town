@@ -215,3 +215,16 @@ Viewers decide in about 1 second. Every Short must do ALL of these:
 6. Motion in the first 0.5 s: fast camera push-in or the threat moving. No still frame.
 7. Cut by 1.5 s at the latest.
 Check: the run looks at the first 2 s at phone size before pushing and asks "would I stop scrolling?". If not, redo it.
+
+## STYLE STUDY: top Roblox-story Shorts channel (owner's screen recordings, 2026-12-23)
+Two Shorts studied frame by frame ("Hold Your Breath": 103K likes, 1,170 comments, 7.3K saves; "Bad Karma": 183K likes, 1,564 comments, 16K saves). Inspiration for craft only: never copy their characters, stories or world rules.
+- LENGTH: each Short is ~2:20-2:35 long, a full mini-movie with a setup, a mystery, a turn, a monster/reveal and a twist ending. Not a 20 s micro-story.
+- WORLD RULE SHOWN ON SCREEN ALL THE TIME: a visual gimmick tied to the premise is on nearly every frame (a number floating on everyone's chest; gravestones with "buried / due" dates). The viewer reads the rule without narration.
+- CHARACTERS: classic blocky R6 bodies, but with big detailed hair meshes (spiky, layered, buns), knitted/woven fabric textures on clothes (visible stitches), uniforms, accessories. Huge range of classic Roblox face decals (shocked, crying, sweat drop, x-eyes, smug). Faces fill the frame often.
+- CAMERA: mostly close and medium-close, low angles, slow constant push-ins; shallow depth of field (soft background behind close-ups; this is DOF, not the blurred-bars background the owner rejected). Cuts every ~1.5-3 s, one caption word at a time.
+- LIGHT/COLOR: warm cinematic grade with bloom (glows bleed), golden indoor light; night scenes deep navy/teal with glowing plants and particles; a red "danger" palette for climaxes. Lots of textured surfaces (wood, rugs, wool).
+- VFX: glowing symbols, sparkles, bursts, floating number bubbles, fireflies, mist.
+- CAPTIONS: same as ours (single white word, black outline, centered). A character's spoken words get a COLORED caption (e.g. purple) so you know who is talking.
+- MONSTER: a big stylised creature (black glossy body, white glowing eyes, wide grin, many legs) revealed late, close to camera.
+- AUDIO: storytelling narrator + character lines; auto-dubbed into other languages.
+- Ending loops / twist that makes people comment ("WHAT DID THAT OLD LADY EVEN DO????" was the top comment).
