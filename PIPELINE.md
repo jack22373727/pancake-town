@@ -204,3 +204,14 @@ ep05's Audience tab showed ~59% of watch time on TV + tablet and no age/geograph
 
 ## Stories aim older too (owner channel, from 2026-12-23)
 Channel age data: 65% of signed-in views are 25-44 on TV/tablet (parents' accounts, kids watching); 18-24 only 7%. Main characters are teens or young adults; premises are teen/young-adult situations (high school, phones and texts, sleepovers, babysitting, late-night drives, first apartment, part-time job). No little-kid premises (toys, little siblings, kid drawings). Still scary, cold open, white Fredoka captions, not made for kids.
+
+## FIRST 2 SECONDS: get swipe-away down to 20-25% (owner, 2026-12-23; ep09 was 37%)
+Viewers decide in about 1 second. Every Short must do ALL of these:
+1. Frame 1 = the scariest image of the story, big and readable on a small phone: the threat AND a reacting face in the same shot. Bright enough to see. Never a dark, empty or establishing shot.
+2. Voice starts at 0.00 s. Trim any silence at the start of the owner's take (first word on frame 1).
+3. First line is 6 words or fewer and makes them ask "what?!": e.g. "My mom's been dead 3 years." / "Don't look at the window." "In this town..." comes AFTER.
+4. Big on-screen hook text for the first ~1.5 s (2-4 words, white Fredoka, black outline, top third), e.g. "DON'T ANSWER".
+5. A sharp sound at 0.00 s (sting, slam, gasp), no music fade-in.
+6. Motion in the first 0.5 s: fast camera push-in or the threat moving. No still frame.
+7. Cut by 1.5 s at the latest.
+Check: the run looks at the first 2 s at phone size before pushing and asks "would I stop scrolling?". If not, redo it.
