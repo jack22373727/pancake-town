@@ -179,5 +179,8 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 ## Problems
 
 ## NEXT UP
+
+### One-time title test (owner, 2026-12-23) — for the 12 PM Short on 2026-12-23 ONLY
+The owner wants to test the hashtag #cartoonanimation. In this Short's TITLE, the only hashtag is #cartoonanimation (no #shorts or any other hashtag in the title). Description and tags stay as usual (no "roblox"). Log it in LEARNINGS.md as the #cartoonanimation title test so its stats can be compared. After this one Short, go back to the normal titles, and delete this note.
 - The owner rejected the "thoughts show above your head" idea (2026-12-20): don't use it. They want SCARY or SAD episodes. Remove each entry after use.
 - The owner also rejected the sad dog idea ("too sad"): don't use it.
