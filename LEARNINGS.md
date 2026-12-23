@@ -179,3 +179,6 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - The owner's phone download stopped partway, so the posted Short is only ~10 s of the 22 s video (ends mid-story). Early: 326 views, 133 engaged, 57.5% stayed, avg 0:13 on ~10 s (~130% viewed = rewatches), 7 likes, 4 COMMENTS (channel best), +1 sub.
 - Accidental test: a very short cliffhanger loops more and gets more comments (likely "where's the rest?"). Leave it up (deleting/re-posting can look like duplicate content).
 - Owner tip: before uploading, check the clip length in Photos matches the length in the run's message.
+
+## 2026-12-22 ep09 at 110 min (cut ~10s version)
+- 1,201 views, 486 engaged, +3 subs, 63.1% stayed, avg 0:13 (~130%), 6 comments + 1 share (both channel bests), likes went 19 -> 14 -> 12 (un-likes or YouTube removing invalid likes). Flat at ~1.2k like the rest.
