@@ -16,6 +16,13 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-23 ~11:45 AM Central (ep11 run, 7 PM manual slot)
+- Windsor per-video rows are the same cached numbers as the 7:25 AM run (~4 h old); ep05 still 12 (lag), ep06-ep10 not reported.
+  No retention curves yet for ep05 or ep06.
+- Comments (7 d): ep09 has the most viewer comments ("You erase his WHAT", "W collab", "Bro."), ep08 "This is lowk underrated".
+  Not answered in this manual run; the next noon run should check for existing replies and answer the rest.
+- Applied to ep11: threat + face in frame 1, 4-word first line, no end card, last words run into line 1, 18-year-old hero,
+  and a location-sharing premise (share angle: "send this to the friend who has your location"). The monster is not a copy of the hero.
 ### 2026-12-23 ep10: #cartoonanimation TITLE TEST (owner, one Short only)
 - ep10 (KHMBI5mhYP8, live 12 PM Central) has #cartoonanimation as the only hashtag in its title, no #shorts. Compare its views,
   stayed-to-watch and Device/Age cards with ep07-ep09. It is also the first Short with all 7 "first 2 seconds" rules and a young-adult
