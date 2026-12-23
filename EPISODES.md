@@ -196,17 +196,8 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 
 ## NEXT UP
 
-### DARK STYLE TEST (owner said yes, 2026-12-23) — the 12 PM Short on 2026-12-24 ONLY
-Why: 11 Shorts in a row stop at ~1.0-1.3k whatever we change; the data says YouTube tests us on kids/families (TV+tablet, parents' accounts), most likely because of the bright Roblox-style look. This one Short tests a darker, less kid-looking horror look. Same pipeline otherwise: owner's voice, white Fredoka captions, all 7 FIRST 2 SECONDS rules, teen/young-adult story, normal title with #shorts, no "roblox".
-Look (do all of it; keep it in this episode's scene.js/audio.py and an optional per-episode post filter, do NOT change engine/kit.js defaults used by other episodes):
-- Night or dim interior only. kit.setup with exposure ~0.55-0.7; hemisphere light dim and cold (blue-grey, intensity ~0.25-0.4); fog near and dark (blue-black, roughly 8-60 units).
-- One or two motivated hard light sources (flashlight, phone screen, TV glow, streetlight, fridge light), with strong shadows; most of the frame in shadow.
-- Muted, desaturated palette for sets and clothes (greys, dark navy, brown, dull red); no bright toy colors, no green lawns in daylight, no pastel.
-- The creepy figure is mostly silhouette: dark body, only eyes/grin catching light.
-- Post filter at encode (this episode only): slight desaturation (about 0.7), vignette, light film grain, slightly crushed blacks. E.g. ffmpeg eq=saturation=0.7:contrast=1.08,vignette=PI/4.5,noise=alls=8:allf=t.
-- Frame 1 must still be readable at phone size: face and threat lit, not murky. Check at phone size.
-Log it in LEARNINGS.md as the DARK STYLE TEST with a contact sheet description, so its swipe-away, stayed %, Device and Age cards can be compared with ep09/ep10. Delete this note after use.
-Added after studying a 2.5M-sub Roblox-story Shorts channel the owner sent (inspiration for production quality only; never copy its characters or stories): make it look RICH and CINEMATIC, not dim and empty. Add atmosphere/VFX: rain or snow particles, fog layers, glowing eyes/lamps (bloom-like glow, e.g. additive sprites), a strong color grade (deep blue/purple night with one warm or red accent). Give the main characters more detailed avatars than usual (hair with layers, a jacket/hoodie, an accessory) and the creature a striking silhouette. Dramatic low/high camera angles.
+### FROM 2026-12-24: ONE SHORT A DAY AT 1:30 PM CENTRAL, NEW LOOK (owner)
+The dark-style test is cancelled: the owner approved the new cinematic look (trial01) instead. From 2026-12-24 there is ONE Short a day, uploaded automatically at 1:30 PM Central, built with engine/cine.js like trial01, 45-60 s, reference-style title/description (PIPELINE.md "NEW LOOK APPROVED", "TITLES + DESCRIPTION", "LENGTH"). The 7 PM owner-upload task is off.
 
 - The owner rejected the "thoughts show above your head" idea (2026-12-20): don't use it. They want SCARY or SAD episodes. Remove each entry after use.
 - The owner also rejected the sad dog idea ("too sad"): don't use it.
