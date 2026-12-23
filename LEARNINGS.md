@@ -182,3 +182,6 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 
 ## 2026-12-22 ep09 at 110 min (cut ~10s version)
 - 1,201 views, 486 engaged, +3 subs, 63.1% stayed, avg 0:13 (~130%), 6 comments + 1 share (both channel bests), likes went 19 -> 14 -> 12 (un-likes or YouTube removing invalid likes). Flat at ~1.2k like the rest.
+
+## 2026-12-22 ep09 Device card (first "aim older" packaging, no roblox)
+- Mobile 45.6% (ep05 37.1), TV 26.7% (38.9), tablet 24.9% (19.8), computer 2.6%. TV+tablet 51.6% vs 58.7%: small shift toward phones, one sample only. Age still "nothing to show". Story itself was kid-centric (little sister): next tests should also use teen/adult characters and settings.
