@@ -16,6 +16,13 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-24 ~7:30 AM Central (ep12 run, first 1:30 PM new-look slot)
+- Windsor, last 28 days: ep01 1,213 views; ep02 1,293; ep03 1,322 (+2 subs); ep04 1,274 (108.7% viewed); ep06 1,087 (83%, 21 likes, +6);
+  ep07 1,084 (90%, 19 likes, +3); ep05 still 18 (lag), ep08-ep10 not reported. 0 shares.
+- New curves. ep06 falls 0.70 -> 0.43 between 84% and 90% of the video, then ends at 0.36. ep07 falls 0.77 -> 0.67 at 76-79%, around
+  its "it's gone" beat + follow card, then holds at 0.62 to the end (relative retention 0.86). So people leave when the threat seems over.
+- Comments (7 d): no new viewer comments; all earlier ones already have replies.
+- Applied to ep12: no "it's over" beat, short follow line mid-chase, no end card, biggest reveal in the last seconds, looping last line.
 ### 2026-12-23 ~11:45 AM Central (ep11 run, 7 PM manual slot)
 - Windsor per-video rows are the same cached numbers as the 7:25 AM run (~4 h old); ep05 still 12 (lag), ep06-ep10 not reported.
   No retention curves yet for ep05 or ep06.
