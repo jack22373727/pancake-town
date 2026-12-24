@@ -153,7 +153,7 @@ the owner's notification has everything. The 12 PM run never picks up MANUAL UPL
    spoken word count. Then build the shot list around those times (a cut roughly every second).
 6. **SFX/mix:** edit `episodes/epNN/audio.py` SFX section for the new events (keep the song + ducking block,
    adjust the song fade-out to the end card time).
-7. **Build:** `bash tools/make_video.sh epNN 4` (~15-20 min) → `videos/epNN.mp4`. Check duration and a contact
+7. **Build:** `bash tools/make_video.sh epNN 4` (~20 min for 47 s in the new look; it runs 4 separate browsers, since one browser draws serially) → `videos/epNN.mp4`. Check duration and a contact
    sheet of the final video before uploading.
 8. **Commit & push** episode folder + `videos/epNN.mp4` to `main` (public raw URL is the upload source):
    `https://raw.githubusercontent.com/jack22373727/pancake-town/main/videos/epNN.mp4` (check it returns 200).
@@ -230,7 +230,7 @@ Two Shorts studied frame by frame ("Hold Your Breath": 103K likes, 1,170 comment
 - Ending loops / twist that makes people comment ("WHAT DID THAT OLD LADY EVEN DO????" was the top comment).
 
 ## LENGTH (owner, 2026-12-23): 60 SECONDS OR UNDER
-The owner chose longer stories than our old ~20 s, but NOT the reference channel's 2:30. Every Short is at most 60 s final (after the 1.3x speed-up): aim for 45-60 s. That is ~120-160 spoken words, ~700-900 characters = usually 2 recording parts of <=500 characters. Use the extra time for a fuller arc (setup with the visible world rule, a mystery, a turn, a reveal, a twist that loops), not for slower pacing: still a cut every ~1.5-3 s and no pauses. (Staying under 60 s also avoids YouTube blocking longer Shorts that get a music copyright claim.)
+The owner chose longer stories than our old ~20 s, but NOT the reference channel's 2:30. Every Short is at most 60 s final (after the 1.3x speed-up): aim for 45-60 s. The owner's takes run fast (measured on ep12: 226 words / 1,149 characters = 47 s final), so that is ~220-280 words, ~1,150-1,400 characters = 3 recording parts of <=500 characters. Use the extra time for a fuller arc (setup with the visible world rule, a mystery, a turn, a reveal, a twist that loops), not for slower pacing: still a cut every ~1.5-3 s and no pauses. (Staying under 60 s also avoids YouTube blocking longer Shorts that get a music copyright claim.)
 
 ## NEW LOOK APPROVED (owner, 2026-12-23): every Short uses engine/cine.js
 The owner watched trial01 (videos/trial01.mp4, episodes/trial01/scene.js) and said it looks good. From now on every Short is built like trial01: C.setup (focus blur, bloom, warm grade, vignette, grain), knitted clothes (C.knitSweater), detailed hair (C.spikyHair / C.longHair or richer kit hair), C.FACES expressive faces, dust motes / light beams / glows, a world rule that is VISIBLE on screen most of the time, colored captions for a character's spoken lines (narrator stays white), a red "danger" grade for the scary climax. Use trial01's helpers (CU close-ups at ~6 units, camera kept in front of walls, hide list for shadow/rule shots). Known weak spots to improve: make key story moments unmistakable, keep red scenes from looking washed out, more character movement/gestures, nicer long hair. Length: 45-60 s final.

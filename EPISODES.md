@@ -14,6 +14,8 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep08 | 2026-12-22 12:00 (auto, uploaded 2026-12-22 06:52 Pacific; owner's voice) | every class has one extra kid, never let him know you spotted him; Theo turns around, the kid answers to his name and takes his seat, now Theo is the extra kid | trKTdNOeINw |
 | ep09 | 2026-12-22 19:00 (MANUAL UPLOAD by owner; owner's voice) | everything a little kid draws comes alive at midnight; Eli erases the scribble man his sister drew, but it draws itself back, behind him | UuRGm0XxRPA (owner) |
 | ep10 | 2026-12-23 12:00 (auto, uploaded 2026-12-23 07:59 Pacific; owner's voice) | if the seatbelt light turns on for an empty seat, buckle it and never look back; Tess buckles one passenger, but two got in her car, and the other one buckles HER | KHMBI5mhYP8 |
+| ep11 | NOT BUILT (script only, 2026-12-23) | if your location moves without you, never let it reach you; the dot is right on top of Reese, on the ceiling | - |
+| ep12 | 2026-12-24 13:30 (auto, uploaded 2026-12-24 07:09 Pacific; owner's voice; first new-look Short) | snow never lands on the DEAD; a dry smiling man follows Cole home on Christmas Eve, but Cole is dry too and leaves no footprints | BifKa9e2O9A |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -191,6 +193,23 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
   line 1, which is also the text on the phone).
 - New sets/props: full car (interior, dashboard, working rear-view mirror), scrolling night street, NIGHT SLICE pizza place,
   security-camera footage, phone chat, seatbelts that move. New faces (scene-local): pale (the passengers), side, down, phew.
+
+## ep12 — "Dry Snow ❄️"
+- Scheduled: **2026-12-24 13:30 Central** (private → public at publish_at; not made for kids; category 1)
+- YouTube: https://www.youtube.com/watch?v=BifKa9e2O9A (id BifKa9e2O9A) · 46.9 s, 1080x1920
+- First Short in the approved cinematic look (engine/cine.js), first 45-60 s one, first with the 1-3 word title + hashtag description.
+- Voice: the owner's own recording (3 parts, in episodes/ep12/voice/parts/), joined into take.mp3; word times from ElevenLabs
+  Scribe (flow "Pancake Town ep12 transcribe"); cut with SP=0.92. 226 words = 47 s, so 45-60 s needs about 220-280 words (3 parts).
+- Pinned-comment text for the owner: "when did you figure out Cole was dry too? ❄️😨"
+- Story (scary + sad, cold open): "The snow isn't touching HIM." In this town snow never lands on the dead, so if somebody is dry, you
+  don't talk, don't wave, keep walking. Christmas Eve: Cole's bike hit ice by the bridge, so he walks home. A dry smiling man in a
+  black coat is under every streetlight, closer each time. A lady walks past Cole, the diner ignores him, and the man knows his
+  name. At home Mom is crying and looks straight through him. "I'm here to walk you home." He looks back: no footprints, not even
+  his. His sleeves are dry. A little girl points at him and whispers... (loops into line 1; last shot = frame-1 framing + Cole).
+- Fair clue: Cole never has snow on him and never leaves footprints, while other townspeople do.
+- New sets/props: snowy street with streetlights, houses with string lights, June's Diner, graveyard with bare graves, bridge with
+  bent bike and patrol car, Mom's window. Snowfall that slides around the dead, snow on people, footprints. Night snow needs LOW light
+  levels or the bloom blows it out white.
 
 ## Problems
 
