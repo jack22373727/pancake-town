@@ -27,11 +27,14 @@ if (mode === 'stills') {
   for (const t of a.split(',').map(Number)) { await p0.evaluate(t => window.renderAt(t), t); await p0.screenshot({ path: `${W}/still_${t}.jpg`, type: 'jpeg', quality: 85 }); }
 } else {
   const DUR = await p0.evaluate(() => window.DUR); await p0.close();
-  const FPS = 30, N = Math.round(DUR * FPS); const workers = +a || 4;
+  // SHARD=i/n (env): render only every n-th frame, in its own browser. One browser draws serially on the CPU, so n processes are ~n times faster.
+  const [si, sn] = (process.env.SHARD || '0/1').split('/').map(Number);
+  const FPS = 30, N = Math.round(DUR * FPS); const workers = process.env.SHARD ? 1 : +a || 4;
   const t0 = Date.now(); let done = 0;
   await Promise.all([...Array(workers)].map(async (_, w) => {
     const p = await page();
-    for (let i = w; i < N; i += workers) {
+    for (let i = w + si; i < N; i += workers * sn) {
+      if (process.env.SHARD && fs.existsSync(`${W}/frames/f${String(i).padStart(5, '0')}.jpg`)) { done++; continue; } // resume
       await p.evaluate(t => window.renderAt(t), i / FPS);
       await p.screenshot({ path: `${W}/frames/f${String(i).padStart(5, '0')}.jpg`, type: 'jpeg', quality: 92 });
       if (++done % 100 === 0) console.log(done + '/' + N, ((Date.now() - t0) / done).toFixed(0) + 'ms/frame');

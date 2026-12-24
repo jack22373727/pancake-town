@@ -5,7 +5,9 @@ set -euo pipefail
 EP=$1; WK=${2:-4}; W=work/$EP
 export NODE_PATH="$(npm root -g)"
 [ -d node_modules/three ] || npm ci --silent
-rm -rf "$W/frames"; node engine/render.mjs "$EP" full "$WK"
+rm -rf "$W/frames"
+pids=(); for ((i=0;i<WK;i++)); do SHARD=$i/$WK PORT=$((8765+i)) node engine/render.mjs "$EP" full 1 & pids+=($!); done
+for p in "${pids[@]}"; do wait "$p"; done
 EP=$EP python3 "episodes/$EP/audio.py"
 ffmpeg -nostdin -y -v error -framerate 30 -i "$W/frames/f%05d.jpg" -i "$W/soundtrack.wav" -map 0:v -map 1:a \
   -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest "$W/normal_speed.mp4"
