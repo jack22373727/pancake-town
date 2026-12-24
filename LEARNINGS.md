@@ -230,3 +230,13 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - Difference is production fidelity and spectacle: real in-game Roblox footage with detailed avatars (layered hair, outfits, accessories), creatures (wolves etc.), cinematic environments and VFX (storm at sea, rain, ice, glow), rich blue/purple color grading, dramatic angles. Ours: simple hand-built boxes, flat suburb lighting.
 - Owner's correction: the creator's first video was in July 2026 (the channel account is older), and they use Claude too. So 0 -> 2.5M subs in about 6 months is possible in this niche with AI-made Shorts; the gap is quality/spectacle, not age.
 - Use as inspiration for quality only; never copy its characters, stories or look-for-look.
+
+## 2026-12-24 ep12 Dry Snow (1:30 PM auto, FIRST NEW-LOOK SHORT, 46.9 s, 1-3 word title) at ~4 h (owner's screenshots)
+- 1,108 views, 482 engaged, +2 subs, 52.7% stayed / 47.3% swiped, avg 0:34 of 0:46.9 (~72%), 22 likes (~2.0%), 1 comment. Flat since ~2h15m at ~1.1k.
+- Same ~1.1k first pool. Stayed is BELOW ep10 (59.7%), ep09 (63.1%) and ep07 (68.4%): the new look did not fix the swipe. Many things changed at once
+  (look, length, title, hashtags, slot, Christmas Eve), so no single cause is proven.
+- Good: 0:34 average on a video twice as long as our 20 s ones (~0:18-0:21), so the longer story holds those who stay. Likes are among our best.
+- Devices: mobile 50.2% (best so far; ep05 37.1, ep09 45.6), TV 29.4, tablet 16.3, computer 4.0. Age still "nothing to show".
+- Guess for the swipe: "The snow isn't touching HIM" needs the rule before it is scary, and frame 1 is a dark night shot with a small, busy layout.
+  ep07's line ("It's 3 AM, and my MOM is calling me from downstairs... but she's not home") is scary with no explanation.
+- Next Short: keep look + length + title style, change ONLY the opening: a first line that is scary by itself, a brighter frame 1, one big face/threat.
