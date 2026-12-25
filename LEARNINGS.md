@@ -16,6 +16,15 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-25 7:25 AM Central (ep13 run, 1:30 PM slot)
+- Windsor, last 28 days: ep01 1,215 views; ep02 1,301; ep03 1,329 (+2 subs); ep04 1,285 (108.8% viewed); ep05 1,243 (90%, +1);
+  ep06 1,142 (83%, 23 likes, +6); ep07 1,230 (90%, +3); ep08 1,158 (89%, 20 likes, 0 subs); ep09 1,179 (115%, 2 shares, +3). ep10 and ep12 not reported yet.
+- Sprint total in these rows: about 11,100 views and 17 subs gained in a week, far from 500 subs + 3M views. Still needs a breakout.
+- New curves. ep08 falls 0.82 -> 0.66 at 62-68% of the video, right around its "Follow and count your class tomorrow" line, which came just after
+  the empty-chair release; then it holds at ~0.6 to the end. Same pattern as ep07. ep09 (the cut ~10 s version) holds above 0.88 to the end.
+- Comments (7 d): no new viewer comments.
+- Applied to ep13: same look, length and title style as ep12; the opening is the deliberate change (a first line that is scary by itself, bright
+  warm frame 1, one big face + threat). Short follow line while tension is rising, not after a release.
 ### 2026-12-24 ~7:30 AM Central (ep12 run, first 1:30 PM new-look slot)
 - Windsor, last 28 days: ep01 1,213 views; ep02 1,293; ep03 1,322 (+2 subs); ep04 1,274 (108.7% viewed); ep06 1,087 (83%, 21 likes, +6);
   ep07 1,084 (90%, 19 likes, +3); ep05 still 18 (lag), ep08-ep10 not reported. 0 shares.
