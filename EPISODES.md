@@ -16,7 +16,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep10 | 2026-12-23 12:00 (auto, uploaded 2026-12-23 07:59 Pacific; owner's voice) | if the seatbelt light turns on for an empty seat, buckle it and never look back; Tess buckles one passenger, but two got in her car, and the other one buckles HER | KHMBI5mhYP8 |
 | ep11 | NOT BUILT (script only, 2026-12-23) | if your location moves without you, never let it reach you; the dot is right on top of Reese, on the ceiling | - |
 | ep12 | 2026-12-24 13:30 (auto, uploaded 2026-12-24 07:09 Pacific; owner's voice; first new-look Short) | snow never lands on the DEAD; a dry smiling man follows Cole home on Christmas Eve, but Cole is dry too and leaves no footprints | BifKa9e2O9A |
-| ep13 | NOT BUILT YET (script sent 2026-12-25, waiting for the owner's voice; planned 2026-12-25 13:30) | every front door has one light per person inside; Nora's empty house shows TWO, but the thing came home on her back | - |
+| ep13 | NOT BUILT YET (script sent 2026-12-25, no voice files reached the repo, so no Short that day; same script sent again 2026-12-26, waiting for the owner's voice; planned 2026-12-26 13:30) | every front door has one light per person inside; Nora's empty house shows TWO, but the thing came home on her back | - |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)

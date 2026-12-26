@@ -16,6 +16,14 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-26 7:25 AM Central (ep13 second try, 1:30 PM slot)
+- No Short went out on 2026-12-25: no voice files for ep13 reached the repo. ep13 is still unposted, so today reuses its script unchanged.
+- Windsor, last 28 days: every Short from ep01 to ep10 sits at 1,216-1,333 views. New: ep10 1,261 (89.5% viewed, 8 likes, +1 sub).
+  ep06 is up to +7 subs and 24 likes; ep09 is still the best on % viewed (115%). ep12 is not reported yet.
+- Sprint total in these rows: about 12,700 views and 19 subs gained. Still needs a breakout.
+- New curve, ep10: slides from 1.0 to 0.87 between 32% and 40% of the video, then flattens: 0.70 at 80%, 0.67 at the end. No cliff near the ending.
+- Comments (7 d): no new viewer comments.
+- Applied to ep13: nothing in the script changed (it already has the follow line while tension rises, no "it's over" beat, and a looping last line).
 ### 2026-12-25 7:25 AM Central (ep13 run, 1:30 PM slot)
 - Windsor, last 28 days: ep01 1,215 views; ep02 1,301; ep03 1,329 (+2 subs); ep04 1,285 (108.8% viewed); ep05 1,243 (90%, +1);
   ep06 1,142 (83%, 23 likes, +6); ep07 1,230 (90%, +3); ep08 1,158 (89%, 20 likes, 0 subs); ep09 1,179 (115%, 2 shares, +3). ep10 and ep12 not reported yet.

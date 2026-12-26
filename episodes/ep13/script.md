@@ -1,6 +1,6 @@
-# ep13 script (1:30 PM Central auto slot, 2026-12-25): owner records the voice
+# ep13 script (1:30 PM Central auto slot, 2026-12-26; moved from 2026-12-25): owner records the voice
 
-STATUS: waiting for the owner's 3 audio files. Nothing built yet.
+STATUS: waiting for the owner's 3 audio files (asked again 2026-12-26). Nothing built yet.
 Premise (scary): In this town, every front door has one light above it for every person inside, and the lights are never wrong.
 Hero: Nora, 18 (new look: short dark bob, mustard knit sweater, movie-theater name tag, big backpack). Neighbor: Mrs. Bell.
 Threat: a thin pale thing with long fingers and a wide grin, clinging to her back.
