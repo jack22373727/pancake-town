@@ -257,3 +257,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - Guess for the swipe: "The snow isn't touching HIM" needs the rule before it is scary, and frame 1 is a dark night shot with a small, busy layout.
   ep07's line ("It's 3 AM, and my MOM is calling me from downstairs... but she's not home") is scary with no explanation.
 - Next Short: keep look + length + title style, change ONLY the opening: a first line that is scary by itself, a brighter frame 1, one big face/threat.
+
+## 2026-12-26 ep13 Two Lights (1:30 PM auto, 51.0 s): what is being tested
+- Same look, slot, length and title style as ep12. The deliberate change is the OPENING: bright warm frame 1, big scared face plus grinning threat, "You didn't come in ALONE." needs no rule first.
+- Compare stayed-to-watch with ep12 (52.7%). Owner recordings ran 77.8 s raw; pauses trimmed and SP=0.92 gave 51 s.
