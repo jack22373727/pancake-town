@@ -261,3 +261,8 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ## 2026-12-26 ep13 Two Lights (1:30 PM auto, 51.0 s): what is being tested
 - Same look, slot, length and title style as ep12. The deliberate change is the OPENING: bright warm frame 1, big scared face plus grinning threat, "You didn't come in ALONE." needs no rule first.
 - Compare stayed-to-watch with ep12 (52.7%). Owner recordings ran 77.8 s raw; pauses trimmed and SP=0.92 gave 51 s.
+### ep13 at ~2h08m (owner's screenshots)
+- ~1.3k views ("61% higher than your other Shorts", 512 more than usual), 592 engaged, +4 subs, 57.4% stayed / 42.6% swiped, avg 0:40 of 0:51 (~78%), 7.3 h watch time (4.3 more than usual), 18 likes (~1.4%).
+- Devices (watch time): mobile 52.0 (highest yet), tablet 21.4, TV 21.2 (ep12 29.4), computer 5.0. No age data. Views flat since ~1h25m, so the ~1.1-1.3k first pool still caps it.
+- Versus ep12: stayed 52.7 -> 57.4, watched ~72% -> ~78%, subs +2 -> +4. Likes rate is lower (2.0% -> 1.4%). Consistent with the scary-by-itself opening helping, but one sample; still below ep07 (68.4%) and ep09 (63.1%), which were ~20 s or shorter.
+- Next: keep the length, look and story strength; keep attacking the first 2 s. ep13's cut at 1.1 s goes from the threat to a calm wide street: try staying with the threat longer and giving the rule over tense shots.
