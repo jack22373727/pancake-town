@@ -17,7 +17,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep11 | NOT BUILT (script only, 2026-12-23) | if your location moves without you, never let it reach you; the dot is right on top of Reese, on the ceiling | - |
 | ep12 | 2026-12-24 13:30 (auto, uploaded 2026-12-24 07:09 Pacific; owner's voice; first new-look Short) | snow never lands on the DEAD; a dry smiling man follows Cole home on Christmas Eve, but Cole is dry too and leaves no footprints | BifKa9e2O9A |
 | ep13 | 2026-12-26 13:30 (auto, uploaded 2026-12-26 09:31 Pacific; owner's voice; 51.0 s, new look; title Two Lights) | every front door has one light per person inside; Nora's empty house shows TWO, but the thing came home on her back | qr78bvG0pnY |
-| ep14 | NOT BUILT YET (planned 2026-12-27 13:30; waiting for the owner's voice, script in episodes/ep14/script.md) | if a red balloon ties itself to your wrist you're gone by sunrise; the balloons are the people already taken, trying to warn you | - |
+| ep14 | 2026-12-27 13:30 (auto, uploaded 2026-12-27 08:26 Pacific; owner's voice; 56.4 s, new look; title Red Balloon) | if a red balloon ties itself to your wrist you're gone by sunrise; the balloons ARE the people the Balloon Man took, warning the next one; Dax pops his brother and becomes the replacement | aL_oQBk9G0s |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -212,6 +212,21 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 - New sets/props: snowy street with streetlights, houses with string lights, June's Diner, graveyard with bare graves, bridge with
   bent bike and patrol car, Mom's window. Snowfall that slides around the dead, snow on people, footprints. Night snow needs LOW light
   levels or the bloom blows it out white.
+
+## ep14 — "Red Balloon 🎈"
+- Scheduled: **2026-12-27 13:30 Central** (private → public at publish_at; not made for kids; category 1)
+- YouTube: https://www.youtube.com/watch?v=aL_oQBk9G0s (id aL_oQBk9G0s) · 56.4 s, 1080x1920
+- Voice: the owner's own recording (3 parts, in episodes/ep14/voice/parts/), joined into take.mp3; word times from ElevenLabs
+  Scribe (flow "Pancake Town ep14 transcribe"); cut with SP=1.06 (263 words).
+- Pinned-comment text for the owner: "look at the balloon's glasses in the first second... when did you realize who it was? 🎈😨"
+- Story (scary + sad, cold open): "The balloon just BLINKED." In this town, if a red balloon ties itself to your wrist, you're gone by sunrise.
+  Last week it took Dax's brother Leo; tonight it picked his best friend Ivy. The string grows back when he cuts it, and the balloon
+  has a face. The Balloon Man (ten feet tall, his head is a balloon) drags Ivy to the window. Dax pops the balloon while it shakes its
+  head no, and it says his name in Leo's voice. All the balloons have faces: they were warnings. Now the Balloon Man is one short, and
+  Dax floats, turns red, and wakes up tied to Ivy's wrist. All he can do is blink... (loops into line 1).
+- Hidden clue: the balloon in the very first shot wears Dax's round glasses. The one on Ivy's wrist mid-story has Leo's freckles.
+- New sets/props: Ivy's bedroom with a window that flies open, dusk/dawn streets, MISSING board, glossy balloons with painted faces
+  that blink, strings that wind and regrow, the Balloon Man (stretchy arms, `poseMan`), a bunch of 26 balloons (`fan`), scissors, pin.
 
 ## Problems
 

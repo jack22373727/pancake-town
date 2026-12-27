@@ -1,6 +1,6 @@
 # ep14 script (1:30 PM Central auto slot, 2026-12-27): owner records the voice
 
-STATUS: WAITING FOR OWNER'S VOICE (asked 2026-12-27 morning, deadline 12:30 PM Central).
+STATUS: DONE, uploaded 2026-12-27 (aL_oQBk9G0s), live 1:30 PM Central.
 Premise (scary + sad): In this town, if a red balloon ties itself to your wrist, you're gone by sunrise.
 Hero: Dax, 17 (new look: messy copper hair, teal knit sweater with a white chest stripe, small round glasses). Friend: Ivy, 17 (two black space buns, lavender knit cardigan). Brother: Leo (photo on the wall, same copper hair).
 Threat: the Balloon Man, ten feet tall, striped suit, long white gloves, shiny balloon head with a painted smile, a fistful of strings.
@@ -35,4 +35,4 @@ Ivy drops. The Balloon Man stops. And he starts LAUGHING. Because that balloon d
   Music: "Fallen Down" – Toby Fox
   ```
 - Tags: roblox, roblox story, shorts, scary, entertainment
-- Pinned comment: would you have popped it? 🎈😨
+- Pinned comment: look at the balloon's glasses in the first second... when did you realize who it was? 🎈😨
