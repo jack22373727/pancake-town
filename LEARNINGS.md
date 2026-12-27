@@ -16,6 +16,14 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-27 7:25 AM Central (ep14 run, 1:30 PM slot)
+- Windsor, last 28 days: ep01-ep10 sit at 1,216-1,335 views. First ep12 row: 1,109 views, 485 engaged, 74.5% viewed (39 s average), 22 likes, +2 subs.
+  ep13 is not reported yet. Sprint total in these rows: about 13,900 views and 21 subs gained. Still needs a breakout.
+- New curve, ep12: falls 1.56 -> 0.77 in the first third (0-15 s), 0.63 at half, then almost flat: 0.57 at 70%, 0.55 at the end.
+  Relative retention goes from 0.41 at 40% to 0.86 at the end. So the second half and ending hold very well; the setup is where people leave.
+- Comments (7 d): no new viewer comments, all earlier ones answered.
+- Applied to ep14: first line that is weird by itself ("The balloon just BLINKED"), bright frame 1, the threat on screen in every shot of the first
+  third, no scene-setting lines (job, weather, walking home), short follow line while tension rises, and a last line that runs into line 1.
 ### 2026-12-26 7:25 AM Central (ep13 second try, 1:30 PM slot)
 - No Short went out on 2026-12-25: no voice files for ep13 reached the repo. ep13 is still unposted, so today reuses its script unchanged.
 - Windsor, last 28 days: every Short from ep01 to ep10 sits at 1,216-1,333 views. New: ep10 1,261 (89.5% viewed, 8 likes, +1 sub).

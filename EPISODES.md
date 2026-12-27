@@ -17,6 +17,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep11 | NOT BUILT (script only, 2026-12-23) | if your location moves without you, never let it reach you; the dot is right on top of Reese, on the ceiling | - |
 | ep12 | 2026-12-24 13:30 (auto, uploaded 2026-12-24 07:09 Pacific; owner's voice; first new-look Short) | snow never lands on the DEAD; a dry smiling man follows Cole home on Christmas Eve, but Cole is dry too and leaves no footprints | BifKa9e2O9A |
 | ep13 | 2026-12-26 13:30 (auto, uploaded 2026-12-26 09:31 Pacific; owner's voice; 51.0 s, new look; title Two Lights) | every front door has one light per person inside; Nora's empty house shows TWO, but the thing came home on her back | qr78bvG0pnY |
+| ep14 | NOT BUILT YET (planned 2026-12-27 13:30; waiting for the owner's voice, script in episodes/ep14/script.md) | if a red balloon ties itself to your wrist you're gone by sunrise; the balloons are the people already taken, trying to warn you | - |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
