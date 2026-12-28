@@ -16,6 +16,12 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-28 7:25 AM Central (ep15 upload run, 1:30 PM slot)
+- Windsor, last 28 days: ep01-ep12 all sit at 1,216-1,339 views. ep12 is now the most viewed (1,339 views, 590 engaged, 74.7% viewed, 25 likes, +2 subs),
+  only just ahead of ep03 (1,335). ep13 and ep14 are not reported yet, and ep13 has no retention curve yet.
+- Sprint total in these rows: about 14,100 views and 21 subs gained. Still needs a breakout.
+- Comments (7 d): no new viewer comments; the earlier ones already have replies.
+- ep15 was already built, so nothing was changed. Next run: read the ep13 curve, and compare ep15 (39.8 s) with ep13/ep14 on % viewed.
 ### 2026-12-27 7:25 AM Central (ep14 run, 1:30 PM slot)
 - Windsor, last 28 days: ep01-ep10 sit at 1,216-1,335 views. First ep12 row: 1,109 views, 485 engaged, 74.5% viewed (39 s average), 22 likes, +2 subs.
   ep13 is not reported yet. Sprint total in these rows: about 13,900 views and 21 subs gained. Still needs a breakout.

@@ -18,7 +18,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep12 | 2026-12-24 13:30 (auto, uploaded 2026-12-24 07:09 Pacific; owner's voice; first new-look Short) | snow never lands on the DEAD; a dry smiling man follows Cole home on Christmas Eve, but Cole is dry too and leaves no footprints | BifKa9e2O9A |
 | ep13 | 2026-12-26 13:30 (auto, uploaded 2026-12-26 09:31 Pacific; owner's voice; 51.0 s, new look; title Two Lights) | every front door has one light per person inside; Nora's empty house shows TWO, but the thing came home on her back | qr78bvG0pnY |
 | ep14 | 2026-12-27 13:30 (auto, uploaded 2026-12-27 08:26 Pacific; owner's voice; 56.4 s, new look; title Red Balloon) | if a red balloon ties itself to your wrist you're gone by sunrise; the balloons ARE the people the Balloon Man took, warning the next one; Dax pops his brother and becomes the replacement | aL_oQBk9G0s |
-| ep15 | **PENDING UPLOAD** for 2026-12-28 13:30 (built 2026-12-27 evening; owner's voice; 39.8 s; title Zipper) | some people are costumes with a zipper on the neck; Wren has one too, and 20 years later her daughter spots it | - |
+| ep15 | 2026-12-28 13:30 (auto, uploaded 2026-12-28 05:22 Pacific; owner's voice; 39.8 s; title Zipper) | some people are costumes with a zipper on the neck; Wren has one too, and 20 years later her daughter spots it | YX15TwKjBNM |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -230,7 +230,8 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
   that blink, strings that wind and regrow, the Balloon Man (stretchy arms, `poseMan`), a bunch of 26 balloons (`fan`), scissors, pin.
 
 ## ep15 — "Zipper 🤐"
-- PENDING UPLOAD for **2026-12-28 13:30 Central** (see NEXT UP). 39.8 s, 1080x1920, not made for kids.
+- Scheduled: **2026-12-28 13:30 Central** (private → public at publish_at; not made for kids; category 1)
+- YouTube: https://www.youtube.com/watch?v=YX15TwKjBNM (id YX15TwKjBNM) · 39.8 s, 1080x1920
 - Voice: the owner's own recording (2 parts, in episodes/ep15/voice/parts/); word times from ElevenLabs Scribe (flow "Pancake Town ep15 transcribe"); SP=1.0 (172 words).
 - Pinned-comment text for the owner: "go check your mom's neck right now 😭🤐"
 - Story (scary, cold open): "My mom has a ZIPPER on the back of her neck." In this town some people aren't people, they're costumes, and you never pull the zipper.
@@ -243,20 +244,6 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 ## Problems
 
 ## NEXT UP
-
-### 2026-12-28: ep15 "Zipper" is BUILT AND CHECKED, just upload it (no new script, no new episode)
-The owner is flying and must not be asked for anything. Pull main, then:
-1. If the ep15 row already has a YouTube id (or get_action_history shows an upload titled "Zipper 🤐"), stop: nothing to do.
-2. youtube_upload_video, account 226073, video_url https://raw.githubusercontent.com/jack22373727/pancake-town/38448b22c0952a5d84845be9a7280b6550f1a7c2/videos/ep15.mp4
-   title `Zipper 🤐`, made_for_kids false, category_id "1", privacy_status "private", publish_at `2026-12-28T13:30:00-06:00` (if it is already past 12:45 PM Central: public right away).
-   tags: roblox, roblox story, shorts, scary, entertainment. Description exactly:
-   ```
-   #shorts #roblox #entertainment #viral #relatable #scary
-
-   Music: "Fallen Down" – Toby Fox
-   ```
-3. Put the id and time in the ep15 row and section, set episodes/ep15/script.md STATUS to DONE, remove this entry, push to main.
-4. Do the usual analytics notes, then send the owner the link and the pinned comment: go check your mom's neck right now 😭🤐
 
 ### FROM 2026-12-24: ONE SHORT A DAY AT 1:30 PM CENTRAL, NEW LOOK (owner)
 The dark-style test is cancelled: the owner approved the new cinematic look (trial01) instead. From 2026-12-24 there is ONE Short a day, uploaded automatically at 1:30 PM Central, built with engine/cine.js like trial01, 45-60 s, reference-style title/description (PIPELINE.md "NEW LOOK APPROVED", "TITLES + DESCRIPTION", "LENGTH"). The 7 PM owner-upload task is off.
