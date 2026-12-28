@@ -279,3 +279,10 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - Same look, slot, title style as ep12/ep13. Changes: the threat or a balloon is in nearly every shot of the first third (ep12 lost half its audience there),
   frame 1 is bright with the creepy face and a scared face, and there is a rewatch clue (the first balloon wears the hero's glasses).
 - Compare stayed-to-watch with ep13 (57.4%) and the 0-15 s part of the curve with ep12. Watch % viewed and comments for signs of rewatching.
+### ep14 at ~7.5h (owner's screenshots, 2026-12-27 9:08 PM Central)
+- 1,056 views (usual range 960-1,200), 549 engaged, +2 subs, 61.8% stayed / 38.2% swiped, avg 0:39 of 0:56.4 (~69%), 6.6 h watch time (1.6 more than usual), 9 likes (~0.85%). Flat since ~2h.
+- Stayed by new-look Short: ep12 52.7 -> ep13 57.4 -> ep14 61.8. Best of the long ones, consistent with the bright, odd-by-itself opening helping; still below ep07 (68.4) and ep05 (70.0), both under 25 s.
+- Weaker: % viewed 69 (ep12 ~72, ep13 ~78) and likes rate 0.85% (ep12 2.0%, ep13 1.4%). Average seconds are about the same as ep13 (0:39 vs 0:40), so the extra length earned nothing. No clear sign of rewatching from the hidden clue.
+- Devices (watch time): TV 38.2, mobile 36.8, tablet 19.7, computer 4.8. TV is up from ep13 (21.2); phones down from 52.0. TV viewers may like/comment less, which could explain part of the likes drop (guess). Age: nothing to show.
+- The ~1.1k first pool still caps it. One sample per Short, so treat all of this as hints.
+- Next: keep this kind of opening (creepy face + scared face, bright, 4-word line). Test a shorter story, ~40-45 s (~190-210 words, 2-3 parts), with fewer steps in the middle. Read the ep14 retention curve once it is 48 h old to see where people leave.
