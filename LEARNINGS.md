@@ -286,3 +286,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - Devices (watch time): TV 38.2, mobile 36.8, tablet 19.7, computer 4.8. TV is up from ep13 (21.2); phones down from 52.0. TV viewers may like/comment less, which could explain part of the likes drop (guess). Age: nothing to show.
 - The ~1.1k first pool still caps it. One sample per Short, so treat all of this as hints.
 - Next: keep this kind of opening (creepy face + scared face, bright, 4-word line). Test a shorter story, ~40-45 s (~190-210 words, 2-3 parts), with fewer steps in the middle. Read the ep14 retention curve once it is 48 h old to see where people leave.
+
+## 2026-12-28 ep15 Zipper (1:30 PM auto, 39.8 s): what is being tested
+- Same look, slot, title style and opening type as ep14 (61.8% stayed). The deliberate change is LENGTH: 39.8 s instead of 56.4 s, with fewer steps in the middle.
+- Compare % viewed (ep14 ~69%, ep13 ~78%) and likes rate (ep14 0.85%, ep13 1.4%, ep12 2.0%).

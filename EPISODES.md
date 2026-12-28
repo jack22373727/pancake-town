@@ -18,7 +18,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep12 | 2026-12-24 13:30 (auto, uploaded 2026-12-24 07:09 Pacific; owner's voice; first new-look Short) | snow never lands on the DEAD; a dry smiling man follows Cole home on Christmas Eve, but Cole is dry too and leaves no footprints | BifKa9e2O9A |
 | ep13 | 2026-12-26 13:30 (auto, uploaded 2026-12-26 09:31 Pacific; owner's voice; 51.0 s, new look; title Two Lights) | every front door has one light per person inside; Nora's empty house shows TWO, but the thing came home on her back | qr78bvG0pnY |
 | ep14 | 2026-12-27 13:30 (auto, uploaded 2026-12-27 08:26 Pacific; owner's voice; 56.4 s, new look; title Red Balloon) | if a red balloon ties itself to your wrist you're gone by sunrise; the balloons ARE the people the Balloon Man took, warning the next one; Dax pops his brother and becomes the replacement | aL_oQBk9G0s |
-| ep15 | NOT BUILT YET (planned 2026-12-28 13:30; waiting for the owner's voice, script in episodes/ep15/script.md) | some people are costumes with a zipper on the neck; Wren has one too, and 20 years later her daughter spots it | - |
+| ep15 | **PENDING UPLOAD** for 2026-12-28 13:30 (built 2026-12-27 evening; owner's voice; 39.8 s; title Zipper) | some people are costumes with a zipper on the neck; Wren has one too, and 20 years later her daughter spots it | - |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -229,17 +229,34 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 - New sets/props: Ivy's bedroom with a window that flies open, dusk/dawn streets, MISSING board, glossy balloons with painted faces
   that blink, strings that wind and regrow, the Balloon Man (stretchy arms, `poseMan`), a bunch of 26 balloons (`fan`), scissors, pin.
 
+## ep15 — "Zipper 🤐"
+- PENDING UPLOAD for **2026-12-28 13:30 Central** (see NEXT UP). 39.8 s, 1080x1920, not made for kids.
+- Voice: the owner's own recording (2 parts, in episodes/ep15/voice/parts/); word times from ElevenLabs Scribe (flow "Pancake Town ep15 transcribe"); SP=1.0 (172 words).
+- Pinned-comment text for the owner: "go check your mom's neck right now 😭🤐"
+- Story (scary, cold open): "My mom has a ZIPPER on the back of her neck." In this town some people aren't people, they're costumes, and you never pull the zipper.
+  Wren texts her dad, who comes home, hugs her, bends down to tie his shoe: zipper. They come upstairs, the lock turns by itself, Mom turns around:
+  "Go ahead, pull it." Inside is another face: "Sweetie, who do you think zipped YOU up?" Wren has one too. Twenty years later she is humming at the
+  stove and her own daughter stares at her neck, thinking... (loops into line 1).
+- Hidden clue: the mom in the first shot has Wren's red sweater and star hair clip.
+- New sets/props: kitchen, front hall, staircase, bedroom with a deadbolt, closet of hanging costumes, a working zipper that opens (`mkZip`), POV arm.
+
 ## Problems
 
 ## NEXT UP
 
-### 2026-12-28: ep15 "Zipper" (script already sent, do NOT write another one)
-The owner has an early flight, so the script went out on the evening of 2026-12-27 in the ep14 session. Pull main, then:
-- ep15 marked PENDING UPLOAD with videos/ep15.mp4 in the repo: upload it for 2026-12-28 13:30 Central (PIPELINE.md step 0), log it, done.
-- ep15 already has a YouTube id: nothing to do.
-- Voice files in episodes/ep15/voice/ but no video: the ep14 session is probably building it. Check for recent ep15 commits first; build it only if that work has clearly stopped.
-- No voice files: ask the owner for the 2 parts in episodes/ep15/script.md (paste them again) and wait.
-Remove this entry once ep15 is live.
+### 2026-12-28: ep15 "Zipper" is BUILT AND CHECKED, just upload it (no new script, no new episode)
+The owner is flying and must not be asked for anything. Pull main, then:
+1. If the ep15 row already has a YouTube id (or get_action_history shows an upload titled "Zipper 🤐"), stop: nothing to do.
+2. youtube_upload_video, account 226073, video_url https://raw.githubusercontent.com/jack22373727/pancake-town/38448b22c0952a5d84845be9a7280b6550f1a7c2/videos/ep15.mp4
+   title `Zipper 🤐`, made_for_kids false, category_id "1", privacy_status "private", publish_at `2026-12-28T13:30:00-06:00` (if it is already past 12:45 PM Central: public right away).
+   tags: roblox, roblox story, shorts, scary, entertainment. Description exactly:
+   ```
+   #shorts #roblox #entertainment #viral #relatable #scary
+
+   Music: "Fallen Down" – Toby Fox
+   ```
+3. Put the id and time in the ep15 row and section, set episodes/ep15/script.md STATUS to DONE, remove this entry, push to main.
+4. Do the usual analytics notes, then send the owner the link and the pinned comment: go check your mom's neck right now 😭🤐
 
 ### FROM 2026-12-24: ONE SHORT A DAY AT 1:30 PM CENTRAL, NEW LOOK (owner)
 The dark-style test is cancelled: the owner approved the new cinematic look (trial01) instead. From 2026-12-24 there is ONE Short a day, uploaded automatically at 1:30 PM Central, built with engine/cine.js like trial01, 45-60 s, reference-style title/description (PIPELINE.md "NEW LOOK APPROVED", "TITLES + DESCRIPTION", "LENGTH"). The 7 PM owner-upload task is off.
