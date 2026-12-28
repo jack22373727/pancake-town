@@ -1,6 +1,6 @@
 # ep15 script (1:30 PM Central auto slot, 2026-12-28): owner records the voice
 
-STATUS: WAITING FOR OWNER'S VOICE. Script sent to the owner in the ep14 session on the evening of 2026-12-27 (early flight on the 28th).
+STATUS: VOICE RECEIVED 2026-12-27 evening, being built in the ep14 session.
 Premise (scary): In this town, some people aren't people, they're costumes. The zipper on the back of the neck gives them away. Never pull it.
 Hero: Wren, 16 (new look: long honey-blonde braid, cherry-red knit sweater, star-shaped hair clip). Mom, Dad. Test: a shorter story (~40-45 s).
 Twist: Wren has a zipper too. Twenty years later she is the mom at the stove, and her daughter is the one thinking "My mom has a ZIPPER."
