@@ -18,6 +18,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep12 | 2026-12-24 13:30 (auto, uploaded 2026-12-24 07:09 Pacific; owner's voice; first new-look Short) | snow never lands on the DEAD; a dry smiling man follows Cole home on Christmas Eve, but Cole is dry too and leaves no footprints | BifKa9e2O9A |
 | ep13 | 2026-12-26 13:30 (auto, uploaded 2026-12-26 09:31 Pacific; owner's voice; 51.0 s, new look; title Two Lights) | every front door has one light per person inside; Nora's empty house shows TWO, but the thing came home on her back | qr78bvG0pnY |
 | ep14 | 2026-12-27 13:30 (auto, uploaded 2026-12-27 08:26 Pacific; owner's voice; 56.4 s, new look; title Red Balloon) | if a red balloon ties itself to your wrist you're gone by sunrise; the balloons ARE the people the Balloon Man took, warning the next one; Dax pops his brother and becomes the replacement | aL_oQBk9G0s |
+| ep15 | NOT BUILT YET (planned 2026-12-28 13:30; waiting for the owner's voice, script in episodes/ep15/script.md) | some people are costumes with a zipper on the neck; Wren has one too, and 20 years later her daughter spots it | - |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -231,6 +232,14 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 ## Problems
 
 ## NEXT UP
+
+### 2026-12-28: ep15 "Zipper" (script already sent, do NOT write another one)
+The owner has an early flight, so the script went out on the evening of 2026-12-27 in the ep14 session. Pull main, then:
+- ep15 marked PENDING UPLOAD with videos/ep15.mp4 in the repo: upload it for 2026-12-28 13:30 Central (PIPELINE.md step 0), log it, done.
+- ep15 already has a YouTube id: nothing to do.
+- Voice files in episodes/ep15/voice/ but no video: the ep14 session is probably building it. Check for recent ep15 commits first; build it only if that work has clearly stopped.
+- No voice files: ask the owner for the 2 parts in episodes/ep15/script.md (paste them again) and wait.
+Remove this entry once ep15 is live.
 
 ### FROM 2026-12-24: ONE SHORT A DAY AT 1:30 PM CENTRAL, NEW LOOK (owner)
 The dark-style test is cancelled: the owner approved the new cinematic look (trial01) instead. From 2026-12-24 there is ONE Short a day, uploaded automatically at 1:30 PM Central, built with engine/cine.js like trial01, 45-60 s, reference-style title/description (PIPELINE.md "NEW LOOK APPROVED", "TITLES + DESCRIPTION", "LENGTH"). The 7 PM owner-upload task is off.
