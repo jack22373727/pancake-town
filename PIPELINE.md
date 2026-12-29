@@ -238,3 +238,28 @@ The owner watched trial01 (videos/trial01.mp4, episodes/trial01/scene.js) and sa
 ## TITLES + DESCRIPTION (owner asked to follow the reference channel, 2026-12-23)
 The 834K-view reference Shorts use: a 1-3 word mysterious title + one emoji ("Rolling 🌪️", "Hold Your Breath 🫁", "Bad Karma 🪲"), and a description that is ONLY hashtags: "#shorts #roblox #entertainment #viral #relatable". Their Shorts are linked to the game "Roblox" and auto-dubbed.
 Do the same: title = 1-3 words + 1 emoji that names the world rule or the twist (e.g. "Shadow Check 👤"), description = "#shorts #roblox #entertainment #viral #relatable #scary" plus the music credit line (Music: "Fallen Down" – Toby Fox). Tags: roblox, roblox story, shorts, scary, entertainment. This REPLACES the "aim older" no-roblox packaging test (that test showed no clear benefit). Keep "not made for kids".
+
+## THE CHECKLIST: EVERY SHORT MUST PASS ALL OF THIS (owner, 2026-12-28)
+Owner's words: "just put every thing you know about a good short and a viral short and put that into every video". Where older sections differ (e.g. 45-60 s), this one wins. [P] = backed by our own numbers, [G] = good practice or a guess we are testing. Nothing here guarantees views.
+SCRIPT
+1. [P] First line: 6 words or fewer, creepy with NO explanation needed ("My mom has a ZIPPER" 70.5% stayed vs "The snow isn't touching HIM" 52.7%). The town rule comes after.
+2. [P] About 40 s final: 180-210 words, 2 parts of <=500 characters. Never over 60 s.
+3. [P] The threat is in nearly every shot of the first third. No calm street shot, no setup before the scare.
+4. [G] One rule a 10-year-old gets in one sentence, visible on screen most of the time.
+5. [G] Something new (danger, clue or turn) every 3-5 s. Cut any line that doesn't change the situation. No pauses.
+6. [G] A real CHOICE viewers can argue about, with two answers that both make sense, asked before the hero chooses.
+7. [G] A fair hidden clue on screen from frame 1, never spoken. The pinned comment hints at it.
+8. [G] A twist that changes the meaning of what came before, in the last quarter.
+9. [G] The last line runs straight into the first line. No end card, no goodbye.
+10. [G] Relatable fear (home, family, phone, bed, school), teen hero, no gore, always a new story. No Part 2s.
+11. [G] One short "Follow, and ..." line in the middle that is part of the story, never at the end.
+PICTURE AND SOUND
+12. The 7 FIRST 2 SECONDS rules above.
+13. New look (cine.js), faces big, bright enough for a phone, a cut every 1.5-3 s, the camera always moving.
+14. White one-word captions with black outline; characters' lines colored. Nothing important under the captions or in the bottom/right button area.
+15. Owner's voice clear and fast, song about 9-10 dB under it, a sound effect on every scare.
+PACKAGING
+16. Title 1-3 words + 1 emoji, hashtag description + music credit, 1:30 PM Central, not made for kids, pinned comment that asks a question.
+AFTER
+17. Log stayed %, % viewed, likes, comments and subs in LEARNINGS.md. Change ONE main thing per Short so we learn what worked.
+Before sending a script or uploading, go through 1-16 one by one; if one fails, fix it first.
