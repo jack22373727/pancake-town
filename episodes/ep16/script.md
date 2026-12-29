@@ -1,6 +1,6 @@
 # ep16 script (1:30 PM Central auto slot, 2026-12-29): owner records the voice
 
-STATUS: BUILT 2026-12-28 evening (39.5 s, SP=1.08), PENDING UPLOAD for 2026-12-29 1:30 PM Central (see EPISODES.md NEXT UP).
+STATUS: DONE. Uploaded as neZcGops1sk, scheduled public 2026-12-29 1:30 PM Central.
 Premise (scary): In this town, sometimes a person comes home twice. One is real, one is not, and you can only let ONE in.
 Hero: Jace, 17 (new look). Sister: Lila, 16 (new look, one bright hair clip). Mom arrives by car at the end.
 Choice: left or right? Both sound real, and the left one "proves" it.

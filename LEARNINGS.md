@@ -16,6 +16,15 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-29 7:25 AM Central (ep16 upload run, 1:30 PM slot)
+- Live counts: ep15 1,319 views, 21 likes, 3 comments; ep14 1,063 (lowest so far), 10 likes, 0 comments; ep13 1,344. Every Short still stops at about 1.1-1.35k.
+- Channel: 37 subs, 17,694 views, against the sprint's lower tier of 500 subs + 3M views. Still needs a breakout.
+- New curve, ep13 (79.3% viewed): 1.63 at the start, 1.0 at 15%, 0.84 at 33%, then a slide from 0.80 to 0.70 between 45% and 57%, then almost flat to 0.63.
+  That slide covers "Follow, and go count YOUR lights", dropping the backpack, and "Kitchen, nobody. Closet, nobody. Under the bed, NOBODY."
+  Likely cause (one video): the follow line plus a search where nothing happens. It holds from "STILL two. The floor creaks" on.
+- For the next script: never put a search or empty-room list right after the follow line; the beat after it should be a new scare or clue.
+- Comments (7 d): ep15 got two viewer comments; one already had a reply, answered the other.
+- ep16 was already built, so nothing in it was changed. ep14 is past 48 h only after today's slot: read its curve next run.
 ### 2026-12-28 7:25 AM Central (ep15 upload run, 1:30 PM slot)
 - Windsor, last 28 days: ep01-ep12 all sit at 1,216-1,339 views. ep12 is now the most viewed (1,339 views, 590 engaged, 74.7% viewed, 25 likes, +2 subs),
   only just ahead of ep03 (1,335). ep13 and ep14 are not reported yet, and ep13 has no retention curve yet.
