@@ -9,7 +9,7 @@ Loop: Mom sees one Lila outside and one in the window, and whispers "There's TWO
 Hidden clue: a family photo by the door shows Lila's hair clip on ONE side. The fake's clip is on the opposite side, from frame 1. Never mentioned by the voice.
 
 ## Part 1
-There's TWO of her. Both on my porch. Both CRYING. In this town, sometimes a person comes home twice. One's real. One's NOT. And you can only let ONE in. My sister Lila looks at me, and says, Jace, please, it's me. The other Lila says, no, it's ME. Same hair. Same sweater. Same VOICE. The clock says eleven fifty-nine. At midnight, the door opens by ITSELF. Left or right? Follow, and pick one. NOW.
+There's TWO of her. Both on my porch. Both CRYING. In this town, sometimes a person comes home twice. One's real. One's NOT. And you can only let ONE in. Pick wrong, and the real one's gone FOREVER. My sister Lila looks at me, and says, Jace, please, it's me. The other Lila says, no, it's ME. Same hair. Same sweater. Same VOICE. The clock says eleven fifty-nine. At midnight, the door opens by ITSELF. Left or right? Follow, and pick one. NOW.
 
 ## Part 2
 So I ask something only Lila would know. What do I do every night? The right one cries, I don't know. The left one says, you check your closet. TWICE. And you sleep with the light on. That's HER. I pull her in. I slam the door. Midnight. Outside, the other one stops crying. She says, Jace. I never knew that. My stomach drops. Then who's been WATCHING me sleep? Behind me, Lila giggles. Headlights. Mom's home. She sees Lila outside. Then she sees Lila in the window, waving. And Mom whispers,

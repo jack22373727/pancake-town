@@ -262,4 +262,41 @@ PACKAGING
 16. Title 1-3 words + 1 emoji, hashtag description + music credit, 1:30 PM Central, not made for kids, pinned comment that asks a question.
 AFTER
 17. Log stayed %, % viewed, likes, comments and subs in LEARNINGS.md. Change ONE main thing per Short so we learn what worked.
-Before sending a script or uploading, go through 1-16 one by one; if one fails, fix it first.
+Before sending a script or uploading, go through 1-46 one by one; if one fails, fix it first.
+
+### CHECKLIST PART 2: general craft (owner, 2026-12-28: "not just what we've learned but what you know in general")
+General knowledge about storytelling, attention and Shorts, not proven on this channel yet. Use all of it on every Short.
+STORY
+18. Curiosity gap: open a question in second 1 and don't fully answer it until the last quarter. Always open the next question before closing the current one.
+19. Stakes said out loud in the first 10 s: what exactly happens if the hero gets it wrong.
+20. A clock or limit (midnight, one minute, one try), visible on screen.
+21. Link beats with "but" or "so", never "and then". Each beat is caused by the one before.
+22. Escalate: every scare is bigger or closer than the last. Nothing repeats at the same level. Use threes: normal, normal, WRONG.
+23. The hero makes an active choice that causes the ending. Bad luck alone is weak.
+24. Plant and pay off: everything important in the twist is seen or heard earlier. The twist must be surprising AND fair.
+25. False win: let viewers feel safe for a second right before the twist.
+26. Specific details beat vague ones ("you check your closet TWICE", not "you're scared").
+27. Suggest more than you show: a wrong smile, a still body, a sound behind the hero. Reveal the threat fully only once.
+28. Start late, end early: no greetings, no recap, no explaining the twist.
+WORDS
+29. Short spoken sentences, one idea each, words a 10-year-old knows. Put the scary word LAST in the sentence.
+30. Vary the rhythm: a few longer lines, then a one-word hit.
+31. Talk to the viewer once ("Left or right?") so they play along.
+PICTURE
+32. Hook works three ways at once: image, on-screen text and sound. It must also make sense on mute.
+33. One clear subject per shot, readable in half a second at thumb size: strong contrast, clean background, big eyes. The hero's eyes point at the threat.
+34. Show, don't repeat: the picture adds something the voice doesn't say.
+35. Pattern interrupt every few seconds: angle, distance, color or speed changes. Never the same framing twice in a row, except on purpose for a scare.
+36. Color tells the mood: warm = safe, blue = uneasy, red = danger. The change itself is a scare.
+37. Keep left/right and character looks consistent so nobody gets lost. Each lead has a silhouette and color you'd recognise in black.
+SOUND
+38. Sound tells half the scare: footsteps, breathing, a knock from the wrong side. Low drone or riser before the hit, then a tiny drop in the music (never in the voice) right before it.
+39. Same loudness all through; no hit so loud that people swipe or mute.
+REACTIONS AND GROWTH
+40. Comment trigger: a choice, a clue or an ending two friends would explain differently. Never beg for likes.
+41. Share trigger: one line or image you'd send to a specific person (your sister, your mom, the friend who sleeps with the light on).
+42. Rewatch trigger: the first shot means something different after the ending.
+43. Subscribe reason: a recognisable world, look and voice with a brand-new rule each time.
+44. Reply to early comments with a question or a tease, never a spoiler.
+45. Original every time: new story, cast, rooms and shots. YouTube can refuse monetization for mass-produced or repetitive videos, so no template swaps.
+46. The title and hook promise only what the video delivers. A trick that disappoints costs the next video.
