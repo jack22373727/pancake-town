@@ -19,7 +19,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep13 | 2026-12-26 13:30 (auto, uploaded 2026-12-26 09:31 Pacific; owner's voice; 51.0 s, new look; title Two Lights) | every front door has one light per person inside; Nora's empty house shows TWO, but the thing came home on her back | qr78bvG0pnY |
 | ep14 | 2026-12-27 13:30 (auto, uploaded 2026-12-27 08:26 Pacific; owner's voice; 56.4 s, new look; title Red Balloon) | if a red balloon ties itself to your wrist you're gone by sunrise; the balloons ARE the people the Balloon Man took, warning the next one; Dax pops his brother and becomes the replacement | aL_oQBk9G0s |
 | ep15 | 2026-12-28 13:30 (auto, uploaded 2026-12-28 05:22 Pacific; owner's voice; 39.8 s; title Zipper) | some people are costumes with a zipper on the neck; Wren has one too, and 20 years later her daughter spots it | YX15TwKjBNM |
-| ep16 | NOT BUILT YET (script sent to the owner 2026-12-28 evening, waiting for the owner's voice; planned 2026-12-29 13:30; title Two Lilas). Don't write another script for that day | sometimes a person comes home twice and you can only let ONE in; Jace picks the sister who knows his night habits, but the real one never knew them | - |
+| ep16 | **PENDING UPLOAD** for 2026-12-29 13:30 (built 2026-12-28 evening; owner's voice; 39.5 s; title Two Lilas) | sometimes a person comes home twice and you can only let ONE in; Jace picks the sister who knows his night habits, but the real one never knew them | - |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -245,6 +245,24 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 ## Problems
 
 ## NEXT UP
+
+### EVERY DAY: read PIPELINE.md "THE CHECKLIST" (parts 1 and 2) and pass every point (owner, 2026-12-28)
+It replaces older length advice: aim for about 40 s final (180-210 words, 2 parts).
+
+### 2026-12-29: ep16 "Two Lilas" is BUILT AND CHECKED, just upload it (no new script, no new episode)
+Pull main, then:
+1. If the ep16 row already has a YouTube id (or get_action_history shows an upload titled "Two Lilas 👭"), stop: nothing to do.
+2. youtube_upload_video, account 226073, video_url https://raw.githubusercontent.com/jack22373727/pancake-town/5862077ac36398e43390077c7cb7d4f1fcaafc39/videos/ep16.mp4
+   title `Two Lilas 👭`, made_for_kids false, category_id "1", privacy_status "private", publish_at `2026-12-29T13:30:00-06:00` (if it is already past 12:45 PM Central: public right away).
+   tags: roblox, roblox story, shorts, scary, entertainment. Description exactly:
+   ```
+   #shorts #roblox #entertainment #viral #relatable #scary
+
+   Music: "Fallen Down" – Toby Fox
+   ```
+3. Put the id and time in the ep16 row, set episodes/ep16/script.md STATUS to DONE, remove this entry, push to main.
+4. Do the usual analytics notes, then send the owner the link and the pinned comment: left or right? be honest 😭 (the photo on the wall tells you)
+
 
 ### FROM 2026-12-24: ONE SHORT A DAY AT 1:30 PM CENTRAL, NEW LOOK (owner)
 The dark-style test is cancelled: the owner approved the new cinematic look (trial01) instead. From 2026-12-24 there is ONE Short a day, uploaded automatically at 1:30 PM Central, built with engine/cine.js like trial01, 45-60 s, reference-style title/description (PIPELINE.md "NEW LOOK APPROVED", "TITLES + DESCRIPTION", "LENGTH"). The 7 PM owner-upload task is off.

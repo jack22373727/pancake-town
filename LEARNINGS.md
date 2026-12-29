@@ -301,3 +301,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - Best stayed and % viewed of the new-look Shorts: stayed ep12 52.7 -> ep13 57.4 -> ep14 61.8 -> ep15 70.5; viewed ~72 / ~78 / ~69 / 80.7. Supports the shorter length (~40 s) and the scary-by-itself opening. Keep both.
 - BUT views did not move. ep05 (70.0), ep07 (68.4) and ep15 (70.5) all stopped around 1-1.3k, so lowering swipes alone has NOT unlocked a second push. Don't promise that it will. Reactions (likes ~1.5%, few comments/subs) have not improved either.
 - Next: keep length + opening, and change the thing that hasn't moved: give viewers a reason to comment, share or rewatch (a question with two real answers, a clue to hunt for).
+
+## 2026-12-29 ep16 Two Lilas (1:30 PM auto, 39.5 s): what is being tested
+- Same length, look, slot and opening type as ep15 (70.5% stayed). The deliberate change is REACTIONS: a left/right choice asked before the hero chooses, and a clue on screen from frame 1 (daisy side vs the wall photo).
+- Compare comments and likes per view with ep15 (2 comments, ~1.5% likes at 5 h), then stayed and % viewed (80.7%).
