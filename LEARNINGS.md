@@ -296,3 +296,8 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ## 2026-12-28 ep15 Zipper (1:30 PM auto, 39.8 s): what is being tested
 - Same look, slot, title style and opening type as ep14 (61.8% stayed). The deliberate change is LENGTH: 39.8 s instead of 56.4 s, with fewer steps in the middle.
 - Compare % viewed (ep14 ~69%, ep13 ~78%) and likes rate (ep14 0.85%, ep13 1.4%, ep12 2.0%).
+### ep15 at ~5h (owner's screenshots, 2026-12-28)
+- ~1.3k views (2nd of last 10, "9% higher", 108 more than usual), 656 engaged, +1 sub, 70.5% stayed / 29.5% swiped, avg 0:32 of 0:39.8 (80.7%), 6.3 h watch time (1.3 more than usual), 20 likes (~1.5%), 2 comments. Flat since ~1h30m-1h45m.
+- Best stayed and % viewed of the new-look Shorts: stayed ep12 52.7 -> ep13 57.4 -> ep14 61.8 -> ep15 70.5; viewed ~72 / ~78 / ~69 / 80.7. Supports the shorter length (~40 s) and the scary-by-itself opening. Keep both.
+- BUT views did not move. ep05 (70.0), ep07 (68.4) and ep15 (70.5) all stopped around 1-1.3k, so lowering swipes alone has NOT unlocked a second push. Don't promise that it will. Reactions (likes ~1.5%, few comments/subs) have not improved either.
+- Next: keep length + opening, and change the thing that hasn't moved: give viewers a reason to comment, share or rewatch (a question with two real answers, a clue to hunt for).
