@@ -325,3 +325,10 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ## 2026-12-29 ep16 Two Lilas (1:30 PM auto, 39.5 s): what is being tested
 - Same length, look, slot and opening type as ep15 (70.5% stayed). The deliberate change is REACTIONS: a left/right choice asked before the hero chooses, and a clue on screen from frame 1 (daisy side vs the wall photo).
 - Compare comments and likes per view with ep15 (2 comments, ~1.5% likes at 5 h), then stayed and % viewed (80.7%).
+### ep16 at ~19h (owner's screenshots, 2026-12-30 7:57 AM Central)
+- 1,099 views (usual 970-1,200), 471 engaged, +1 sub, 53.3% stayed / 46.7% swiped, avg 0:32 of 0:39.5 (~81%), 6 likes (~0.55%). Comments not shown. Flat since ~2h.
+- Devices (watch time): mobile 45.9, TV 30.2, tablet 18.7, computer 5.2.
+- Versus ep15 (same length, look, slot): stayed 70.5 -> 53.3, % viewed 80.7 -> ~81, likes ~1.5% -> ~0.55%. The story held people equally well once they stayed; the loss is at the START. The left/right choice did not raise likes.
+- Likely reasons (guesses, one sample): three faces in frame 1, the two Lilas small behind a thick red door frame, and a "WHICH ONE?" that asks a question before the viewer knows the situation. ep15 opened on one odd thing you get at once.
+- Rule to test: frame 1 = ONE big face + ONE threat, understood with the sound off. No puzzle or choice in the first 2 s.
+- Every Short so far has ended around 1.05-1.35k whatever its stayed % (53 to 70), so better swipes alone still haven't unlocked more views.

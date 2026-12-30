@@ -6,7 +6,7 @@ Hero: Finn, 17. Twin sister: Skye, 17. Both need new looks, clearly different fr
 Choice: steal a candle from your twin, who has eighty and would never know?
 Twist: the one-candle cake was Skye's. She swapped the names because she was scared. Finn could tell the truth, and doesn't.
 Loop: "Whose cake IS it?" ... "And I say," -> "My cake says I die TONIGHT." The first line becomes Finn protecting Skye.
-Hidden clue: Skye has frosting on her fingers from frame 1, and the name on Finn's cake is smudged. Never mentioned until the end.
+Hidden clue: Skye has frosting on her fingers from her first shot, and the name on Finn's cake is smudged. Never mentioned until the end.
 Main change being tested: an EMOTIONAL twist (sacrifice). Length, look, slot and opening type stay like ep15/ep16.
 
 ## Part 1 (485 characters, 92 words)
@@ -17,7 +17,7 @@ Drip. Drip. Wax on the stairs. My flame's shrinking. I reach for Skye's cake. My
 
 ## Shot plan (engine/cine.js like ep15/ep16)
 - Visible rule: the two cakes side by side. Finn's is always screen-left with one flame, Skye's always screen-right with eighty.
-- Frame 1: big scared Finn lit by one candle, the grinning Wax Man right behind, Skye crying at the edge with frosting on her fingers. Hook text "ONE CANDLE LEFT", sting at 0.00 s, fast push-in, cut by 1.5 s.
+- Frame 1 (CHANGED 2026-12-30 after ep16 fell to 53.3% stayed): ONLY big scared Finn, one candle, and the grinning Wax Man large and bright right behind him. No third face, nothing thick crossing the frame. Skye and her frosted fingers appear from the "Skye got EIGHTY" shot instead. Hook text "ONE CANDLE LEFT", sting at 0.00 s, fast push-in, cut by 1.5 s.
 - The Wax Man: very tall, pale dripping wax body, a wick burning on top of the head, wide grin. Window, then stairs, then the table: closer each time.
 - Clock: Finn's candle is shorter in every shot. Candle light goes from warm gold to blue to red.
 - Second half: wax footprints on the stairs, Finn's hand hovering over the eighty flames, the pale hand on the cake, frosting wiped to show SKYE, close-up on the frosted fingers.
@@ -31,4 +31,4 @@ Drip. Drip. Wax on the stairs. My flame's shrinking. I reach for Skye's cake. My
   Music: "Fallen Down" – Toby Fox
   ```
 - Tags: roblox, roblox story, shorts, scary, entertainment
-- Pinned comment: would you have told him the truth? 🕯️ (look at Skye's hands in the first second)
+- Pinned comment: would you have told him the truth? 🕯️ (look at Skye's hands the first time you see her)
