@@ -1,6 +1,6 @@
 # ep17 script (1:30 PM Central auto slot, 2026-12-30): owner records the voice
 
-STATUS: script sent to the owner, waiting for the voice files (deadline 12:30 PM Central).
+STATUS: DONE. Uploaded as GYwUyCYZQv4, live 2026-12-30 1:30 PM Central (39.7 s, SP=1.08).
 Premise (scary + sad): In this town, your birthday candles light themselves, one for every birthday you have LEFT. When the last one burns out, the Wax Man takes you.
 Hero: Finn, 17. Twin sister: Skye, 17. Both need new looks, clearly different from ep15/ep16.
 Choice: steal a candle from your twin, who has eighty and would never know?

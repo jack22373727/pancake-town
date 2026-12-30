@@ -332,3 +332,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 - Likely reasons (guesses, one sample): three faces in frame 1, the two Lilas small behind a thick red door frame, and a "WHICH ONE?" that asks a question before the viewer knows the situation. ep15 opened on one odd thing you get at once.
 - Rule to test: frame 1 = ONE big face + ONE threat, understood with the sound off. No puzzle or choice in the first 2 s.
 - Every Short so far has ended around 1.05-1.35k whatever its stayed % (53 to 70), so better swipes alone still haven't unlocked more views.
+
+## 2026-12-30 ep17 Last Candle (1:30 PM auto, 39.7 s): what is being tested
+- Same length, look and slot as ep15/ep16. Two changes: frame 1 is ONE scared face + ONE threat (no puzzle; ep16's busy opening kept 53.3%), and the twist is emotional (Skye swapped the cakes, Finn may cover for her).
+- Compare stayed with ep15 (70.5%) and ep16 (53.3%), % viewed with ~81%, likes with ep15 (~1.5%) and ep16 (~0.55%).
