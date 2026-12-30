@@ -20,6 +20,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep14 | 2026-12-27 13:30 (auto, uploaded 2026-12-27 08:26 Pacific; owner's voice; 56.4 s, new look; title Red Balloon) | if a red balloon ties itself to your wrist you're gone by sunrise; the balloons ARE the people the Balloon Man took, warning the next one; Dax pops his brother and becomes the replacement | aL_oQBk9G0s |
 | ep15 | 2026-12-28 13:30 (auto, uploaded 2026-12-28 05:22 Pacific; owner's voice; 39.8 s; title Zipper) | some people are costumes with a zipper on the neck; Wren has one too, and 20 years later her daughter spots it | YX15TwKjBNM |
 | ep16 | 2026-12-29 13:30 (auto, uploaded 2026-12-29 ~05:25 Pacific; owner's voice; 39.5 s; title Two Lilas) | sometimes a person comes home twice and you can only let ONE in; Jace picks the sister who knows his night habits, but the real one never knew them | neZcGops1sk |
+| ep17 | WAITING FOR VOICE (script sent 2026-12-30, slot 13:30) | birthday candles light themselves, one per birthday you have left; Finn has one, but his twin Skye swapped the cakes, and he covers for her; title Last Candle | - |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)

@@ -16,6 +16,17 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-30 7:25 AM Central (ep17 run, 1:30 PM slot)
+- Live counts: ep16 1,101 views, 6 likes, 0 comments after ~18 h; ep15 1,315 views, 21 likes, 4 comments; ep14 1,064; ep13 1,346. The ~1.1-1.35k ceiling holds.
+- ep16's test (a left/right choice plus a clue, to get reactions) did not work in this one sample: ~0.5% likes and no comments, against ep15's ~1.6%. Stayed % is not in Windsor.
+- Channel: 37 subs (same as yesterday), 18,797 views, against the sprint's lower tier of 500 subs + 3M views. Still needs a breakout.
+- New curve, ep14 (69.3% viewed): 1.48 at the start, 1.12 at 10%, 0.83 at 20%, 0.68 at 37%, 0.54 at 60%, then almost flat to 0.48. Relative retention climbs from 0.50 to 0.95.
+  The early slide (about 5-11 s) covers "You can't outrun it. Nobody ever comes back. Last week it took my brother": rule told in extra lines plus backstory.
+  A smaller drop at ~20 s is the string being cut and growing back a second time. Likely causes, one video.
+- ep15 has no curve yet (not 48 h old).
+- Most likes so far: ep12 (25), ep06 (24), ep15 (21). ep12 and ep15 both end on an emotional or family twist about the hero (a guess at why).
+- Comments (7 d): no new viewer comments; earlier ones already have replies.
+- Applied to ep17: rule in two lines, no backstory, no repeated beat, a new scare right after the follow line. The deliberate change is an EMOTIONAL twist (sacrifice).
 ### 2026-12-29 7:25 AM Central (ep16 upload run, 1:30 PM slot)
 - Live counts: ep15 1,319 views, 21 likes, 3 comments; ep14 1,063 (lowest so far), 10 likes, 0 comments; ep13 1,344. Every Short still stops at about 1.1-1.35k.
 - Channel: 37 subs, 17,694 views, against the sprint's lower tier of 500 subs + 3M views. Still needs a breakout.
