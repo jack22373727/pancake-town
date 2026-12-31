@@ -21,6 +21,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep15 | 2026-12-28 13:30 (auto, uploaded 2026-12-28 05:22 Pacific; owner's voice; 39.8 s; title Zipper) | some people are costumes with a zipper on the neck; Wren has one too, and 20 years later her daughter spots it | YX15TwKjBNM |
 | ep16 | 2026-12-29 13:30 (auto, uploaded 2026-12-29 ~05:25 Pacific; owner's voice; 39.5 s; title Two Lilas) | sometimes a person comes home twice and you can only let ONE in; Jace picks the sister who knows his night habits, but the real one never knew them | neZcGops1sk |
 | ep17 | 2026-12-30 13:30 (auto, uploaded 2026-12-30 07:25 Pacific; owner's voice; 39.7 s; title Last Candle) | birthday candles light themselves, one per birthday you have left; Finn has one, but his twin Skye swapped the cakes, and he covers for her | GYwUyCYZQv4 |
+| ep18 | 2026-12-31 13:30 (planned; script written, WAITING for the owner's voice; title Don't Move) | on New Year's Eve every clock stops at 11:59 for a minute and the Old Year keeps anyone who moves; Remy catches falling Juno, but the real Juno is still on her way | - |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)

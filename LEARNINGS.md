@@ -16,6 +16,15 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2026-12-31 7:25 AM Central (ep18 run, 1:30 PM slot)
+- Live counts: ep17 1,244 views, 13 likes (~1.0%), 1 comment after ~18 h; ep16 1,206, 7 likes, 0 comments; ep15 1,316, 21 likes. Still inside the usual ~1.05-1.35k. Stayed % is not in Windsor.
+- ep17's emotional twist: likes land between ep16 (~0.6%) and ep15 (~1.6%). One sample, no clear win.
+- Channel: 38 subs (+1), 20,046 views, against the sprint's lower tier of 500 subs + 3M views. Still needs a breakout.
+- New curve, ep15 (80.5% viewed): 1.60 at the start, 1.15 at 10%, 0.96 at 20%, 0.85 at 30%, 0.75 at 50%, 0.68 at 67%, then almost flat to 0.61. No cliff.
+  Relative retention is lowest (0.40) at about 37%, which is roughly where she texts Dad and waits for him, then climbs to 0.69 at the end. Likely cause: the calm stretch (one video).
+- ep16 has not been read yet (not 48 h old). Read it next run.
+- Comments (7 d): one new on ep17 with no text in it, so no reply; the others are answered.
+- Applied to ep18: no calm stretch before the middle, a countdown running through it, and a new scare every few seconds. The deliberate change is a TIMELY story (New Year's Eve, posted that day).
 ### 2026-12-30 7:25 AM Central (ep17 run, 1:30 PM slot)
 - Live counts: ep16 1,101 views, 6 likes, 0 comments after ~18 h; ep15 1,315 views, 21 likes, 4 comments; ep14 1,064; ep13 1,346. The ~1.1-1.35k ceiling holds.
 - ep16's test (a left/right choice plus a clue, to get reactions) did not work in this one sample: ~0.5% likes and no comments, against ep15's ~1.6%. Stayed % is not in Windsor.
