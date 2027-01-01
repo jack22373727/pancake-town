@@ -21,7 +21,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep15 | 2026-12-28 13:30 (auto, uploaded 2026-12-28 05:22 Pacific; owner's voice; 39.8 s; title Zipper) | some people are costumes with a zipper on the neck; Wren has one too, and 20 years later her daughter spots it | YX15TwKjBNM |
 | ep16 | 2026-12-29 13:30 (auto, uploaded 2026-12-29 ~05:25 Pacific; owner's voice; 39.5 s; title Two Lilas) | sometimes a person comes home twice and you can only let ONE in; Jace picks the sister who knows his night habits, but the real one never knew them | neZcGops1sk |
 | ep17 | 2026-12-30 13:30 (auto, uploaded 2026-12-30 07:25 Pacific; owner's voice; 39.7 s; title Last Candle) | birthday candles light themselves, one per birthday you have left; Finn has one, but his twin Skye swapped the cakes, and he covers for her | GYwUyCYZQv4 |
-| ep18 | 2027-01-01 13:30 (planned; moved from 2026-12-31, when no voice files arrived; same script, WAITING for the owner's voice; title Don't Move) | on New Year's Eve every clock stops at 11:59 for a minute and the Old Year keeps anyone who moves; Remy catches falling Juno, but the real Juno is still on her way | - |
+| ep18 | 2027-01-01 ~13:56 (uploaded public right away, 11:56 Pacific; voice arrived late; owner's voice; 40.8 s; title Don't Move) | on New Year's Eve every clock stops at 11:59 for a minute and the Old Year keeps anyone who moves; Remy catches falling Juno, but the real Juno is still on her way | GiEx6UVdQA0 |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)
@@ -253,6 +253,19 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
   does every night. The left Lila knows, so he lets her in. The one outside says "I never knew that." Mom comes home, sees one Lila outside
   and one in the window, and whispers... (loops into line 1).
 - Hidden clue: the daisy clip is on opposite sides of the two Lilas; the framed photo by the door shows the real side.
+
+## ep18 — "Don't Move 🕛"
+- Live: **2027-01-01 ~1:56 PM Central** (public upload, 26 min after the slot; not made for kids; category 1)
+- YouTube: https://www.youtube.com/watch?v=GiEx6UVdQA0 (id GiEx6UVdQA0) · 40.8 s, 1080x1920
+- Voice: the owner's own recording (2 parts, in episodes/ep18/voice/parts/); SP=1.18 (181 words). ElevenLabs had only 256 credits left, so the
+  words were timed locally with tools/align_words.py (pocketsphinx forced alignment against the script). It worked well and costs nothing.
+- Pinned-comment text for the owner: "would you have caught her? 🕛 (look at the number on everyone's hat)"
+- Story (scary, cold open): "My best friend stopped BLINKING." On New Year's Eve every clock stops at 11:59 for a minute, and the Old Year keeps anyone who
+  moves. Owen jumps at a balloon pop and is gone. Juno tips at the top of the stairs; Remy grabs her and seems safe at midnight, but she is cold, and the
+  real Juno texts that she is running late. The fake one whispers "thanks for MOVING"... (loops into line 1).
+- Hidden clue: every party hat says 2027, Juno's says 2026.
+- New sets/props: party room with a big working clock, stairwell, confetti that freezes in the air, on-screen countdown, the Old Year as a wall shadow (`Shd`),
+  party hats with a year, phone with a message.
 
 ## Problems
 

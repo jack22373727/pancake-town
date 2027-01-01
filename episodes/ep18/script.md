@@ -1,6 +1,6 @@
 # ep18 script (1:30 PM Central auto slot, moved from 2026-12-31 to 2027-01-01): owner records the voice
 
-STATUS: WAITING FOR THE OWNER'S VOICE. Not posted 2026-12-31 (no voice files reached the repo). Script reused UNCHANGED on 2027-01-01, so a take recorded on Dec 31 still fits.
+STATUS: DONE. Uploaded public as GiEx6UVdQA0, 2027-01-01 ~1:56 PM Central (40.8 s, SP=1.18).
 Premise (scary, New Year's Eve): In this town, every clock stops at 11:59 for one whole minute. The Old Year is hiding at your party. If you move, he KEEPS you.
 Hero: Remy, 17. Best friend: Juno, 17. Party guest: Owen. All need new looks, clearly different from ep15-ep17.
 Choice: catch your best friend and move, or stay still and let her fall?

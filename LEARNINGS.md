@@ -354,3 +354,7 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
 ## 2026-12-30 ep17 Last Candle (1:30 PM auto, 39.7 s): what is being tested
 - Same length, look and slot as ep15/ep16. Two changes: frame 1 is ONE scared face + ONE threat (no puzzle; ep16's busy opening kept 53.3%), and the twist is emotional (Skye swapped the cakes, Finn may cover for her).
 - Compare stayed with ep15 (70.5%) and ep16 (53.3%), % viewed with ~81%, likes with ep15 (~1.5%) and ep16 (~0.55%).
+
+## 2027-01-01 ep18 Don't Move (public ~1:56 PM, 40.8 s): what is being tested
+- Same length, look and opening type as ep15/ep17. The deliberate change is a TIMELY story (New Year's), though it went up the day after New Year's Eve.
+- Also new: an on-screen countdown. Posted ~26 min late, so the slot differs slightly too. Compare stayed with ep15 (70.5%) and ep16 (53.3%), % viewed with ~81%.
