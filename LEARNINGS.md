@@ -16,6 +16,15 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2027-01-01 7:25 AM Central (ep18 second try, 1:30 PM slot)
+- No Short went out on 2026-12-31: no voice files for ep18 reached the repo. ep18 is still unposted, so today reuses its script unchanged (as with ep13).
+- Live counts: ep17 1,212 views (1,244 yesterday), 13 likes, 1 comment after ~42 h; ep16 1,257, 7 likes, 0 comments; ep15 1,314, 21 likes. Same ~1.05-1.35k ceiling.
+- Channel: 38 subs (same), 20,200 views, against the sprint's lower tier of 500 subs + 3M views by ~2027-01-18. Needs a breakout; not close at this pace.
+- New curve, ep16 (81.7% viewed): 1.65 at the start, 1.20 at 10%, 0.95 at 20%, 0.86 at 30%, 0.74 at 50%, then almost flat to 0.63.
+  Relative retention climbs from 0.51 (24%) to 0.90 at the end. Nearly the same shape as ep15, so the story held; the loss is in the first ~20% (one video).
+- ep17 is not 48 h old yet: read its curve next run.
+- Comments (7 d): nothing new; the one on ep17 has no text, so no reply.
+- Applied to ep18: the script already has one face + one threat in frame 1 and a new scare every few seconds. Posting a day late weakens the "timely" test.
 ### 2026-12-31 7:25 AM Central (ep18 run, 1:30 PM slot)
 - Live counts: ep17 1,244 views, 13 likes (~1.0%), 1 comment after ~18 h; ep16 1,206, 7 likes, 0 comments; ep15 1,316, 21 likes. Still inside the usual ~1.05-1.35k. Stayed % is not in Windsor.
 - ep17's emotional twist: likes land between ep16 (~0.6%) and ep15 (~1.6%). One sample, no clear win.

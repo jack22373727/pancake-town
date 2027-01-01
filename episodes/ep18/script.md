@@ -1,6 +1,6 @@
-# ep18 script (1:30 PM Central auto slot, 2026-12-31): owner records the voice
+# ep18 script (1:30 PM Central auto slot, moved from 2026-12-31 to 2027-01-01): owner records the voice
 
-STATUS: WAITING FOR THE OWNER'S VOICE.
+STATUS: WAITING FOR THE OWNER'S VOICE. Not posted 2026-12-31 (no voice files reached the repo). Script reused UNCHANGED on 2027-01-01, so a take recorded on Dec 31 still fits.
 Premise (scary, New Year's Eve): In this town, every clock stops at 11:59 for one whole minute. The Old Year is hiding at your party. If you move, he KEEPS you.
 Hero: Remy, 17. Best friend: Juno, 17. Party guest: Owen. All need new looks, clearly different from ep15-ep17.
 Choice: catch your best friend and move, or stay still and let her fall?
@@ -8,7 +8,7 @@ Twist: the real Juno never arrived. The Old Year was wearing her face, and the f
 Loop: "And that's when," -> "My best friend stopped BLINKING."
 Hidden clue: every party hat says 2027. Juno's says 2026, from frame 1. Never mentioned by the voice.
 Planted: the phone buzz at the end of Part 1 is the real Juno's text.
-Main change being tested: a TIMELY story (posted on the day it happens). Length, look, slot and opening type stay like ep15/ep17.
+Main change being tested: a TIMELY story (planned for the day itself; now posts the day after, so this test is weaker). Length, look, slot and opening type stay like ep15/ep17.
 
 ## Part 1 (480 characters, 86 words)
 My best friend stopped BLINKING. And she's still SMILING. In this town, on New Year's Eve, every clock stops at eleven fifty-nine. For one whole minute, you do NOT move. Because the Old Year is hiding at your PARTY. And if you move, he KEEPS you. Sixty seconds. Nobody breathes. A balloon POPS. Owen jumps. And Owen's GONE. Only his hat hits the floor. Thirty seconds. Something whispers in my ear. REMY. I don't turn around. Follow, and hold STILL. My phone buzzes. I can't look.
