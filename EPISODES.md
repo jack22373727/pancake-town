@@ -22,6 +22,7 @@ Slot: 12:00 America/Chicago (was 13:00 until 2026-12-19), one Short a day (free 
 | ep16 | 2026-12-29 13:30 (auto, uploaded 2026-12-29 ~05:25 Pacific; owner's voice; 39.5 s; title Two Lilas) | sometimes a person comes home twice and you can only let ONE in; Jace picks the sister who knows his night habits, but the real one never knew them | neZcGops1sk |
 | ep17 | 2026-12-30 13:30 (auto, uploaded 2026-12-30 07:25 Pacific; owner's voice; 39.7 s; title Last Candle) | birthday candles light themselves, one per birthday you have left; Finn has one, but his twin Skye swapped the cakes, and he covers for her | GYwUyCYZQv4 |
 | ep18 | 2027-01-01 ~13:56 (uploaded public right away, 11:56 Pacific; voice arrived late; owner's voice; 40.8 s; title Don't Move) | on New Year's Eve every clock stops at 11:59 for a minute and the Old Year keeps anyone who moves; Remy catches falling Juno, but the real Juno is still on her way | GiEx6UVdQA0 |
+| ep19 | WAITING FOR OWNER'S VOICE (script only, planned 2027-01-02 13:30; title Three Braids) | the Braider braids your hair when you're home alone, and after three braids nobody ever sees you again; Maren cuts them off, but the braids were hiding her from the thing under her bed | - |
 
 ## ep01 — "It Rains Pancakes Every Morning… But NOBODY Can Leave 😳"
 - Published: 2026-12-19 (uploaded public immediately, before the daily schedule started)

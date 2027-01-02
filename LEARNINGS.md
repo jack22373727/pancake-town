@@ -16,6 +16,14 @@ Newest first. Each run reads the channel analytics (PIPELINE.md step 1b), adds w
   under 1.5 s ("In this town, if you sneeze, you TELEPORT."); (4) show the first caption word at frame 0.
 
 ## Log
+### 2027-01-02 7:25 AM Central (ep19 run, 1:30 PM slot)
+- Live counts: ep18 1,137 views, 7 likes (~0.6%), 1 comment after ~17 h (the timely story did not lift views or likes; it also posted a day late); ep17 1,212, 13 likes; ep16 1,255, 7 likes.
+- Channel: 38 subs (same), 21,308 views, against the sprint's lower tier of 500 subs + 3M views. Still needs a breakout.
+- New curve, ep17 (68.1% viewed, the lowest of the ~40 s Shorts): 1.42 at the start, 0.94 at 20%, 0.77 at 33%, flat ~0.72 to 44%, then 0.70 -> 0.52 between 44% and 54%, then a slow slide to 0.42.
+  That drop starts right after "Would YOU take one? Follow, and decide FAST" (42%) and covers "Drip, drip. Wax on the stairs. My flame's shrinking."
+  Third time a big drop sits by the follow line (ep08, ep13, ep17). Likely cause: the line stops the story and a slow beat follows it.
+- Comments (7 d): one new on ep18, answered.
+- Applied to ep19: the follow line moved from ~42% to ~57%, mid-panic, with the biggest action straight after it. That is the deliberate change; everything else stays like ep15/ep17.
 ### 2027-01-01 7:25 AM Central (ep18 second try, 1:30 PM slot)
 - No Short went out on 2026-12-31: no voice files for ep18 reached the repo. ep18 is still unposted, so today reuses its script unchanged (as with ep13).
 - Live counts: ep17 1,212 views (1,244 yesterday), 13 likes, 1 comment after ~42 h; ep16 1,257, 7 likes, 0 comments; ep15 1,314, 21 likes. Same ~1.05-1.35k ceiling.
